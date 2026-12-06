@@ -1,0 +1,1503 @@
+Icarus 298 (2017) 34–48 
+Contents lists available at ScienceDirect 
+Icarus 
+journal homepage: www.elsevier.com/locate/icarus 
+Relative depths of simple craters and the nature of the lunar regolith 
+Julie D. Stopar a , b , ∗, Mark S. Robinson a , Olivier S. Barnouin c , Alfred S. McEwen d , 
+Emerson J. Speyerer a , Megan R. Henriksen a , Sarah S. Sutton d 
+a School of Earth and Space Exploration, Arizona State University, Tempe, AZ 85251, USA 
+b Lunar and Planetary Institute, Houston, TX 77058, USA 
+c The Johns Hopkins University Applied Physics Laboratory, Laurel, MD 20723, USA 
+d Lunar and Planetary Laboratory, University of Arizona, Tucson, AZ 85721, USA 
+a r t i c l e i n f o 
+Article history: 
+Received 21 September 2015 
+Revised 28 March 2017 
+Accepted 24 May 2017 
+Available online 31 May 2017 
+Keywords: 
+Moon 
+Surface 
+Impact processes 
+Regoliths 
+a b s t r a c t 
+We assessed the morphologies of more than 930 simple impact craters (diameters 40 m–10 km) on the 
+Moon using digital terrain models (DTMs) of a variety of terrains in order to characterize the variability 
+of fresh crater morphology as a function of crater diameter. From Lunar Reconnaissance Orbiter Cam- 
+era (LROC) Narrow Angle Camera (NAC) DTMs, we determined depth-to-diameter (d/D) ratios for an ex- 
+tremely fresh set of these craters with diameters less than 400 m and found that their d/D ratios range 
+from 0.11 to 0.17. Using both NAC and Kaguya Terrain Camera DTMs, we also determined the d/D ratios 
+for the set of fresh simple craters larger than 400 m in diameter. The d/D ratios of these larger craters 
+are typically near 0.21, as expected of gravity-dominated crater excavation. Fresh craters less than ∼400 m 
+in diameter, on the other hand, exhibit signiﬁcantly lower d/D ratios. Various possible factors affect the 
+morphologies and relative depths (d/D ratios) of small strength-dominated craters, including impactor 
+and target properties (e.g., effective strength, strength contrasts, porosity, pre-existing weaknesses), im- 
+pact angle and velocity, and degradation state. While impact conditions resulting from secondary im- 
+pacts can also affect crater morphologies, we found that d/D ratio alone was not a unique discriminator 
+of small secondary craters. To investigate the relative inﬂuences of degradation and target properties on 
+the d/D ratios of small strength-dominated craters, we examined a subset of fresh craters located on the 
+geologically young rim deposits of Tycho crater. These craters are deeper and steeper than other craters 
+of similar diameter and degradation state, consistent with their relative freshness and formation in the 
+relatively coherent, melt-rich deposits in this region. The d/D ratios of globally distributed small craters 
+of similar degradation state and size range, on the other hand, are relatively shallow with lower aver- 
+age wall slopes, consistent with crater excavation in a weak or poorly cohesive layer. The widespread 
+predominance of these small, shallow craters is consistent with the pervasive, poorly cohesive upper 
+regolith. 
+©2 0 1 7 Elsevier Inc. All rights reserved. 
+1. Introduction 
+Impact crater morphology is often used as an indicator of 
+geologic processes and material properties on planetary bodies. 
+Most commonly, the shapes of small craters are determined in or- 
+der to investigate near-surface structure (e.g., Quaide and Ober- 
+beck, 1968; Oberbeck and Quaide, 1968; Wilcox et al., 2005; Bart 
+et al., 2011; Bart, 2014; Fa et al., 2014 ), impact parameters (e.g., 
+Baldwin, 1967; Pike and Wilhelms, 1978; McEwen and Bierhaus, 
+2006; Daubar et al., 2014 ), ages of surface units (e.g., Soderblom 
+and Lebofsky, 1972; Swann and Reed, 1974; Boyce and Dial, 1975; 
+Moore et al., 1980 ), and degradation processes acting on the craters 
+∗ Corresponding author at: Lunar and Planetary Institute, 3600 Bay Area Blvd, 
+Houston, TX 77058, USA. 
+E-mail address: stopar@lpi.usra.edu (J.D. Stopar). 
+themselves (e.g., Basilevsky, 1976; Schultz et al., 1977; Oberbeck, 
+1975; Craddock and Howard, 20 0 0; Basilevsky et al., 2014; Fas- 
+sett and Thomson, 2014 ). Studies of small crater morphology typ- 
+ically rely on interpretations of proﬁle shapes or key parameters, 
+such as depth-diameter (d/D) ratios. Both proﬁle shapes and d/D 
+ratios are thought to reﬂect target properties such as strength 
+and structure, as well as impact parameters such as angle and 
+velocity, to varying degrees (e.g., Gault et al., 1965; Schultz and 
+Spencer, 1979; Holsapple, 1993; Wünnemann et al., 2012; Susorney 
+et al., 2016 ). Ratios of d/D are one notably well-explored parame- 
+ter, in part due to the relative ease of determination for a large 
+number of craters, and in part due to what is thought to be a 
+strong correlation with parameters such as age and degradation, 
+as well as initial crater shape (e.g., Basilevsky, 1976; Oberbeck and 
+Quaide, 1968; Holsapple, 1993 ). Ranger-era shadow measurements 
+of lunar craters suggested that d/D ratios might vary in different 
+http://dx.doi.org/10.1016/j.icarus.2017.05.022 
+0019-1035/© 2017 Elsevier Inc. All rights reserved. 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 35 
+terrains (e.g., Bouska, 1968 ), and regional size-frequency distribu- 
+tions of craters and d/D ratios are a proven method to assess 
+surface materials through crater shape evolution (e.g., Basilevsky, 
+1976; Stewart and Valiant, 2006; Basilevsky et al., 2014; Daubar 
+et al., 2014; Watters et al., 2015; Mahanti et al., 2015 ). 
+Classic experiments of impactors into variously layered targets, 
+such as those of Oberbeck and Quaide (1967) , and observations of 
+crater dimensions ( Baldwin, 1965; Arthur, 1974; Pike, 1977, 1980a ) 
+form the primary basis for interpreting near-surface structure 
+from small crater morphology. In experiments, craters with bowl, 
+mound, and bench interior morphologies (or proﬁles) were corre- 
+lated to the varying thickness of a weak layer overlying a stronger 
+layer. Bowl-shaped craters formed when the weak layer was thick 
+compared to the depth of the crater, central mound craters formed 
+when the weak layer extends just below the crater excavation 
+depth, and bench craters resulted when the weak layer is shal- 
+lower than the depth of excavation ( Oberbeck and Quaide, 1967 ). 
+A number of other experiments also demonstrate that target prop- 
+erties, including layering, affect the ﬁnal shape of the crater (e.g., 
+Gault et al., 1968; Moore, 1971; Mizutani et al., 1983 ). Previously, 
+the diameters of craters with benches, mounds, and ﬂat ﬂoors have 
+been measured to infer the average depths to, and thicknesses of, 
+subsurface layers (e.g., Oberbeck and Quaide, 1968; Quaide and 
+Oberbeck, 1968; Bart et al., 2011; Bart, 2014 ). 
+Small, simple craters generally experience less modiﬁcation 
+(e.g., slumping, uplift) of their shape after excavation and before 
+the end of the cratering process than do larger complex craters 
+(e.g., Melosh and Ivanov, 1999 ). Thus, small (particularly strength- 
+regime) fresh craters may provide the most straightforward avail- 
+able view of the excavated crater shape. Impact craters on the 
+Moon less than roughly 400 m in diameter have crater shapes 
+reﬂecting, in part, the effects of target strength on crater cavity 
+growth and excavation (e.g., Schultz and Spencer, 1979; Melosh, 
+1989; Holsapple, 1993; Neukum and Ivanov, 1994 ). Additionally, 
+the excavation depths of small craters are roughly 10% of the 
+transient crater diameter (e.g., Melosh, 1989 ) and many small 
+craters may occur entirely in the upper regolith and/or megare- 
+golith, which is thought to be of lower cohesive strength than 
+deeper materials (e.g., Oberbeck and Quaide, 1967; Quaide and 
+Oberbeck, 1968 ). It is well established that the shapes of small 
+craters (with excavation inﬂuenced by target strength) reﬂect lo- 
+cal regolith thickness and structure (e.g., Housen and Holsapple, 
+1999; Wilcox et al., 2005 ). Thus, it may be possible to derive key 
+insights into the lunar near-surface or regolith structure and prop- 
+erties from crater shape determinations. 
+Because characterization of the structure and properties of the 
+lunar regolith is important for future surface activities, it is one 
+of the primary goals of the Lunar Reconnaissance Orbiter Cam- 
+era (LROC) ( Robinson et al., 2010 ). The ∼0.5-m pixel scale of the 
+Narrow Angle Camera (NAC), in particular, allows investigations 
+of small impact craters whose morphologies may be inﬂuenced 
+by regolith properties. Several previous studies utilized NAC im- 
+ages ( Bart et al., 2011; Bart, 2014 ) and derived topographic prod- 
+ucts to study the shapes and d/D ratios of small lunar craters 
+( Stopar et al., 2012; Basilevsky et al., 2014; Daubar et al., 2014; Ma- 
+hanti et al., 2014a ). These studies found an unexpected result: that 
+the vast majority of small lunar craters less than several hundred 
+meters in diameter are shallower than anticipated based on cur- 
+rent crater scaling relationships. Central mound, bench, and normal 
+bowl-shaped crater are all relatively shallow compared to larger di- 
+ameter simple craters. 
+Variations in relative depths (e.g., shallowing) of craters of var- 
+ious sizes (simple to complex) are often interpreted as evidence 
+for volatile activity in the target (e.g., Boyce et al., 2005 ), differ- 
+ences in target properties (e.g., Stewart and Valiant, 2006; Dundas 
+et al., 2010; Robbins and Hynek, 2012; Susorney et al., 2014 ), resur- 
+facing processes such as endogenic modiﬁcation, inﬁlling, or iso- 
+static adjustment (e.g., Pike, 1967; Cintala et al., 1977; Sori and Zu- 
+ber, 2012 ), and/or degradation (e.g., Ross, 1968; Soderblom, 1970; 
+Basilevsky, 1976; Craddock and Howard, 20 0 0; Boyce et al., 20 04; 
+Barnouin et al., 2012; Fassett and Thomson, 2014 ). However, the 
+primary cause (or causes) of the shallowing of small, fresh lunar 
+craters remains uncertain, and may be the result of a combination 
+of factors including: secondary cratering, target properties (e.g., ef- 
+fective strength, porosity, stratigraphy), a transition from gravity- 
+dominated to strength-dominated crater excavation ﬂow regimes, 
+and/or the effects of any ongoing degradation occurring after both 
+formation and modiﬁcation of the transient crater ( Stopar et al., 
+2012; Basilevsky et al., 2014; Daubar et al., 2014; Mahanti et al., 
+2014a ). 
+Therefore, the primary objectives of this investigation are to 
+characterize variations in fresh, simple crater morphology on the 
+Moon as a function of diameter, attempt to differentiate between 
+the relative inﬂuences of the various possible factors affecting 
+crater depth (secondary impacts, target strength properties and 
+stratigraphy, and degradation), and to use d/D ratios to infer phys- 
+ical properties and near-surface stratigraphy. 
+2. Methods 
+We selected 847 fresh, simple impact craters (the primary focus 
+of our study) and a lesser sample of degraded craters ( n = 63) from 
+112 LROC NAC DTMs and DTM mosaics available in the Planetary 
+Data System through 19 December 2015 ( Fig. 1 , Table S1). LROC 
+comprises two panchromatic NACs and one multispectral, wide- 
+angle camera (WAC) ( Robinson et al., 2010 ). The NACs have a com- 
+bined imaging ﬁeld of view of 5.7 °. From an altitude of 50 km, for 
+example, the combined NAC images cover an area 5 km wide by 
+up to 26 km downtrack with a pixel scale of 50 cm. NAC DTMs 
+are generated from stereo NAC image pairs typically collected on 
+subsequent orbits; DTM products include co-registered NAC images 
+(orthophotos) also derived from the stereo image pairs. 
+The craters were selected by scanning each available NAC DTM 
+orthophoto for small impact craters. Simple craters with diameters 
+between 40 m and 10 km were included ( Fig. 1 ). The craters repre- 
+sent a wide range of targets and are widely distributed across the 
+lunar surface, excluding latitudes above 60 ° where NAC DTMs are 
+diﬃcult to generate due to shadows ( Fig. 1 ). Craters were selected 
+from a variety of terrain types broadly classiﬁed as: ejecta, impact 
+melt, mare, highland, smooth plain, pyroclastic, and mixed. 
+NAC DTMs were generated using SOCET SET ( ® BAE Systems, 
+Inc.) following the processing methods of Henriksen et al. (2017) . 
+The sampling scale of the resulting DTMs is generally three to four 
+times that of the input NAC images (e.g., a 0.5 m pixel scale NAC 
+pair produces a 2 m pixel scale DTM), and typically ranges from 2 
+to 5 m/pixel (BAE Systems, 2009; Henriksen et al., 2017 ). The ab- 
+solute accuracy of the elevation data is improved by using Lunar 
+Orbiter Laser Altimeter (LOLA) elevation proﬁles ( Lemoine et al., 
+2014 ) to deﬁne the geodetic reference image, usually resulting in 
+absolute vertical precision of better than 2 m–5 m ( Henriksen et al., 
+2017 ). The relative vertical precision within each individual DTM 
+(Table S1) is reported by SOCET SET ® as the relative error in 
+elevation between two points to the 90% conﬁdence level (e.g., 
+Henriksen et al., 2017 ). The relative vertical precision is typically 
+0.5 to 2 times the ground sampling distance of the input images. 
+Thus, relative elevation measurements (such as crater depth), typ- 
+ically can be derived from craters at least 30 m–75 m in diameter, 
+and vary with DTM resolution, illumination, pointing jitter, and re- 
+ported precision of individual DTMs ( Mattson et al., 2010, 2011; 
+Henriksen et al., 2017 ). 
+We also extracted proﬁles from 20 craters using the Kaguya Ter- 
+rain Camera (TC) DTM ( Table 1 ). The Kaguya TC DTM (version 2) is 
+36 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+Fig. 1. Locations of the 112 LROC NAC DTMs (yellow squares), from which 934 simple craters were measured, and locations of the 20 craters measured using the Kaguya TC 
+DTM (pink squares) are overlain on the WAC morphology basemap centered at 0 °E, 0 °N (map range: 0 °–360 °E, 90 °S–90 °N). 
+Table 1 
+Relative depths of selected craters from Kaguya TC DTM. 
+Crater name Lon ( °) Lat ( °) 
+Approx. 
+diameter 
+(km) 
+Kaguya TC 
+d/D ratio a 
+Unnamed (nonmare) 349.52 −14.59 5.3 0.23 
+Flamsteed S 307.62 −3.46 3.6 0.23 
+Herigonius K 323.54 −12.84 3.1 0.21 
+Unnamed (nonmare) 252.54 37.89 3.1 0.22 
+Encke X (mare) 319.67 0.94 2.9 0.25 
+Lassell D 349.52 −14.59 2.1 0.24 
+Unnamed (nonmare) 299.36 −40.64 2.0 0.25 
+Samir 325.71 28.50 2.0 0.19 
+Unnamed (nonmare) 17.23 −33.72 1.6 0.21 
+Unnamed (mare) 333.89 −25.76 1.8 0.22 
+Unnamed (nonmare) 235.99 −17.09 1.1 0.22 
+Unnamed (mare) 353.20 59.91 0.9 0.19 
+Unnamed (nonmare) 352.99 −54.33 0.9 0.25 
+Unnamed (mare) 345.29 45.99 0.8 0.18 
+Unnamed (nonmare) 315.31 −12.43 0.8 0.18 
+Unnamed (mare) 309.53 −0.27 0.7 0.20 
+Unnamed (nonmare) 202.71 18.30 0.7 0.21 
+Unnamed (nonmare) 277.17 21.67 0.6 0.16 
+Unnamed (mare) 49.79 15.71 0.5 0.19 
+Unnamed (nonmare) 7.79 0.47 0.5 0.19 
+a From TC DTM version 2, l2db.selene.darts.isas.jaxa.jp. 
+sampled to ∼10 m ( Haruyama et al., 2012 ). These 20 craters were 
+included to improve the overall statistics for the diameter range 
+greater than 400 m, where NAC DTM availability was sparse. The 
+TC is part of the Lunar Imaging/SpectroMeter camera system on 
+Kaguya and consists of two telescopes angled at 15 ° that can ob- 
+tain stereo image pairs ( Haruyama et al., 2008 ). The TC pixel scale 
+is 10 m from the nominal altitude of 100 km ( Haruyama et al., 
+2008 ). 
+Crater degradation state was primarily determined from 
+panchromatic NAC images using visual indicators (rim crispness 
+and ejecta preservation, Fig. 2 ) and craters were classiﬁed as “A”, 
+“AB” “B” or “C” types, in order of progressively increasing degra- 
+dation. The A classiﬁcation is reserved here for exceptionally fresh 
+craters, as we are particularly interested in those craters with the 
+least modiﬁcation occurring since excavation; therefore, our mor- 
+phological classiﬁcation of craters as a function of relative age dif- 
+fers somewhat from previously reported examples (e.g., Basilevsky, 
+1976; Moore et al., 1980 and references therein). For our pur- 
+poses, extremely fresh craters (“A”) have crisp rims, extensive visi- 
+ble ejecta (i.e., distinct albedo contrast with surroundings) extend- 
+ing more than two crater radii from the rim crest, abundant blocks 
+if a coherent layer is penetrated, and few resolved superposed 
+craters ( Fig. 2 A and B). All of the craters measured from the Kaguya 
+DTM are classiﬁed as A-craters. From the NAC DTM data set, 71 ex- 
+tremely fresh (A) simple craters were selected for study, of which 
+47 (66%) are less than 200 m in diameter. The smaller diameter A- 
+class craters are likely signiﬁcantly younger in absolute age than 
+larger diameter A-class craters, but for the purposes of this study, 
+we are interested in relative comparisons between craters of sim- 
+ilar degradation state, and not necessarily of the same absolute 
+age. 
+Relatively fresh craters (“AB”) have distinct rims, some con- 
+trasting ejecta, and a few blocks ( Fig. 2 C and D). Ejecta albedo 
+contrasts, however, are in some cases unreliable as a relative age 
+indicator because compositional differences between ejecta and 
+surroundings can result in the persistence of an albedo contrast 
+around some craters after reaching maturity (e.g., Hawke et al., 
+2004 ). Thus, the AB-class of craters should be considered grada- 
+tional between the A and B classiﬁcations. “B” craters are more 
+degraded but still preserve a discernable rim, although ejecta is no 
+longer distinguishable in LROC images from surrounding materi- 
+als ( Fig. 2 E and F). “C” craters are signiﬁcantly degraded with only 
+minimal topographic relief associated with the rim crest ( Fig. 2 G 
+and H). As in previous classiﬁcations, the several most youth- 
+ful crater classes as deﬁned in this work (e.g., A, AB, B) can be 
+considered ‘morphologically fresh’. Extremely fresh craters (A) are 
+relatively uncommon, in general, and the majority of the stud- 
+ied craters are classiﬁed as AB, B, or C classes ( n = 323, n = 453, 
+and n = 63, respectively). Again, each degradation class includes 
+craters of different diameters, with the smaller craters likely be- 
+ing of younger absolute ages than the larger craters, because 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 37 
+Fig. 2. Examples of crater morphology classiﬁcation: (A) A-class crater; NAC 
+M1116217292. (B) A-class crater; NAC M150850264. (C) AB-class crater; NAC 
+M1100760905. (D) AB-class crater; NAC M104 84 8322. (E) B-class crater; NAC 
+M140222538. (F) B-class crater; NAC M109996313. (G) C-class crater; NAC 
+M1118708967. (H) C-class crater; NAC M1118289531. 
+smaller diameter craters degrade more rapidly than larger diam- 
+eter craters (e.g., Soderblom, 1970; Moore et al., 1980; Basilevsky, 
+1976; Basilevsky et al., 2014; Fassett and Thomson, 2014 ). 
+“Herringbone-pattern”, tightly clustered, and irregularly shaped 
+craters were excluded, to minimize the inclusion of secondary 
+craters; however, nearly circular secondary craters (likely distant 
+from the primary) may be included due to the diﬃculty of dis- 
+tinguishing them from small primary craters. Craters with highly 
+variable rim elevations (i.e., differences > 8 ° in slope between 
+opposing rim elevations) were also excluded from the results. 
+We additionally omitted asymmetric craters (i.e., circularity < 0.9) 
+to exclude low-angle impacts, secondary craters, or other spe- 
+cial cases that are thought to decrease circularity (e.g., Gault and 
+Wedekind, 1978 ). Because craters of varying preservation states 
+were included, ejecta asymmetry was not used as an indicator of 
+low-angle impact. 
+The degradation state determination, which was initially based 
+on morphology and albedo, was validated by comparing opti- 
+cal maturity parameter values of crater ejecta extracted from 
+the optical maturity parameter (OMAT) Clementine map product 
+( Lucey et al., 20 0 0 ). We found good agreement between our initial, 
+visual classiﬁcation and OMAT values for a validation set of craters 
+with ejecta blankets large enough (i.e., craters > 200 m in diameter) 
+to be resolved in OMAT. Fresher ejecta exhibit higher OMAT values, 
+overall and relative to the surrounding terrain. The relationships 
+between degradation and crater morphology were previously stud- 
+ied in detail (e.g., Soderblom, 1970; Moore et al., 1980; Basilevsky, 
+1976; Basilevsky et al., 2014; Fassett and Thomson, 2014 ), and it is 
+now generally accepted that over time crater rims are eroded and 
+crater depths decrease as a result of ongoing degradation and in- 
+ﬁlling through processes such as meteorite bombardment, creep, 
+landslides, seismic shaking, ballistic sedimentation, and thermal 
+cycling (e.g., Ross, 1968; Oberbeck, 1975; Langevin and Arnold, 
+1977; Hörz et al., 1991; Craddock and Howard, 20 0 0; Fassett and 
+Thomson, 2014; Xiao et al., 2013; Molaro et al., 2015 , and many 
+more). These processes work to decrease the d/D ratio over time 
+(depth decreases and diameter increases). 
+Crater proﬁles were extracted for all studied craters using user- 
+guided routines; proﬁles were drawn through the point of mini- 
+mum elevation on the crater ﬂoor. From the proﬁles, depths (mea- 
+sured rim crest to ﬂoor), diameters (rim crest to rim crest), average 
+interior wall slopes (measured pixel-to-pixel and excluding crater 
+ﬂoors and near rim crests), d/D ratios, and circularity (reported 
+as the ratio of the minimum diameter to the maximum diameter) 
+were determined for each crater. For all craters, at least two pro- 
+ﬁles were collected from orthogonal to roughly equi-rotational vec- 
+tors (e.g., if two proﬁles were collected, they were typically drawn 
+at 90 ° angles or N-S and E-W; if ﬁve proﬁles were collected, they 
+were drawn at ∼35 ° angles from each other). Comparing measure- 
+ments derived for the same crater with either two or four or more 
+proﬁles drawn, we found that two orthogonal proﬁles usually ad- 
+equately represented crater morphology. Variation in derived d/D 
+ratios as a function of selected proﬁles for individual craters was 
+explored by choosing up to seven proﬁles per crater. The standard 
+deviation of d/D ratios of individual fresh (A- and AB-class), cir- 
+cular (circularity > 0.9) craters with minimal rim elevation differ- 
+ences (rim-to-rim slope < 8 °) derived from four or more proﬁles 
+is < 0.020 ( n = 75 craters); the standard deviations of d/D ratios of 
+craters with less than four proﬁles is < 0.022 ( n = 283 craters). This 
+variation is independent of crater diameter (size). 
+2.1. Uncertainty 
+Possible sources of systematic errors in the DTMs include the 
+relative elevation precision (the error in elevations between points 
+in a DTM), data noise and artifacts, and interpolated elevations 
+of small shadowed areas. Henriksen et al. (2017) determined that 
+the largest potential inﬂuence on DTM relative vertical precision is 
+the stereo pair convergence angle, where larger angles (20 °–35 °) 
+generally resulted in improved precision. Procedural errors include 
+the ability to correctly identify morphological features of craters, 
+determination of local background topography, and selection of 
+representative proﬁles. The total uncertainty of the proﬁle-derived 
+measurements, therefore, potentially includes both systematic and 
+procedural errors. Thus, to build conﬁdence that our derived d/D 
+ratios reﬂect the shapes of real craters and are not a by-product 
+of the inherent uncertainty in the data or data collection process, 
+we performed a series of validation steps. 
+First, to assess potential systematic elevation errors in the NAC 
+DTMs, we compared NAC-derived d/D ratios to values previously 
+reported for North Ray, South Ray, Linné, and Samir craters ( Pike, 
+1976, 1980a ). Previous data, NAC DTM measurements, as well as 
+measurements derived from the Kaguya TC DTM, provide d/D ra- 
+tios for these four craters that are within 0.01 of each other 
+38 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+Table 2 
+Comparison of reported d/D ratios for selected craters. 
+Crater name Lon ( °) Lat ( °) Approx. diameter (km) NAC d/D ratio Kaguya TC d/D ratio a d/D b 
+North Ray 15.49 −8.82 1.0 0.23 ±0.001 0.21 ±0.007 0.22 
+South Ray 15.38 −9.15 0.7 0.19 ±0.002 No data 0.18 
+Samir 325.71 28.50 2.0 n/a 0.19 ±0.004 0.2 
+Linné 11.80  27.75 2.2 0.24 ±0.001 0.23 ±0.003 0.24 
+a From TC DTM version 2, l2db.selene.darts.isas.jaxa.jp. 
+b Pike (1976, 1980a) . 
+Fig. 3. (A) 300-m diameter crater in orthorectiﬁed NAC image M1121358630, down- 
+sampled to match DTM post spacing of 5 m. (B) Crater shaded relief (simulated illu- 
+mination of surface using a NW solar azimuth of 315 ° and altitude of 45 °) created 
+from 5-m DTM “Copernicus Graben”; source NACs M1121358630/M1121372830. (C) 
+Shaded-relief for the same crater created from the DTM, sampled to a pixel scale 
+of 15 m. The ﬂoor of the crater is only about four pixels wide in the downsampled 
+DTM. 
+( Table 2 ). Because of the good agreement between multiple data 
+sets, we included an additional 20 measurements of craters from 
+the Kaguya TC DTM in the analysis of craters larger than 400 m in 
+diameter ( Table 1 ). 
+A concern in deriving depth measurements is that the crater 
+depth may not be fully resolved depending on DTM pixel scale, or 
+post spacing, (for example, the pixel size is too large to fully re- 
+solve the lowest point on the ﬂoor). To test whether or not small 
+craters might be undersampled, we selected a NAC DTM ("Coperni- 
+cus Graben", source NACs M1121358630/M1121372830, with a re- 
+ported relative precision of 2.6 m of elevation and with an initial 
+pixel scale of 5 m) and extracted ﬁve proﬁles, an average depth, 
+and an average diameter of a fresh, 300-m diameter crater ( Fig. 3 A 
+and B). Each crater proﬁle contained about 60 elevation values. 
+Then, we resampled the DTM to a pixel scale of 15 m (reduced by 
+a factor of three, taking the average of the surrounding pixels for 
+the new elevation value), and again extracted ﬁve proﬁles, average 
+depth, and average diameter for the same small crater ( Fig. 3 C). 
+The number of elevation values included in each of the reduced 
+proﬁles was about 20, such that the crater ﬂoor consisted of only 
+about four elevation values ( Fig. 3 C). The measured rim-to-ﬂoor 
+depths (59 m), rim-to-rim diameters (296 m), and d/D ratios (0.20) 
+between the two DTMs were identical. Craters were only included 
+in our study if their diameters consisted of at least 20 pixels in the 
+DTM. This cutoff translates to diameters of ∼40 m for the majority 
+of the NAC DTMs utilized. 
+To further test the effects of DTM pixel scale on d/D ratios, 
+two separate NAC stereo pairs of a 1.9-km diameter crater in 
+Mare Moscoviense were acquired at different altitudes and light- 
+ing conditions. Each stereo pair (“Moscoviense1”, source NACs 
+M158999646/M159006432; and “Moscoviense2”, source NACs 
+M182574808/M182589103) was processed independently, produc- 
+ing 2-m (2.74 m vertical precision) and 5-m pixel scale (6.6 m 
+vertical precision) DTMs ( Table 3 ). Proﬁles of the 1.9-km diame- 
+ter crater included 965 elevation values and 385 elevation values, 
+respectively. The measured diameters (1930 and 1927 m), depths 
+(4 46 and 4 4 4 m), and d/D ratios (0.23 and 0.23) were the same 
+(within the uncertainty) between the two DTMs. 
+Table 3 
+Crater morphometry derived from different NAC DTMs. 
+DTM name 
+Detail Moscoviense1 Moscoviense2 
+Date of imaging 2-May-2011 30-Jan-2012 
+DTM pixel scale (m/p) 2 5 
+Images M158999646, 
+M159006432 
+M182574808, 
+M182589103 
+Incidence ( °) 45 54 
+Longitude ( °) 145.36 145.36 
+Latitude ( °) 28.14 28.14 
+Spacecraft altitude (km) 63 156 
+Convergence angle ( °) 23.1 20.2 
+Image scale (m/p) 0.7 1.6 
+Crater nickname E of Tereshkova E of Tereshkova 
+Proﬁles ( n ) 2 2 
+Crater diameter (m) 1930 1927 
+Crater diameter (pixels) 965 385 
+Diameter uncertainty (m) 2.8 7.1 
+Depth (m) 446 4 4 4 
+Depth uncertainty (m ) 2.7 6.6 
+d/D ratio 0.23 0.23 
+d/D uncertainty 0.001 0.004 
+Avg. wall slope ( °) 28.5 23.8 
+Max. rim slope ( °) 0.8 0.5 
+Min. circularity a 0.98 0.97 
+a Ratio of the minimum measured diameter to the maximum measured diameter. 
+We minimized potential procedural errors (e.g., imprecision in 
+rim crest identiﬁcation, determination of local background topog- 
+raphy, and selection of representative proﬁles), by employing semi- 
+automated routines that apply the same technique consistently for 
+all studied craters, combined with a manual review of all extracted 
+proﬁles. The ability to identify rim crests and low points in crater 
+ﬂoors varied by ±1 pixel. Measurements of morphologic features 
+of smaller diameter craters are more sensitive to this imprecision 
+(due to pixel scale) compared to those of larger craters. 
+The relative vertical uncertainty in elevation reported by SOCET 
+SET ® and the uncertainty in choosing points along a proﬁle to 
+represent the rim crest, diameter, and ﬂoor are the two quantiﬁ- 
+able sources of error. Uncertainty estimates for crater depths and 
+rim heights ( Figs. 4 , 6, 7, 10, 13 and Table 4 ) are calculated from 
+the reported relative vertical precision, using a general form for 
+the square root of the sum of the squares: 
+dy = 
+[
+2 
+(
+d x 2 )]1 / 2 
+(1) 
+where dx is the SOCET SET ® reported relative vertical uncertainty 
+(discussed above). 
+S imilarly, the ability to identify a rim crest can also be ex- 
+pressed using Eq. (1 ), where dy is now the horizontal uncertainty 
+(in diameter) estimated from the pixel scale ( dx ). The reported un- 
+certainty of the d/D ratio is estimated following standard error 
+propagation of the horizontal and vertical uncertainties and de- 
+noted as the square root of the sum of the squares of the un- 
+certainties (in percent) for diameter and depth. The relative un- 
+certainties are most signiﬁcant for small craters less than only a 
+few hundred meters in diameter, decreasing with increasing crater 
+scale and improved DTM vertical precisions. 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 39 
+Table 4 
+Linear least-squares ﬁts of d/D ratios for craters sorted by freshness, morphologic classiﬁcations, and terrain. 
+Crater class 
+A AB B C 
+40 < D < 100 m 0.125 ±0.004 ( n = 31) ( Fig. 4 , blue bar) 0.124 ±0.002 ( n = 194) 0.120 ±0.001 ( n = 378) 0.101 ±0.008 ( n = 9) 
+100 < D < 200 m 0.152 ±0.007 ( n = 16) ( Fig. 4 , purple bar) 0.146 ±0.003 ( n = 85) 0.141 ±0.004 ( n = 43) 0.097 ±0.004 ( n = 31) 
+200 < D < 400 m 0.166 ±0.007 ( n = 6) ( Fig. 4 , pink bar) 0.164 ±0.004 ( n = 26) 0.159 ±0.005 ( n = 14) 0.091 ±0.006 ( n = 16) 
+0.4 < D < 10 km 0.209 ±0.004 ( n = 38) ( Fig. 4 , green bar) 0.188 ±0.003 ( n = 18) 0.192 ±0.005 ( n = 18) 0.096 ±0.009 ( n = 7) 
+Mound (A + AB) Flat (A + AB) Normal (A + AB) 
+40 < D < 100 m 0.121 ±0.006 ( n = 16) 0.113 ±0.004 ( n = 20) 0.126 ±0.002 ( n = 190) 
+100 < D < 200 m 0.134 ±0.012 ( n = 6) 0.133 ±0.006 ( n = 14) 0.152 ±0.003 ( n = 81) 
+200 < D < 400 m 0.131 ±0.010 ( n = 5) 0.149 ±0.005 ( n = 7) 0.171 ±0.004 ( n = 22) 
+Mare (A + AB) Ejecta (A + AB) Highlands (A + AB) Smooth plains (A + AB) 
+40 < D < 100 m 0.118 ±0.002 ( n = 122) 0.140 ±0.004 ( n = 34) 0.135 ±0.004 ( n = 42) 0.157 ±0.008 ( n = 13) 
+100 < D < 200 m 0.138 ±0.004 ( n = 26) 0.151 ±0.005 ( n = 30) 0.160 ±0.004 ( n = 33) 0.175 ±0.008 ( n = 2) 
+200 < D < 400 m 0.156 ±0.006 ( n = 10) 0.182 ±0.005 ( n = 10) 0.166 ±0.007 ( n = 8) –
+0.4 < D < 10 km 0.219 ±0.004 ( n = 16) 0.207 ±0.009 ( n = 3) 0.188 ±0.003 ( n = 17) 0.204 ±0.006 ( n = 9) 
+Fig. 4. Depth and diameter relationships for all A-class simple craters included in 
+this study (black circles = NAC data; red squares = Kaguya data). Error bars estimate 
+uncertainties in depths and diameters derived from DTMs (using the methods de- 
+scribed in Section 2.1 ). In general, d/D ratios are near 0.2 for simple craters /2273 400 m 
+in diameter, but decrease with decreasing diameter. The color bars indicate the 
+best-ﬁt d/D ratios over the range of crater sizes indicated along the x -axis. 
+3. Results 
+Our analysis of 91 A-class, simple craters is consistent with 
+other recent assessments ( Stopar et al., 2012; Basilevsky et al., 
+2014; Daubar et al., 2014; Mahanti et al., 2014a ) in that d/D ra- 
+tios typically decrease with decreasing crater diameter for craters 
+/2272 400 m in diameter ( Fig. 4 ). For simple craters larger than 400 m–
+500 m in diameter, d/D ratios consistently cluster about a value of 
+0.21, consistent with the analysis of Fassett and Thomson (2014) . 
+There is no clear cutoff diameter where d/D ratios show a pre- 
+cipitous change from near 0.2 to a lower value, instead there is a 
+transitional range of diameters over which d/D ratios decrease, and 
+the average change in depth with respect to diameter is non-linear. 
+However, deviation from the 0.2 average is distinct for craters 
+< 200 m in diameter ( Fig. 4 ), and in general, the smaller (diame- 
+ter) a crater the more likely it is to have a signiﬁcantly lower d/D 
+ratio. 
+Extremely fresh craters (A-class) ranging from ∼400 m to 10 km 
+in diameter, however, typically exhibit d/D ratios near 0.2 ( Fig. 4 
+green bar), as expected of gravity-dominated crater excavation. The 
+0.2 d/D value is also the same as the often reported and ex- 
+pected depth-diameter relationship for fresh, simple craters ex- 
+hibiting few visual indicators of signiﬁcant post-cratering modiﬁ- 
+cation and degradation (e.g., Pike, 1977; Melosh and Ivanov, 1999; 
+Fassett and Thomson, 2014 ). The d/D ratios for the extremely fresh 
+A-class craters larger than 400 m in diameter range from 0.16 to 
+0.25 ( Fig. 4 green bar), which we interpret as natural variation in 
+d/D ratios. However, in excluding craters with highly variable rim 
+heights and low circularity, we have minimized any topographic 
+effects by omitting asymmetric craters formed on steep slopes 
+that are relatively shallow in proﬁle compared to normal craters, 
+and we have avoided any highly oblique impacts and low-velocity, 
+low-angle secondary impact craters ( Gault et al., 1965; Gault and 
+Wedekind, 1978; Stopar et al., 2014 ). 
+We did not observe any consistent difference in d/D ratios 
+between morphologically fresh craters with and without interior 
+impact melt ponds ( Fig. 5 A), consistent with previous observa- 
+tions ( Stopar et al., 2014 ), indicating that impact-generated melt 
+and breccia deposits inﬁll craters to similar degrees during crater 
+formation. We also noted that, in general, d/D ratios of craters 
+> 400 m in diameter were constant across different terrains; espe- 
+cially ejecta, impact melt, mare, and highland craters have mini- 
+mal to no difference in relative depths ( Fig. 5 ), as expected from 
+simple craters with little collapse during gravity-dominated exca- 
+vation ( Baldwin, 1967; Pike, 1980a; Holsapple, 1993 ). Thus, the ob- 
+served variation in d/D ratio for craters larger than roughly 400 m 
+in diameter is likely dominated by differences in impactor proper- 
+ties (density, porosity) and/or impact parameters (velocity, angle), 
+rather than target properties (e.g., slope, cohesiveness, strength, 
+porosity, and stratigraphy) (e.g., Gault et al., 1965; Oberbeck and 
+Quaide, 1967; Gault et al., 1968; Schultz et al., 1977; Gault and 
+Wedekind, 1978; Pike, 1980b; Holsapple, 1993; Housen and Hol- 
+sapple, 2003; Barnouin et al., 2011; Wünnemann et al., 2012; Su- 
+sorney et al., 2016 ). 
+3.2. Effects of target strength on small crater morphology 
+The transition from gravity-dominated to strength-dominated 
+crater excavation is thought to occur in the crater diameter range 
+of 20 0 m–40 0 m ( Schultz and Spencer, 1979; Melosh, 1989; Hol- 
+sapple, 1993; Neukum and Ivanov, 1994 ). As previous authors have 
+suggested (e.g., Stopar et al., 2012; Basilevsky et al., 2014; Daubar 
+et al., 2014; Mahanti et al., 2014a ), virtually all craters /2272 400 m in 
+diameter have DTM-derived d/D ratios < 0.2. Morphologically fresh 
+craters (A, AB, B) with diameters between 40 m and 100 m average 
+d/D ratios of ∼0.12; between 10 0 and 20 0 m in diameter, craters 
+average d/D ratios of ∼0.15; and between 200 and 400 m in di- 
+ameter, the average is ∼0.16 ( Table 4 , Fig. 6 ). This is in contrast 
+40 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+Fig. 5. Depths and diameters of fresh craters (classes A and AB) in this study (in- 
+cludes NAC and Kaguya results) as a function of target and ﬂoor materials: (A) only 
+craters with impact melt ponds. (B) Craters from terrains classiﬁed as mare, high- 
+lands, fresh ejecta, and impact melt. Error bars are smaller than the points in A 
+and are omitted from B for plot clarity; see Fig. 4 for representative uncertainties 
+of depth and diameter as a function of crater diameter. 
+Fig. 6. Depth and diameter relationships for all simple craters derived from NAC 
+DTMs in this study. Error bars estimate the systematic uncertainties in d/D ratios. 
+Differences in relative depths are minor between A, AB, and B craters. Most of the 
+C-class craters have signiﬁcantly lower d/D ratios ( ∼0.1, also see Mahanti et al., 
+2015 ) compared to fresher craters, with the exception of one larger crater that 
+maintains a d/D ratio approaching 0.2 (dark blue triangle upper right). 
+to the d/D ratios of larger morphologically fresh craters (with di- 
+ameters /2273 400 m), which are near 0.20. The best-ﬁt (determined 
+by linear, least-squares regression) d/D ratio is a function of both 
+diameter and the visually determined freshness classiﬁcation 
+( Table 4 ; Fig. 4 color bars). 
+The standard deviations reported on the ratios provide a qual- 
+itative estimate of the goodness of each ﬁt as well as a mea- 
+sure of the natural variation in d/D ratios; power law modeling 
+does not provide substantially improved ﬁts to the binned data, 
+and in some cases provides a poorer ﬁt. R -squared values for 
+both linear and power law ﬁts to the morphologically fresh craters 
+> 400 m in diameter are > 0.98. However, R -squared measures of 
+goodness-of-ﬁt for the smaller diameter bins are frequently < 0.98. 
+These bins typically contain relatively few craters with large nat- 
+ural variations in d/D ratio that likely represents a natural vari- 
+ation within the data and the limited sample ( n ) for some bins. 
+Therefore, the linear ﬁts can be interpreted as the most represen- 
+tative value of the d/D ratio for craters within a given diameter 
+bin. 
+Subdividing the data into general morphological classiﬁcations 
+based on crater shape (i.e., ﬂat ﬂoor, normal bowl-shape, or cen- 
+tral mound) reveals signiﬁcant variations in d/D ratios between dif- 
+ferent fresh, small crater morphologies. Fresh, normal bowl-shaped 
+craters have d/D ratios ∼0.17 for diameters ranging from 200 m to 
+400 m, ∼0.15 for diameters 10 0 m–20 0 m, and ∼0.13 for diameters 
+40 m–100 m ( Table 4 ; Fig. 4 pink, purple, and blue bars, respec- 
+tively). On the other hand, fresh, ﬂat-ﬂoored craters exhibit lower 
+d/Ds of ∼0.15, ∼0.13, and ∼0.11 for the same respective diame- 
+ter bins ( Table 4 ). Finally, fresh craters with central mounds ex- 
+hibit d/Ds of ∼0.13, ∼0.13, and ∼0.12, for these same diameter bins 
+( Table 4 ). Thus, fresh bowl-shaped craters are typically deeper than 
+other crater morphologies, and some of the scatter in d/D ratios of 
+small craters is due to varying crater shapes that result from tar- 
+get stratigraphy and strength heterogeneities (e.g., Oberbeck and 
+Quaide, 1967; Gault et al., 1968; Roddy, 1978; Kumar and Kring, 
+2008; Watters et al., 2011 ). 
+Average d/D ratios based on generalized pre-impact terrain 
+type (mare, highlands, ejecta, smooth plains) suggest different 
+d/D trends for different target materials ( Table 4 ). Mare craters 
+( < 200 m in diameter) tend to be on average shallower than other 
+craters, in part due to the increased frequency of target-related 
+inhomogeneity (i.e., layering) that results in mound, bench, and 
+ﬂat-ﬂoor morphologies. However, small craters < 200 m in diame- 
+ter on ejecta deposits and < 100 m in highlands terrains also are 
+shallower on average than those of the sampled smooth plains 
+deposits. These trends suggest that near-surface target properties, 
+with thickness and structure varying by location, play an important 
+role in crater morphology and d/D ratios. 
+The power law of Pike (1977) overestimates the d/D ratios of 
+craters with diameters /2272 400 m, which tend to fall increasingly 
+below a d/D of 0.2 as diameter decreases ( Fig. 7 ). On the other 
+hand, power law ﬁts to small lunar craters signiﬁcantly under- 
+estimate the d/D ratios of larger craters, including the ﬁts of 
+Daubar et al. (2014) , which were derived using NAC topography 
+at the Apollo 15 landing site and within Mare Ingenii of fresh 
+craters with diameters < 100 m (and thus meant to describe small 
+diameters). Fitting a single, simple function across the whole 
+diameter range generally poorly describes the entire range of 
+d/D ratios of simple lunar craters. Instead, we favor the linear 
+ﬁts provided above ( Table 4 ) that vary with diameter range and 
+degradation state, or alternatively site-speciﬁc power law ﬁts (e.g., 
+Daubar et al., 2014 ). More complex ﬁtting routines may be ap- 
+propriate for certain applications (e.g., Mahanti et al., 2014b ), but 
+linear ﬁtting (i.e., depth-to-diameter) eases geologic interpretation 
+of target and crater by allowing us to directly compare crater 
+depths to diameters when the effects of other possibly correlated 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 41 
+Fig. 7. Extremely fresh, A-class craters (this study) overlain with the power law ﬁt 
+of Pike (1977) for fresh, simple craters larger than a few hundred meters in diame- 
+ter, and the power law ﬁt of Daubar et al. (2014) for craters < 100 m in diameter at 
+the Apollo 15 landing site. 
+parameters such as pre-existing slope are minimized (as was done 
+here in the crater selection phase). 
+3.3. d/D Ratios as a function of degradation 
+These new results are generally consistent with the earlier re- 
+sults of Daubar et al. (2014) and Mahanti et al. (2014a) for small 
+crater morphologies; however, those studies did not rigorously ex- 
+clude the possible effects of degradation. Following the visual clas- 
+siﬁcation scheme used here, only minimal differences are observed 
+in d/D ratios for A-, AB-, and B-class craters within certain di- 
+ameter bins ( Table 4 ). The minimal d/D variations for craters (in 
+binned diameter ranges) combined with the presence of (unob- 
+scured) melt ponds on some crater ﬂoors, suggests that d/D ratios 
+are largely unaffected by minor to moderate degradation. Nonethe- 
+less, C-class craters are in all cases signiﬁcantly shallower than 
+fresher craters of the same diameter bin, consistent with current 
+models of progressive degradation (e.g., Basilevsky, 1976 ; Craddock 
+and Howard, 20 0 0; Basilevsky et al., 2014; Fassett and Thomson, 
+2014 ). 
+Two craters observed to form in the last few years (nick- 
+named “September Impact” ( Madiedo et al., 2014 ) and “New Crater 
+(43 m)”) are currently discernable in NAC DTMs, and should have 
+experienced virtually no degradation. However, these two craters 
+are very small in diameter (34 and 43 m, respectively); individ- 
+ual crater proﬁles that can be extracted from the DTMs have too 
+few pixels and are only 9 and 11 pixels in total, respectively. Thus, 
+we cannot derive meaningful d/D ratios for these craters using the 
+available NAC DTMs. 
+On the other hand, preliminary shadow length measurements 
+determined from two NAC images of each crater (one illuminated 
+from the east and one illuminated from the west) that are approx- 
+imately nadir-looking and orthorectiﬁed to the NAC DTMs, pro- 
+vide d/Ds of ∼0.17 and ∼0.18, respectively for “September Im- 
+pact” and “New Crater (43 m)”. The shadow-based depth estimates 
+come from images where the shadow length is within 10% of the 
+crater radius (i.e., shadow falls through center of crater ﬂoor), and 
+thus d/D can be estimated using the simple geometric solution 
+of Chappelow and Sharpton (2002 , their Eq. (2)). Using the solar 
+azimuth correction for parabolic-shaped craters ( Barnouin et al., 
+2012; Daubar et al., 2014 ) reduces the shadow-derived d/D ratios 
+to ∼0.16 and 0.17, respectively (derived from four images of each 
+crater). However, these d/D ratios are approximations as they have 
+unquantiﬁed uncertainties due to the effects of the underlying pre- 
+Fig. 8. Average pixel-to-pixel interior wall slopes and d/D ratios are correlated in 
+simple craters (includes NAC data only). Small (diameter < 500 m) C-class craters 
+have wall slopes < 16 ° (dark blue triangles). (For interpretation of the references to 
+color in this ﬁgure legend, the reader is referred to the web version of this article.) 
+Fig. 9. Interior wall slope (average pixel-to-pixel value; NAC data only) and crater 
+diameter are correlated in simple craters, where larger craters generally have 
+steeper slopes. Morphologically fresh craters (A, AB, B) with diameters < 200 m have 
+lower slopes ( ∼10 °–20 °, red ellipse) compared to larger, fresh, simple craters (slopes 
+∼20 °–30 °, gray ellipse). 
+existing topography on the shapes of the craters as well as their 
+shadow lengths. 
+To further assess the possible inﬂuence of any ongoing degra- 
+dation in A-class craters that would potentially result in relatively 
+shallower depths, particularly for the smallest craters, we con- 
+sidered wall-slope and diameter relationships. Generally, steeper 
+slopes should indicate younger craters, because crater walls be- 
+come less steep over time due to degradation processes (e.g., 
+Basilevsky, 1976; Basilevsky et al., 2014 ). We, like previous inves- 
+tigators, also observed a strong correlation between wall slope and 
+d/D ratio ( Fig. 8 ), where the deepest craters also have the steep- 
+est interior wall slopes. None of the C-class crater sample have in- 
+terior (pixel-to-pixel) wall slopes averaging greater than 16 ° (dark 
+blue dots in Fig. 8 ), with the exception of one large crater (diame- 
+ter > 3 km; dark blue dot upper right in Fig. 6 ) that still preserves 
+relatively steep wall slopes ∼20 ° ( Fig. 8 ) and elevated d/D ratios 
+∼0.17. 
+In general, there is a change in average slope for craters with 
+diameters ∼200 m and larger. Simple A, AB, and B craters of 
+this size have interior wall slopes averaging from 20 ° to 30 °, but 
+smaller craters have lower slopes ∼10 °–20 ° ( Fig. 9 ). We inter- 
+42 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+Fig. 10. Rim heights of representative craters as a function of diameter (from NAC 
+data only). A typical rim height to diameter ratio (h/D) for fresh simple craters is 
+∼0.04 (black line). Error bars estimate height measurement uncertainties. 
+pret this difference to potentially signify two different cratering 
+regimes: one for craters with diameters < 200 m (and correspond- 
+ing crater depths < 30 m), and another for larger craters (200 m–
+10 km in diameter). Fresh crater slopes, in general, are thought to 
+reﬂect the dynamic angle of repose of the target materials, and 
+typically are expected to be ∼30 °–36 ° in geologic materials (e.g., 
+cohesionless, angular sand grains), but crater wall slopes can be 
+steeper where cliffs of coherent material are present (e.g., Mitchell 
+et al., 1972; Wagner et al., 2013 ). Correlations between wall slope 
+and d/D ratio are anticipated in the case of differing tar get mate- 
+rials (e.g., fragmental ejecta and intact rock), where craters with 
+lower slopes and wider rims form in less cohesive target materials 
+(e.g., Watters et al., 2015 ). Alternatively, ongoing degradation may 
+have decreased small crater slopes (these craters are also relatively 
+shallower than their larger counterparts), possibly enhanced due 
+to near-surface material properties (such as cohesiveness, porosity, 
+grain size) that promote mass wasting into the crater. 
+The lack of large differences in d/D ratios and average interior 
+wall slopes amongst the A- and AB-class craters for any given di- 
+ameter range (e.g., Figs. 2, 6, 8, 9 , Table 4 ) suggests that minor 
+amounts of ongoing degradation have not signiﬁcantly affected the 
+d/D ratios. If it had, we would expect to observe stronger corre- 
+lations as a function of visual degradation state. Additionally, the 
+presence of unmodiﬁed impact melt ponds in the ﬂoors of many A 
+and AB-class craters, and the similarity of the d/D ratios of these 
+craters to those without melt ponds, suggest that degradation has 
+not radically modiﬁed the d/D ratios of A and AB-class craters from 
+their original post-crater-formation values. 
+3.4. Rim heights 
+Rim-height to diameter ratios (measured above the surround- 
+ing terrain baseline for a subset of craters) of morphologically fresh 
+craters (A, AB, B) do not vary much with crater diameter ( Fig. 10 ) 
+and are fairly constant. Extremely fresh craters (A) have a best- 
+ﬁt rim height to crater diameter ratio (h/D) of ∼0.04, consistent 
+with previous observations ( Pike, 1977 , 1980a ). The similar h/D ra- 
+tios of AB-class craters further suggests only minor differences in 
+degradation between the A and AB crater classiﬁcations. From the 
+present data ( Fig. 10 ), however, it cannot be conclusively deter- 
+mined whether or not there is a signiﬁcant decrease in h/D ratios 
+for craters smaller than a few hundred meters in diameter signify- 
+ing a change in target properties or cratering regime, because the 
+rim heights cannot be reliably measured for small craters (the un- 
+certainties are too large). The measured rim heights are roughly 
+20% of the overall crater depths, and we did not observe any vari- 
+ation as a function of diameter within the uncertainty of the data, 
+which includes craters ranging from 65 m to 10 km in diameter. 
+4. Discussion 
+There are many factors that might affect crater d/D ratios, in- 
+cluding original target and impactor properties and parameters as 
+well as subsequent degradation processes (such as bombardment, 
+inﬁlling, faulting, and downslope creep). We investigate three of 
+these key factors: crater degradation, target properties, and sec- 
+ondary impact cratering. First, we assess the degree of degrada- 
+tion necessary to account for the observed d/D ratios ∼0.12–0.15 of 
+craters with diameters < 400 m. Then, we analyze the morpholo- 
+gies of young craters superposed on Tycho crater melt pond de- 
+posits, where there is expected to be limited regolith and post- 
+cratering degradation to investigate how crater d/D ratios vary 
+from the global values. Finally, we evaluate whether nearly circular 
+secondary impacts could account for the observed low d/D ratios 
+of small diameter craters, including craters on Tycho crater ejecta. 
+4.1. Sensitivity of d/D ratios to degradation 
+Previous studies (e.g., Ross, 1968; Basilevsky, 1976; Soderblom 
+and Lebofsky, 1972; Moore et al., 1980 and references therein, 
+Craddock and Howard, 20 0 0; Fassett and Thomson, 2014 ) suggest 
+that crater d/D ratios decrease due to inﬁlling of the ﬂoor and ero- 
+sion of the crater rim. The two studied new craters (“September 
+Impact” and “New Crater (43 m)”), both very small in diameter 
+(less than 50 m) and relatively deep compared to the global av- 
+erage (especially when compared to other craters 40–100 m in di- 
+ameter), suggest that perhaps many small, morphologically fresh 
+craters may indeed have initial post-cratering d/D ratios near ∼0.2, 
+but degrade relatively rapidly after formation, transforming to the 
+more common value of 0.13, a process that would be affected by 
+local topography and coherence of target materials. 
+As anticipated, minor changes in the rim heights, depths, and/or 
+apparent diameters of small craters (e.g., those with diameters < 
+few hundred meters) more strongly affect the d/D parameter than 
+do similar changes in larger craters ( Table 5 ). A change in the ap- 
+parent depth of 5 m (or 25%) for a 100-m diameter crater reduces 
+its d/D ratio from 0.2 to 0.15, whereas changes of 25 m and 100 m, 
+respectively, are needed to reduce the d/D ratios of 500-m and 
+20 0 0-m diameter craters to a similar ratio. As a result of differ- 
+ences in scale and volume, larger craters degrade (inﬁll and erode) 
+more slowly than smaller craters (e.g., Basilevsky, 1976; Moore 
+et al., 1980; Fassett and Thomson, 2014 ). 
+Given that topographic lows, such as crater ﬂoors, accumulate 
+material from higher upslope, it is, therefore, plausible that the 
+ﬂoor of a fresh crater (or other topographic low at the base of 
+a steep landform) would inﬁll at a relatively fast rate as long 
+as slopes remain steep (e.g., Ross, 1968; Swann et al., 1972; 
+Basilevsky, 1976 ). The correlation between d/D ratio and average 
+crater wall slopes ( Fig. 8 ) is also consistent with previous degra- 
+dation models, and suggests a connection between the shallow- 
+ing mechanism and stability of crater walls. There are two impor- 
+tant implications: (1) crater size frequency distributions (CSFDs) of 
+crater ﬂoors (or other areas where material accumulates) are likely 
+to be unreliable due to relatively rapid resurfacing—a  problem that 
+could be exacerbated by counting in small, topographically con- 
+ﬁned areas lacking large craters; and (2) crater ﬂoor materials (in- 
+cluding impact melt ponds) can be obscured faster than exterior 
+ejecta and melt-rocks. Previously, Stopar et al. (2014) observed that 
+impact melt ﬂows on the rims of degraded craters (e.g., B-class) 
+are more often preserved than melt on the ﬂoors of similarly aged 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 43 
+Table 5 
+Sensitivity of d/D ratios to changes in apparent depth. 
+Change in apparent 
+depth (m) 
+Small crater 
+example 
+Intermediate crater 
+example 
+Large crater 
+example 
+0 Initial diameter (m) 100 500 20 0 0 
+Initial depth (m) 20 100 400 
+Initial d/D ratio 0.20 0.20 0.20 
+−5 Diameter at t 1 (m) 100 500 20 0 0 
+Depth at t 1 (m) 15 95 395 
+Delta (%) ∗ −25% −5% −1% 
+d/D at t 1 0.15 0.19 0.20 
+−10 Diameter at t 2 (m) 100 500 20 0 0 
+Depth at t 2 (m) 10 90 390 
+Delta (%) ∗ −50% −10% −3% 
+d/D at t 2 0.10 0.18 0.20 
+−25 Diameter at t 3 (m) 500 20 0 0 
+Depth at t 3 (m) 75 375 
+Delta (%) ∗ −25% −6% 
+d/D at t 3 0.15 0.19 
+−100 Diameter at t 4 (m) 500 20 0 0 
+Depth at t 4 (m) 0 300 
+Delta (%) ∗ −100% −25% 
+d/D at t 4 0 0.15 
+−200 Diameter at t 5 (m) 20 0 0 
+Depth at t 5 (m) 200 
+Delta (%) ∗ −50% 
+d/D at t 5 0.1 
+t 1 , t 2 , t 3 , … represent  arbitrary sequential time steps. 
+∗ Change from initial depth. 
+craters, and that a signiﬁcant number of impact melt ponds on the 
+ﬂoors of craters 1 km–5 km in diameter are relatively rapidly ob- 
+scured by mass wasting even though the crater remains morpho- 
+logically fresh overall. 
+4.2. Young ejecta and target properties 
+Ejecta of young craters are some of the most recently emplaced 
+materials on the Moon, and as such provide a stratigraphic marker. 
+Here, we focus on the continuous ejecta and impact melt pools 
+superposed on the rim of Tycho crater ( Fig. 11 ), which have an 
+estimated age of ∼85–110 Ma ( Stöﬄer and Ryder, 2001; Hiesinger 
+et al., 2012 ). There are several factors that complicate interpreta- 
+tions of crater morphologies: ﬁrst, many of the craters on these 
+ejecta could be self-secondary impacts (e.g., Shoemaker et al., 
+1968 ) with lower impact velocities or could be formed from clus- 
+ters of impacting ejecta, potentially affecting crater d/D ratios. Hy- 
+drocode models suggest a complex relationship between impact 
+velocity and crater shape ( Bray et al., 2015 ), complicating inter- 
+pretations of crater morphology from presumed impact velocity. 
+However, to minimize this effect, we only included highly circu- 
+lar craters. A more diﬃcult uncertainty to address, ejected mate- 
+rials are chaotically emplaced and may be a complex mixture of 
+component materials with variable thicknesses that are diﬃcult to 
+characterize. 
+All of the studied craters on Tycho crater ejecta (and ejected 
+melt) are < 500 m in diameter. The melt ponds also exhibit a 
+unique crater morphology ( Fig. 12 ); pan craters are small (here, 
+diameters < 200 m) and shallow (d/D ∼0.10) with a discontinu- 
+ous and irregular rim, as previously described by Schultz and 
+Spencer (1979) . The occurrence of pan craters on impact melt 
+ponds implies that at some point a signiﬁcant strength inhomo- 
+geneity existed in the target, such as a solidiﬁed melt crust over 
+molten melt, or an extremely thin regolith over competent rock 
+( Schultz and Spencer, 1979; Plescia, 2015; van der Bogert et al., 
+2017 ). Here we focus on the more typical fresh crater morpholo- 
+gies that occur in all of the Tycho rim deposits, including melt 
+ponds and other ejecta (either melt-rock, breccias, or a mixture of 
+materials); their morphologic and albedo characteristics are most 
+similar to the global A-class subset of craters. The co-occurrence 
+of the A-class and pan craters on the same melt deposits suggests 
+a possible evolution of near-surface properties over time (for ex- 
+ample, as melt solidiﬁed and target properties changed, or regolith 
+formation on the melt pond). 
+The d/D ratios of the Tycho rim craters range from 0.12 to 0.22, 
+with little measurable difference between craters formed in con- 
+tinuous ejecta, melt-rock veneer, or ponded melt deposits, with 
+the exception of the pan type ( Fig. 13 ), which only occur in melt 
+ponds and are signiﬁcantly shallower (see also Plescia, 2015 ). The 
+fresh Tycho rim craters (A and AB binned to improve statistics as 
+the number of craters is relatively low for both classes; n = 27) ex- 
+hibit d/D ratios of ∼0.15 and 0.16 for the crater diameter bins of 
+40 m–100 m ( n = 18) and 100 m–200 m ( n = 8), respectively. These 
+ratios are steeper than the values for the global averages of simi- 
+larly sized fresh, simple craters ( Table 4 ; Fig. 4 blue bar). The rela- 
+tive depths of the superposed Tycho rim craters < 200 m in diame- 
+ter may reﬂect target material properties divergent from the global 
+average, or alternatively, their relative freshness. 
+The relatively deep craters observed on the rim of Tycho 
+crater have predicted excavation depths up to ∼20 m. Tycho ejecta 
+deposited on the crater rim is expected, from scaling relation- 
+ships, to be about ∼140 m thick ( t ), following the power law of 
+McGetchin et al. (1973) : 
+t = 0 . 14 r t 
+0 . 74 ( d/ r t ) 
+−3 . 0 (2) 
+assuming a transient crater radius ( r t ) of 38 km ( Pike, 1967 ) and 
+a radial distance from crater center ( d ) of 50 km. However, the 
+ejecta could be signiﬁcantly thinner than this model predicts, 
+perhaps as much as a factor of four ( Sharpton, 2014 ). Even in 
+this case, it is still reasonable to expect that craters < 200 m in 
+diameter near the ﬁnal rim crest would only excavate (i.e., upper 
+20 m) of Tycho ejecta ( > 35 m in thickness). The high d/D ratios, 
+combined with the presence of abundant ejected blocks (e.g., 
+Fig. 12 A), suggest impact into a deposit with some cohesion and 
+44 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+Fig. 11. Map-projected NAC images (white outlines) superposed on WAC morphol- 
+ogy basemap. These NAC images (M1147195883/M1147202997 and M1101274983/ 
+M1101282126) are the basis of a DTM mosaic on the SE rim of Tycho crater. Blue 
+outlines indicate regions mapped as predominantly impact melt rock at the sur- 
+face. (For interpretation of the references to color in this ﬁgure legend, the reader 
+is referred to the web version of this article.) 
+strength (e.g., a melt component or larger Tycho ejecta blocks) and 
+minimal to no surﬁcial regolith layer. However, a variety of crater 
+shapes, including bench morphologies, are also observed (this 
+work, Plescia, 2015; van der Bogert et al., 2017 ) in Tycho ejecta 
+and melt deposits that suggest at least some near-surface layering 
+and contrasts in material properties within the depths sampled by 
+the craters (e.g., Senft and Stewart, 2007 ). 
+Diviner Lunar Radiometer Experiment (DLRE) data can be used 
+to identify areas of elevated rock abundances and nighttime sur- 
+face temperatures that correspond to young ( < 1 Ga) rocky crater 
+deposits, including impact melt and large ( > 1 m in diameter) 
+ejecta blocks (e.g., Bandﬁeld et al., 2011; Greenhagen et al., 2013; 
+Bandﬁeld et al., 2013; Ghent et al., 2014 ). In contrast, regolith 
+has relatively low nighttime temperatures and rock abundances 
+(e.g., Bandﬁeld et al., 2011 ). The rock abundances and nighttime 
+temperatures of the Tycho rim ejecta within the area of the 
+NAC DTMs indicate contiguous areas of elevated temperatures and 
+rock abundances ( ∼0.02–0.05 areal fraction) compared to materials 
+more distant from the rim, which exhibit ∼1% areal fraction rocks 
+( Bandﬁeld et al., 2011 ). These patches are consistent with ∼100 Ma 
+rocky ejecta and impact melt with some regolith buildup, partic- 
+ularly on the topographically ﬂatter melt ponds ( Bandﬁeld et al., 
+2011; Ghent et al., 2014 ). 
+The Tycho melt ponds (e.g., Fig. 11 ), with thicknesses exceeding 
+the excavation depths of most superposed craters (inferred from 
+the presence of associated impact blocks in NAC images), are inter- 
+preted as largely composed of impact melt rock with signiﬁcantly 
+greater cohesive strength than breccias and regolith layers. Com- 
+paring superposed crater diameters and CSFDs on Tycho ejecta and 
+melt ponds, van der Bogert et al. (2017) demonstrated that craters 
+< 1 km in diameter (but the range is dependent on material prop- 
+erties) are indeed sensitive to target properties such as effective 
+material strength, where smaller diameter craters form in stronger 
+targets (such as coherent impact melt ponds) when compared to 
+weaker targets (such as brecciated ejecta). The d/D ratios, how- 
+ever, seem to be less sensitive indicators of target strength than are 
+crater diameters, as we could not differentiate the ejecta targets 
+from those of melt ponds on the rim of Tycho crater by analyzing 
+Fig. 12. Type examples of crater morphologies identiﬁed on the rim of Tycho crater 
+(see also Plescia, 2015; van der Bogert et al., 2017 ). (A) Crater on mixed target (e.g., 
+melt and other ejecta); diameter ∼90 m (NAC M172983134L). (B) Shallow, irregular 
+crater on a relatively thick impact melt deposit (sometimes referred to as a “pan”
+crater); diameter ∼115 m (NAC M172983134R). 
+d/D ratios alone ( Fig. 13 ). However, expected strength differences 
+could be minimized by the presence of abundant impact melt in 
+the ejecta (e.g., Fig. 12 A), or other material properties (e.g., breccia- 
+tion or porosity) that result in similar effective strengths between 
+the two target types. 
+4.3. On the possibility of secondary cratering 
+It was previously suggested that many craters < 1 km in di- 
+ameter could be secondary craters, especially those smaller than 
+a few hundred meters in diameter ( Shoemaker, 1962; Pike and 
+Wilhelms, 1978; McEwen and Bierhaus, 2006 ). Previous research 
+has further suggested that secondary craters are generally rela- 
+tively shallow with d/D ratios ∼0.1 ( Pike and Wilhelms, 1978; Pike, 
+1980a; McEwen and Bierhaus, 2006; Susorney et al., 2016 ), and 
+even secondary craters distant from their parent craters have been 
+reported to have d/Ds ∼0.1 (e.g., Wilcox et al., 2005; Daubar et al., 
+2014 ). If d/D ratios of secondary craters are about half of those 
+of primary craters, then a d/D ratio of ∼0.2 might be diagnos- 
+tic of a fresh, primary simple crater (e.g., Basilevsky, 1976; Pike, 
+1977; Pike and Wilhelms, 1978 ). On the other hand, a d/D ra- 
+tio ∼0.1 might indicate either a secondary crater or a degraded 
+primary. 
+The current cratering rates for the Moon (e.g., Oberst et al., 
+2012; Speyerer et al., 2016 ) and Mars ( Daubar et al., 2014 ), as well 
+as terrestrial airbursts ( Brown et al., 2013 ), suggest that signiﬁ- 
+cant numbers of small, primary impact craters are forming today, 
+and likely formed over recent geologic time; thus, the entire small, 
+shallow lunar crater population (i.e., nearly complete lack of small 
+craters with d/Ds ∼0.2) cannot be explained as resulting from sec- 
+ondary impacts. On the other hand, many of the small craters on 
+the rim of Tycho crater may be secondary or self-secondary craters 
+but, if so, their d/D ratios are not measurably less than the global 
+population (excluding the pan type) as would be predicted from 
+the previous work of Pike and Wilhelms (1978) ( Fig. 13 ). 
+In the course of our study, we identiﬁed 27 fresh craters that 
+are probable secondary impacts, based on clustering, locations in 
+known secondary ﬁelds, and/or herringbone ejecta patterns angled 
+away from the primary crater. These craters range from 40 to 
+175 m in diameter; the measured d/D ratios of these secondary 
+craters average ∼0.13. Average d/D ratios of secondary craters were 
+reported previously as ∼0.10 for craters larger than 300 m in diam- 
+eter, and ∼0.12 for craters less than 300 m in diameter ( Pike and 
+Wilhelms, 1978; Pike, 1980a ), which is comparable to our average 
+of 0.13 for small, fresh secondary craters. Ratios of d/D = 0.12–0.13 
+are, however, also within the range typical of the global sample 
+of morphologically fresh (A, AB, B) craters of similar diameter 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 45 
+Fig. 13. Depth and diameter relationships of fresh craters with diameters < 500 m 
+superposed on the Tycho rim. Blue circles indicate impact craters in a ponded melt- 
+rock target, but that lack pan morphologies (green triangles). Diamonds indicate 
+craters formed outside the coherent melt ponds on the rim of Tycho crater, where, 
+based on NAC images, there is an unquantiﬁed but possibly signiﬁcant component 
+of solidiﬁed melt. Pan craters are signiﬁcantly shallower (d/D ∼0.1) than typical im- 
+pact craters. Uncertainties not shown for all craters in order to preserve plot clarity; 
+see Fig. 4 for representative uncertainties of depth and diameter as a function of 
+crater diameter. 
+( Table 4 ; Fig. 4 blue bar). Thus, as previously suggested, d/D ratio 
+alone is not a unique differentiator of secondary and primary 
+craters at this scale ( Baldwin, 1965; Bouska, 1968; Pike, 1980a ). 
+4.4. Data synthesis 
+The observed morphologies of small fresh craters are consis- 
+tent with the presence of strength discontinuities in the targets, 
+affecting both crater excavation ﬂow as well as modiﬁcation, in- 
+cluding collapse or mass wasting (e.g., Schultz and Spencer, 1979; 
+Senft and Stewart, 2007 ). For example, layers of weaker materials 
+can more readily slide from crater walls, inﬁlling crater ﬂoors and 
+creating benches of more resistant wall materials (e.g., Oberbeck 
+and Quaide, 1967; Senft and Stewart, 2007 ). The onset diameter of 
+crater excavation ﬂow dominated by the strength properties of the 
+target occurs when crater growth is limited by target resistance 
+(e.g., Melosh, 1989; Holsapple, 1993 ). The decreasing d/D ratios 
+with decreasing crater diameters that we observe are consistent 
+with a strength-to-gravity-dominated transition zone in the range 
+of 20 0 m–40 0 m craters (e.g., Schultz and Spencer, 1979; Melosh, 
+1989; Holsapple, 1993; Neukum and Ivanov, 1994 ). Yet, the tran- 
+sition zone over which strength properties have increasing rela- 
+tive effects is still loosely constrained due to complicating factors 
+such as variability and complexity of layering, scale-dependency of 
+material properties, and impact-induced changes in surface mate- 
+rials (e.g., Housen, 2003; Senft and Stewart, 2007 ). Recent models 
+of impact cratering into variously layered targets have suggested 
+that the inclusion of weak layers results in more dramatic changes 
+to crater morphology than layers of stronger or similar-strength 
+materials ( Senft and Stewart, 2007 ). In general, weaker and less 
+cohesive materials tend to result in wider craters with less steep 
+and lower rims (e.g., Senft and Stewart, 2007; Watters et al., 2015 ) 
+and a reduction of ejecta blocks (e.g., Neukum and Ivanov, 1994; 
+Wilcox et al., 2005 ). 
+We also observed a distribution of interior crater wall slopes 
+that is correlated to diameter range ( Fig. 9 ), where craters /2272 200 m 
+in diameter in a variety of terrains (highlands, mare, etc.) have 
+lower interior wall slopes ( < 20 °) compared to larger craters (20 °–
+30 °). The smaller crater cavities are sensitive to strength contrasts 
+at shallower depths (up to ∼20 m assuming an excavation depth 
+of 10% of the transient crater diameter) compared to their larger 
+counterparts, suggesting that a widespread surface layer could 
+strongly inﬂuence the morphologies of craters less than a few hun- 
+dred meters in diameter. The lower crater wall slopes associated 
+with craters smaller than /2272 200 m in diameter also suggest that 
+near-surface materials may be prone to enhanced wall collapse 
+and/or mass wasting after crater excavation, consistent with a gen- 
+eralized, well-developed fragmental regolith layer. 
+The thickness of the upper-most fragmental layer may be 
+less than a meter on young deposits like Tycho impact melt 
+( Shoemaker et al., 1968; Cintala and McBride, 1995; Bandﬁeld 
+et al., 2011; Ghent et al., 2014 ), and ranges to more than 10 or 20 m 
+in highland terrains (e.g., Hörz et al., 1991 ). Small impact craters 
+(D < 500 m) on the Tycho rim are steeper and deeper than most 
+similarly sized craters, consistent with a more coherent, perhaps 
+melt-rich, surface deposit (e.g., Watters et al., 2015 ). Experiments 
+suggest that porosity can have a signiﬁcant effect on d/D ratios and 
+that models overestimate crater depths in porous, granular mate- 
+rials (e.g., Housen and Holsapple, 2003; Wünnemann et al., 2011 ). 
+Relatively low d/D ratios extending to larger crater diameters (few 
+hundred meters) in the global sample of craters could be consis- 
+tent with a thicker (though variable) porous outer layer (e.g., a re- 
+golith). However, the relative effects of porosity on crater shape at 
+this scale are not yet well quantiﬁed. 
+5. Conclusions 
+We examined the morphometries of a wide range of simple 
+craters, each measured using the same technique and type of to- 
+pographic data, providing a uniﬁed analysis across a wide range 
+of crater diameters (40 m–10 km). Extremely fresh simple craters, 
+most with diameters < 400 m, exhibit d/D ratios signiﬁcantly below 
+0.2; whereas larger-scale craters (diameters 400 m–10 km) have 
+d/D ratios averaging around 0.21. We also observed that d/D ratios 
+on average decrease with decreasing crater diameter, where most 
+fresh craters /2272 100 m exhibit d/D ratios ∼0.11–0.12, compared to 
+0.15–0.17 for craters 10 0 m–40 0 m in diameter ( Table 4 ; Fig. 4 blue 
+and purple-pink bars, respectively). Thus, relatively deep, small 
+craters are uncommon on the lunar surface. Small craters with 
+d/Ds near 0.2 can be interpreted as either exceedingly young or 
+unique in impact conditions. 
+The gradual change in d/D ratio across the diameter range 
+of 20 0 m–40 0 m is consistent with a transitional zone progress- 
+ing from gravity-dominated to strength-dominated excavation 
+(e.g., Schultz and Spencer, 1979; Melosh, 1989; Holsapple, 1993; 
+Neukum and Ivanov, 1994 ). We interpret the decreasing d/D ra- 
+tios (along with the decreased crater wall slopes) for increas- 
+ingly smaller craters as due to, at least in part, the presence 
+of a fragmental, unconsolidated surface layer (regolith) to which 
+smaller craters are most sensitive, and a layer whose thickness 
+and complexity varies with local geology and surface evolution 
+( Wilcox et al., 2005 ). In addition, a sample of small, fresh craters 
+superposed on the young impact ejecta at the rim of Tycho crater, 
+reveal steeper and deeper craters than average, consistent with 
+relatively little regolith, their relative freshness, and/or a cohesive 
+ejecta deposit that is likely melt-rich. 
+Clearly, untangling initial crater morphologies (those existing 
+immediately after crater excavation, including any gravity-driven 
+wall collapse and modiﬁcation of the transient cavity) from shape 
+changes resulting from ongoing degradation is not straightforward. 
+To further complicate interpretations, the structure of the lunar 
+surface is generally very complex and variable, including the pres- 
+ence, thickness, and composition of layering and target property 
+variations (e.g., cohesion, porosity, grain size, shear strength, and 
+pre-existing weaknesses). Geologic complexity, degradation pro- 
+46 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+cesses, and impact parameters, may all combine to homogenize 
+d/D ratios of simple craters on the global scale. Even secondary 
+craters, which can result from signiﬁcantly lower energy impacts, 
+have d/D ratios that can be confused with those of primary craters. 
+Our observations suggest that d/D ratios and crater shapes can 
+be employed to establish only relatively large strength contrasts 
+between different lunar terrains and regional deposits within the 
+near surface (depths a few tens of meters or less). In the future, 
+minor variations in morphology observed across different terrain 
+types can be explored in further detail, from which we may be able 
+to glean additional insights into cratering and degradation pro- 
+cesses, as well as crater scaling in different materials and the ef- 
+fects of layering. Crater shapes may not be only sensitive to the ini- 
+tial near-surface target properties such as cohesion, shear strength, 
+angle of repose, porosity and fragmentation, but may also be al- 
+tered in the impact cratering process itself (e.g., Housen, 2003; 
+Wünnemann et al., 2011 ). However, future studies combining other 
+morphologic features (such as proﬁle shapes) and CSFDs with d/D 
+ratios may yield additional insight into local and regional near- 
+surface properties, layer thicknesses, timing of emplacement, and 
+stratigraphy. 
+Acknowledgments 
+The authors gratefully recognize the effort s of the LRO and 
+LROC Teams, whose actions are critical to the acquisition and gen- 
+eration of data products for scientiﬁc analysis. This work was sup- 
+ported by the NASA Lunar Reconnaissance Orbiter project. We also 
+thank Caleb I. Fassett and three anonymous reviewers for their 
+helpful insights and comments that improved this manuscript. The 
+data underlying the ﬁgures and tables are provided in the supple- 
+mentary materials. This is Lunar and Planetary Institute contribu- 
+tion number 2032. 
+Supplementary materials 
+Supplementary material associated with this article can be 
+found, in the online version, at doi:10.1016/j.icarus.2017.05.022 . 
+References 
+Arthur, D.W.G. , 1974. Lunar crater depths from orbiter IV long-focus photographs. 
+Icarus 23, 116–133 . 
+BAE Systems, 2009. SOCET SET User’s Manual, version 5.5. 
+Baldwin, R.B. , 1965. The crater diameter-depth relationship from Ranger VII pho- 
+tographs. Astron. J. 70, 545–547 . 
+Baldwin, R.B. , 1967. Ranger VIII and gravity scaling of lunar craters. Science 157, 
+546–547 . 
+Bandﬁeld, J.L., Ghent, R.R., Vasavada, A.R., Paige, D.A., Lawrence, S.J., Robinson, M.S., 
+2011. Lunar surface rock abundance and regolith ﬁnes temperatures derived 
+from LRO Diviner Radiometer data. J. Geophys. Res: Planets 116. doi: 10.1029/ 
+2011JE003866 . 
+Bandﬁeld, J.L. , Cahill, J.T.S. , Carter, L.M. , Greenhagen, B.T. , Neish, C.D. , Patterson, G.W. , 
+Petro, N.E. , Paige, D.A. , 2013. A highly unusual series of young impact melts and 
+rocky surfaces antipodal to Tycho crater. Lunar and Planetary Science Confer- 
+ence abstract 1770 . 
+Barnouin, O.S. , Ernst, C.E. , Heinick, J.T. , Sugita, S. , Cintala, M.J. , Crawford, D.A. , Mat- 
+sui, T. , 2011. Experimental results investigating the impact velocity effects on 
+crater growth and the transient crater diameter-to-depth ratio. Lunar and Plan- 
+etary Science Conference abstract 2258 . 
+Barnouin, O.S., Zuber, M.T., Smith, D.E., Neumann, G.A., Herrick, R.R., Chappelow, J.E., 
+Murchie, S.L., Procker, L.M., 2012. The morphology of craters on Mercury: results 
+from MESSENGER ﬂybys. Icarus 219. doi: 10.1016/j.icarus.2012.02.029 . 
+Bart, G.D. , 2014. The quantitative relationship between small impact crater morphol- 
+ogy and regolith depth. Icarus 235, 130–135 . 
+Bart, G.D. , Nickerson, R.D. , Lawder, M.T. , Melosh, H.J. , 2011. Global survey of lunar 
+regolith depths from LROC images. Icarus 215, 4 85–4 90 . 
+Basilevsky, A.T. , 1976. On the evolution rate of small lunar craters. In: Proceedings 
+of the 7th Lunar and Planetary Science Conference, pp. 1005–1020 . 
+Basilevsky, A.T. , Kreslavsky, M.A. , Karachevtseva, I.P. , Gusakova, E.N. , 2014. Mor- 
+phometry of small impact craters in the Lunokhod-1 and Lunokhod-2 study ar- 
+eas. Planet Space Sci 92, 77–87 . 
+Bouska, J. , 1968. Crater diameter-depth relationship from Ranger lunar charts. Bull. 
+Astron. Inst. Czechoslovakia 19, 229–232 . 
+Boyce, J.M. , Dial, A.L. , 1975. Relative ages of ﬂow units in Mare Imbrium and Si- 
+nus Iridum. In: Proceedings of the 6th Lunar and Planetary Science Conference, 
+pp. 2585–2595 . 
+Boyce, J.M. , Mouginis-Mark, P. , Garbeil, H. , 2005. Ancient oceans in the northern 
+lowlands of Mars: evidence from impact crater depth/diameter relationships. J. 
+Geophys. Res. 110, E03008 . 
+Boyce, J.M. , Mouginis-Mark, P. , Garbeil, H. , 2004. Predicted effects of surface pro- 
+cesses on Martian impact crater depth/diameter relationships. Lunar and Plane- 
+tary Science Conference abstract 1816 . 
+Bray, V.J. , Schenk, P.M. , 2015. Pristine impact crater morphology on Pluto – expec- 
+tations for New Horizons. Icarus 246, 156–164 . 
+Brown, P.G. , Assink, J.D. , Astiz, L. , Blaauw, R. , Boslough, M.B. , Borovicka, J. , 
+Brachet, N. , Brown, D. , Campbell-Brown, M. , Ceranna, L. , Cooke, W. , de 
+Groot-Hedlin, C. , Drob, D.P. , Edwards, W. , Evers, L.G. , Garces, M. , Gill, J. , 
+Hedlin, M. , Kingery, A. , Laske, G. , Le Pichon, A. , Mialle, P. , Moser, D.E. , Saffer, A. , 
+Silber, E. , Smets, P. , Spalding, R.E. , Spurný, P. , Tagliaferri, E. , Uren, D. , Weryk, R.J. , 
+Whitaker, R. , Krzeminski, Z. , 2013. A 500-kiloton airburst over Chelyabinsk and 
+an enhanced hazard from small impactors. Nature 503, 238–241 . 
+Chappelow, J.E. , Sharpton, V.L. , 2002. An improved shadow measurement technique 
+for constraining the morphometry of simple impact craters. Meteorit. Planet. 
+Sci. 37, 479–786 . 
+Cintala, M.J., McBride, K.M., 1995. Block distributions on the lunar surface: com- 
+parison between measurements obtained from surface and orbital photography, 
+NASA Tech. Mem. 104804, pp. 41. 
+Cintala, M.J. , Wood, C.A. , Head, J.W. , 1977. The effects of target characteristics on 
+fresh crater morphology –p r e l i m i n a r y results for the Moon and Mercury. In: 
+Proceedings of the 8th Lunar and Planetary Science Conference, pp. 3409–3425 . 
+Craddock, R.A. , Howard, A.D. , 20 0 0. Simulated degradation of lunar impact craters 
+and a new method for age dating farside mare deposits. J. Geophys. Res. 105, 
+20387–20401 . 
+Daubar, I.J. , Atwood-Stone, C. , Byrne, S. , McEwen, A.S. , Russell, P.S. , 2014. The mor- 
+phology of small fresh craters on Mars and the Moon. J. Geophys. Res. Planets 
+119, 2014JE004671 . 
+Dundas, C.M. , Keszthelyi, L.P. , Bray, V.J. , McEwen, A.S. , 2010. Role of material prop- 
+erties in the cratering record of young platy-ridged lava on Mars. Geophys. Res. 
+Lett. 37, L12203 . 
+Fassett, C.I. , Thomson, B.J. , 2014. Crater degradation on the lunar maria: topographic 
+diffusion and the rate of erosion on the Moon. J. Geophys. Res. Planets 119, 
+2014JE004698 . 
+Fa, W. , Liu, T. , Zhu, M.-H. , Haruyama, J. , 2014. Regolith thickness over Sinus 
+Iridum: results from morphology and size-frequency distribution of small im- 
+pact craters. J. Geophys. Res. Planets 119, 1914–1935 . 
+Gault, D.E. , Quaide, W.L. , Oberbeck, V.R. , 1965. Interpreting Ranger photographs 
+from impact cratering studies. In: Hess, W.N., Menz, D.H., O’Keefe, J.A. (Eds.), 
+The Nature of the Lunar Surface, Proceedings of the 1965 IAU-NASA Symposium 
+at GSFC. Johns Hopkins Press, Baltimore, MD . 
+Gault, D.E. , Quaide, W.L. , Oberbeck, V.R. , 1968. Impact cratering mechanics and 
+structures. In: French, B.M., Short, N.M. (Eds.), Shock Metamorphism of Natu- 
+ral Materials. Mono Book Corp., Baltimore, pp. 87–99 . 
+Gault, D.E., Wedekind, J.A., 1978. Experimental studies of oblique impact, in: Pro- 
+ceedings of the 9th Lunar and Planetary Science Conference, pp. 3843–3875. 
+Ghent, R.R. , Hayne, P.O. , Bandﬁeld, J.L. , Campbell, B.A. , Allen, C.C. , Carter, L.M. , 
+Paige, D.A. , 2014. Constraints on the recent rate of lunar ejecta breakdown and 
+implications for crater ages. Geology 42, 1059–1062 . 
+Greenhagen, B.T. , Neish, C.D. , Bandﬁeld, J.L. , Ghent, R.R. , Hayne, P.O. , Cahill, J.T.S. , 
+Patterson, G.W. , Petro, N.E. , Williams, J.P. , Bussey, D.B.J. , Paige, D.A. , 2013. 
+Anomalously fresh appearance of Tsiolkovskiy crater: constraints from Di- 
+viner, Mini-RF, and LROC. Lunar and Planetary Science Conference abstract 
+2987 . 
+Haruyama, J. , Matsunaga, T. , Ohtake, M. , Morota, T. , Honda, C. , Yokota, Y. , Torii, M. , 
+Ogawa, Y. and the LISM Working Group, 2008. Global lunar-surface mapping ex- 
+periment using the Lunar Imager/Spectrometer on SELENE. Earth Planets Space 
+60, 243–255 . 
+Haruyama, J. , Hara, S. , Hioki, K. , Iwasaki, A. , Morota, T. , Ohtake, M. , Matsunaga, T. , 
+Araki, H. , Matsumoto, K. , Ishihara, Y. , Noda, H. , Sasaki, S. , Goossens, S. , Iwata, T. , 
+2012. Lunar global digital terrain model dataset produced from SELENE (Kaguya) 
+Terrain Camera stereo observations. Lunar and Planetary Science Conference ab- 
+stract 1200 . 
+Hawke, B.R. , Blewett, D.T. , Lucey, P.G. , Smith, G.A. , Bell, IIIJ.F. , Campbell, B.A. , Robin- 
+son, M.S. , 2004. The origin of lunar crater rays. Icarus 170, 1–16 . 
+Henriksen, M.R., Manheim, M.R., Burns, K.N., Seymour, P., Speyerer, E.J., Deran, A., 
+Boyd, A.K., Howington-Kraus, E., Rosiek, M.R., Archinal, B.A., Robinson, M.S., 
+2017. LROC narrow angle camera stereo topography. Icarus doi: 10.1016/j.icarus. 
+2016.05.012 . 
+Hiesinger, H. , van der Bogert, C.H. , Pasckert, J.H. , Funcke, L. , Giacomini, L. , Os- 
+trach, L.R. , Robinson, M.S. , 2012. How old are young lunar craters? J. Geophys. 
+Res 117, E00H10 . 
+Holsapple, K.A. , 1993. The scaling of impact processes in planetary sciences. Annu. 
+Rev. Earth Planet. Sci. 21, 333–373 . 
+Hörz, F. , Grieve, R. , Grant, H. , Spudis, P. , Binder, A. , 1991. Lunar surface processes. In: 
+Heiken, G.H., Vaniman, D.T., French, B.M. (Eds.), The Lunar Sourcebook: A User’s 
+Guide to the Moon. Cambridge University Press, New York, pp. 61–120 . 
+Housen, K.R. , 2003. Effects of target properties on the cratering process. Workshop 
+on Impact Cratering: Bridging the Gap Between Modeling and Observations ab- 
+stract 8016 . 
+J.D. Stopar et al. / Icarus 298 (2017) 34–48 47 
+Housen, K.R. , Holsapple, K.A. , 2003. Impact cratering on porous asteroids. Icarus 163, 
+102–119 . 
+Housen, K.R. , Holsapple, K.A. , 1999. Scale effects in strength-dominated collisions of 
+rocky asteroids. Icarus 142, 21–33 . 
+Kumar, P.S. , Kring, D.A. , 2008. Impact fracturing and structural modiﬁcation of sed- 
+imentary rocks at Meteor Crater, Arizona. J. Geophys. Res. 113, E09009 . 
+Langevin, Y. , Arnold, J.R. , 1977. The evolution of the lunar regolith. Annu. Rev. Earth 
+Planet. Sci. 5, 44 9–4 89 . 
+Lemoine, F.G., Goossens, S., Sabaka, T.J., Nicholas, J.B., Mazarico, E., Rowlands, D.D., 
+Loomis, B.D., Chinn, D.S., Neumann, G.A., Smith, D.E., Zuber, M.T., 2014. 
+GRGM900C: a degree 900 lunar gravity model from GRAIL primary and ex- 
+tended mission data. Geophys. Res. Lett doi: 10.10 02/2014GL060 027 . 
+Lucey, P.G. , Blewett, D.T. , Taylor, G.J. , Hawke, B.R. ,2 0 0 0. Imaging of lunar surface 
+maturity. J. Geophys. Res.: Planets 105, 20377–20386 . 
+Madiedo, J.M., Ortiz, J.L., Morales, N., Cabrera-Cano, J., 2014. A large lunar impact 
+blast on September 11th 2013. Mon. Not. R. Astron. Soc. doi: 10.1093/mnras/ 
+stud083 . 
+Mahanti, P. , Robinson, M.S. , Stelling, R. , 2014a. How deep and steep are small lu- 
+nar craters? New insights from LROC NAC DEMs. Lunar and Planetary Science 
+Conference abstract 1584 . 
+Mahanti, P. , Robinson, M.S. , Humm, D.C. , Stopar, J.D. , 2014b. A standardized ap- 
+proach for quantitative characterization of impact crater topography. Icarus 241, 
+114–129 . 
+Mahanti, P. , Robinson, M.S. , Stelling, R. , 2015. How old are small lunar craters? A 
+depth-to-diameter ratio based analysis. Lunar and Planetary Science Conference 
+abstract 1615 . 
+Mattson, S. , Bartels, A. , Boyd, A. , Calhoun, P. , Hsu, O. , McEwen, A. , Robinson, M. , 
+Siskind, J. , Tran, T. , 2011. Continuing analysis of spacecraft jitter in LROC-NAC. 
+Lunar and Planetary Science Conference abstract 2756 . 
+Mattson, S. , Robinson, M. , McEwen, A. , Bartels, A. , Bowman-Cisneros, E , Li, R , 
+Lawver, J. , Tran, T , Paris, K. , Team, Lroc , 2010. Early assessment of spacecraft 
+jitter in LROC-NAC. Lunar and Planetary Science Conference abstract 1871 . 
+McEwen, A.S. , Bierhaus, E.B. , 2006. The importance of secondary cratering to age 
+constraints on planetary surfaces. Annu. Rev. Earth Planet. Sci. 34, 535–567 . 
+McGetchin, T.R. , Settle, M. , Head, J.W. ,1 9 7 3 . Radial thickness variation in impact 
+crater ejecta: implications for lunar basin deposits. Earth Planet. Sci. Lett. 20, 
+226–236 . 
+Melosh, H.J. , 1989. Impact Cratering: A Geologic Process. Oxford University Press, 
+New York, p. 245 . 
+Melosh, H.J. , Ivanov, B.A. , 1999. Impact crater collapse. Annu. Rev. Earth Planet. Sci. 
+27, 385–415 . 
+Mitchell, J.K. , Houston, W.N. , Scott, R.F. , Costes, N.C. , Carrier III, W.D , Bromwell, L.G. , 
+1972. Mechanical properties of lunar soil: density, porosity, cohesion and an- 
+gle of internal friction. In: Proceedings of the 3rd Lunar Science Conference, 
+pp. 3235–3253 . 
+Mizutani, H. , Kawakami, S. , Takagi, Y. , Kato, M. , Kumazawa, M. , 1983. Cratering ex- 
+periments in sands and a trial for general scaling law. J. Geophys. Res. 88, 
+A835–A845 . 
+Molaro, J.L. , Byrne, S. , Langer, S.A. , 2015. Grain-scale thermoelastic stresses and 
+spatiotemporal temperature gradients on airless bodies, implications for rock 
+breakdown. J. Geophys. Res. 120, 255–277 . 
+Moore, H.J. , 1971. Craters produced by missile impacts. J. Geophys. Res. 76, 
+5750–5755 . 
+Moore H.J., Boyce J.M. and Hahn D.A. (1980) Small impact craters in the lunar re- 
+golith –t h e i r morphologies, relative ages, and rates of formation, Moon and 
+Planets 23: 231–252. 
+Neukum, G. , Ivanov, B.A. , 1994. Crater size distributions and impact probabilities on 
+Earth from lunar, terrestrial-planet, and asteroid cratering data. In: Gehrels, T. 
+(Ed.), Hazards Due to Comets and Asteroids. University of Arizona Press, Tucson, 
+AZ, pp. 359–416 . 
+Oberbeck, V.R. , 1975. The role of ballistic erosion and sedimentation in lunar stratig- 
+raphy. Rev. Geophys. 13, 337–362 . 
+Oberbeck, V.R. , Quaide, W.L. , 1967. Estimated thickness of a fragmental surface layer 
+of Oceanus Procellarum. J. Geophys. Res. 72, 4697–4704 . 
+Oberbeck, V.R. , Quaide, W.L. , 1968. Genetic implications of lunar regolith thickness 
+variations. Icarus 9, 446–465 . 
+Oberst, J. , Christou, A. , Suggs, R. , Moser, D. , Daubar, I.J. , McEwen, A.S. , Burchell, M. , 
+Kawamura, T. , Hiesinger, H. , Wünnemann, K. , Wagner, R. , Robinson, M.S. , 2012. 
+The present-day ﬂux of large meteoroids on the lunar surface –a  synthesis of 
+models and observational techniques. Planet. Space Sci. 74, 179–193 . 
+Pike, R.J. , 1967. Schröter’s rule and the modiﬁcation of lunar crater impact morphol- 
+ogy. J. Geophys. Res. 72, 2099–2106 . 
+Pike, R.J. , 1976. Simple to complex impact craters: The transition on the Moon. In: 
+Lunar and Planetary Science Conference, pp. 700–701 . 
+Pike, R.J. , 1977. Apparent depth/apparent diameter relation for lunar craters. In: Pro- 
+ceedings of the 8th Lunar and Planetary Science Conference, pp. 3427–3436 . 
+Pike, R.J., 1980a. Geometric interpretation of lunar craters, in Apollo 15-17 Orbital 
+Investigations, USGS Prof. Paper 1046C, pp. 77. 
+Pike, R.J. , 1980b. Formation of complex impact craters: evidence from Mars and 
+other planets. Icarus 43, 1–19 . 
+Pike, R.J. , Wilhelms, D.E. , 1978. Secondary-impact craters on the Moon: topo- 
+graphic form and geologic process. In: Lunar and Planetary Science Conference, 
+pp. 907–909 . 
+Plescia, J.B., 2015. Lunar crater forms on melt sheets –o r i g i n s and implications for 
+self-secondary cratering and chronology, Lunar and Planetary Science Confer- 
+ence, abstract 2054. 
+Quaide, W.L. , Oberbeck, V.R. , 1968. Thickness determinations of the lunar 
+surface layer from lunar impact craters,. J. Geophys. Res. 73, 5247–
+5270 . 
+Robbins, S.J., Hynek, B.M., 2012. A new global database of Mars impact craters ≥ 1 
+km: 2. Global crater properties and regional variations of the simple-to-complex 
+transition diameter. J. Geophys. Res. 117. doi: 10.1029/2011JE003967 . 
+Robinson, M.S. , Brylow, S.M. , Tschimmel, M. , Humm, D. , Lawrence, S.J. , Thomas, P.C. , 
+Denevi, B.W. , Bowman-Cisneros, E. , Zerr, J. , Ravine, M.A. , Caplinger, M.A. , 
+Ghaemi, F.T. , Schaffner, J.A. , Malin, M.C. , Mahanti, P. , Bartels, A. , Anderson, J. , 
+Tran, T.N. , Eliason, E.M. , McEwen, A.S. , Turtle, E. , Jolliff, B.L. , Hiesinger, H. , 2010. 
+Lunar Reconnaissance Orbiter Camera (LROC) instrument overview. Space Sci. 
+Rev 150, 81–124 . 
+Roddy, D.J. , 1978. Pre-impact geologic conditions, physical properties, energy calcu- 
+lations, meteorite and initial crater dimensions and orientations of joints, faults 
+and walls at Meteor Crater, Arizona. In: Proceedings of the 9th Lunar Planetary 
+Science Conference, pp. 3891–3930 . 
+Ross, H.P. , 1968. A simpliﬁed mathematical model for lunar crater erosion. J. Geo- 
+phys. Res. 73, 1343–1354 . 
+Schultz, P.H. , Gault, D. , Greeley, R. ,1 9 7 7 . Interpreting statistics of small lunar 
+craters. In: Proceedings of the 8th Lunar and Planetary Science Conference, 
+pp. 3539–3564 . 
+Schultz, P.H. , Spencer, J. , 1979. Effects of substrate strength on crater statistics: Im- 
+plications for surface ages and gravity scaling. In: Lunar and Planetary Science 
+Conference, pp. 1081–1083 . 
+Senft, L.E., Stewart, S.T., 2007. Modeling impact cratering in layered surfaces. J. Geo- 
+phys. Res.: Planets 112. doi: 10.1029/20 07JE0 02894 . 
+Sharpton, V., 2014. Outcrops on lunar crater rims: Implications for rim construction 
+mechanisms, ejecta volumes and excavation depths. J. Geophys. Res.: Planets 
+119. doi: 10.1029/2013JE004523 . 
+Shoemaker, E.M , 1962. Interpretation of lunar craters. In: Kopal, Z. (Ed.), Physics and 
+Astronomy of the Moon. Academic Press, New York, pp. 283–359 . 
+Shoemaker, E.M., Batson, R.M., Holt, H.E., Morris, E.C., Rennilson, J.J., Whitaker, E.A., 
+1968. Television observations from Surveyor VII. In: Surveyor VII Mission Report, 
+Part II, Science Results JPL Technical Report 32-1264, pp. 9–76. 
+Soderblom, L.A. , 1970. A model for small-impact erosion applied to the lunar sur- 
+face. J. Geophys. Res. 75, 2655–2661 . 
+Soderblom, L.A. , Lebofsky, L.A. , 1972. Technique for rapid determination of rela- 
+tive ages of lunar areas from orbital photography. J. Geophys. Res. 77, 279–
+296 . 
+Sori, M.M. , Zuber, M.T. , 2012. Anomalous shallowing of lunar impact craters in the 
+South Pole-Aitken basin from Lunar Orbiter Laser Altimeter (LOLA) observations. 
+Lunar and Planetary Science Conference abstract 2707 . 
+Speyerer, E.J. , Povilaitis, R.Z. , Robinson, M.S. , Thomas, P.C. , Wagner, R.V. , 2016. Quan- 
+tifying current impact and regolith gardening rates on the Moon with temporal 
+imaging. Nature 538, 215–218 . 
+Stewart, S.T. , Valiant, G.J. ,2 0 0 6 . Martian subsurface properties and crater formation 
+processes inferred from fresh impact crater geometries. Meteorit. Planet. Sci. 41, 
+1509–1537 . 
+Stöﬄer, D. , Ryder, G. , 2001. Stratigraphy and isotope ages of lunar geologic units: 
+chronological standard for the inner Solar System. Space Sci. Rev. 96, 9–54 . 
+Stopar, J.D. , Hawke, B.R. , Robinson, M.S. , Denevi, B.W. , Giguere, T.A. , Koeber, S.D. , 
+2014. Occurrence and mechanisms of impact melt emplacement at small lunar 
+craters. Icarus 243, 337–357 . 
+Stopar, J.D. , Robinson, M.S. , Speyerer, E.J. , Burns, K , Gengl, H. , Team, Lroc , 2012. Re- 
+golith characterization using LROC NAC digital elevation models of small lunar 
+craters. Lunar and Planetary Science Conference abstract 2729 . 
+Susorney, H.C.M. , Barnouin, O.S. , Ernst, C.M. , 2014. The role of target properties and 
+projectile velocity on ﬁnal crater morphology of craters on Mercury. Lunar and 
+Planetary Science Conference abstract 1276 . 
+Susorney, H.C.M. , Barnouin, O.S. , Ernst, C.M. , Johnson, C.L. , 2016. Morphometry of 
+impact craters on Mercury from MESSENGER altimetry and imaging. Icarus 271, 
+180–193 . 
+Swann, G.A. , Reed, V.S. , 1974. A method for estimating the absolute ages of small 
+Copernican craters and its application to the determination of Copernican me- 
+teorite ﬂux. In: Proceedings of the 5th Lunar Science Conference, pp. 151–158 . 
+Swann G.A., Bailey N.G., Batson R.M., Freeman V.L., Hait M.H., Head J.W., Holt H.E., 
+Howard K.A., Irwin J.B., Larson K.B., Muehlberger W.R., Reed V.S., Rennilson J.J., 
+Schaber G.G., Scott D.R., Silver L.T., Sutton R.L., Ulrich G.E., Wilshire H.G., and 
+Wolfe E.W. (1972) Preliminary geologic investigation of the Apollo 15 landing 
+site, in Apollo 15 Preliminary Science Report, NASA SP-289, pp. 5-1–5-112. 
+van der Bogert, C.H, Hiesinger, H., Dundas, C., McEwen, A.S., Krüger, T., Robin- 
+son, M.S., 2017. Origin of discrepancies between crater size-frequency distri- 
+butions of coeval lunar geologic units via target property contrasts. Icarus 
+doi: 10.1016/j.icarus.2016.11.040 . 
+Wagner, R.V. , Robinson, M.S. , Speyerer, E.J. , Mahanti, P. , 2013. Topography of 20-km 
+diameter craters on the Moon. Lunar and Planetary Science Conference abstract 
+2924 . 
+Watters, W.A. , Grotzinger, J.P. , Bell, IIIJ. , Grant, J. , Hayes, A.G. , Li, R. , Squyres, S.W. , 
+Zuber, M.T. , 2011. Origin of the structure and planform of small impact craters 
+in fractured targets: endurance crater at Meridiani Planum, Mars. Icarus 211, 
+472–497 . 
+Watters, W.A. , Geiger, L.M. , Fendrock, M. , Gibson, R. , 2015. Morphometry of small 
+recent impact craters on Mars: size and terrain dependence, short-term modi- 
+ﬁcation. J. Geophys. Res.: Planets 120, 2014JE004630 . 
+Wilcox, B.B. , Robinson, M.S. , Thomas, P.C. , Hawke, B.R. , 2005. Constraints on the 
+depth and variability of the lunar regolith. Meteorit. Planet. Sci. 40, 695–710 . 
+48 J.D. Stopar et al. / Icarus 298 (2017) 34–48 
+Wünnemann, K. , Nowka, D. , Collins, G.S. , Elbeshausen, D. , Bierhaus, M. , 2011. Scal- 
+ing of impact crater formation on planetary surfaces – insights from numerical 
+modeling. In: Proceedings of the 11th Hypervelocity Impact Symposium. Fraun- 
+hofer Verlag no. 120 . 
+Wünnemann, K. , Marchi, S. , Nowka, D. , Michel, P. , 2012. The effect of target proper- 
+ties on impact crater scaling and the lunar crater chronology. Lunar and Plane- 
+tary Science Conference abstract 1805 . 
+Xiao, Z. , Zeng, Z. , Ding, N. , Molaro, J. , 2013. Mass wasting features on the Moon –
+how active is the lunar surface? Earth Planet. Sci. Lett. 376, 1–11 . 

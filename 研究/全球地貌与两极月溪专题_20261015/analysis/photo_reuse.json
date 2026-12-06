@@ -1,0 +1,24 @@
+[
+  {
+    "nasa_id": "as15-89-12100",
+    "source_url": "https://images.nasa.gov/details/as15-89-12100",
+    "local_file_relative_to_research_root": "../../第二阶段研究_20261014/images/as15-89-12100.jpg",
+    "sha256": "c13ab09bef662c2e0b3d7f8df116814c434aa9d9e06fd85b0ebbe8515758e03a",
+    "viewed_this_turn": true,
+    "scale": "metadata distance/context only; no image-plane metrology",
+    "credit": "NASA Apollo15",
+    "new_download_bytes": 0,
+    "limitations": "same mission region, strong shadows and reticle; not independent global statistics"
+  },
+  {
+    "nasa_id": "as15-85-11425",
+    "source_url": "https://images.nasa.gov/details/as15-85-11425",
+    "local_file_relative_to_research_root": "../../第二阶段研究_20261014/images/as15-85-11425.jpg",
+    "sha256": "f0375d004bffb5b54febf3b66912b5600e65f15a9949a4f39befa60274933ef3",
+    "viewed_this_turn": true,
+    "scale": "metadata distance/context only; no image-plane metrology",
+    "credit": "NASA Apollo15",
+    "new_download_bytes": 0,
+    "limitations": "same mission region, strong shadows and reticle; not independent global statistics"
+  }
+]

@@ -1,0 +1,269 @@
+{
+  "note": "Selected engineering/source and locked-plan files; captured before research analysis; no game run",
+  "files": [
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\build_geologic_priors.py",
+      "sha256": "8bb456c9e19c7e7526c108925ac326cc6ec98da41b5274d17223af923bdbfade"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\build_index.py",
+      "sha256": "a68b5bd6dda879a1528f4e678254ebba3dc7da32c2db27017856ebaa64ee9753"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\build_parent_priors.py",
+      "sha256": "9fcb31d7bec8201c7e85b4d815aae3552b4a259538237e5b379ab2f32fd4d75c"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\build_population_priors.py",
+      "sha256": "22e3f46cf6d82a0a52a895f9a8b90296f70dd8b5a9fa4311ac9131b2b13dc180"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\build_secondary_index.py",
+      "sha256": "8c8f60b4b5879173a5946ddde4723fb0d25879eccdebe05f2a1cbc3c41fecb91"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\build_surface_materials.py",
+      "sha256": "bf2dae355990412ab35666a573e031d1a7eecbdf57a2bdfb94ea735ee0454c99"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\catalog.py",
+      "sha256": "257c77570e1499564a77685097242cc2092bd219d268ec953fbd274b30548930"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\core.py",
+      "sha256": "91afc824fe836313e036196db220df79745248b87c7cd4ee18fc4d448c558e95"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\crater_events.py",
+      "sha256": "6b5a9248287b68735d7a46795b5a5b4ad393514ccfe0f9f1db84e5bc8d8bea5b"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\crater_morphology.py",
+      "sha256": "a9cc897c47a5f633189051259e1685a186e09b518c401572c1242f3885c27336"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\diagnose_landforms.py",
+      "sha256": "e0649e517b7f3440b218d397b82f5fbdda65a71c12931193e34dad125b93c2f3"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\geology.py",
+      "sha256": "5011aa10625d61a099cacec85173265b36748cdfac846e85cb26eb194b092668"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\geometry.py",
+      "sha256": "6e1a3fa76b98e64a4f6067cc681461b9c6aa0a98e9b05d485b2a7a9998676d1c"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\global_parameters.py",
+      "sha256": "067d13583eb3575e0c664a6bf434323f8119b1fe269fedc5698fb734dd10fe90"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\global_worker.py",
+      "sha256": "38264fe12e154a36e82a66f964478063a8977242ea52e16f3058d8d9d4d087bf"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\hardware_policy.py",
+      "sha256": "b9cfdc6f0861b3cbbcb6286db12d1843bb38a3e3b7a5dccf02f7453fa1ec77e2"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\landforms.py",
+      "sha256": "265c9ca906e0f0e7578bab328f36bab1c1765d3791162826397f81e797b1b595"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\macro_context.py",
+      "sha256": "b570444d469ab6ae9023b18b0861079a94635ac036ddd402f7f90e2e14041f4d"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\packed_sources.py",
+      "sha256": "7bca0ff43aaa3531de59ca3afe2e801bcc35640440c68d0e882d355b372d9ebc"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\prepare_test_assets.py",
+      "sha256": "86f15b77da9161bfda51b2fce817f4c5b633d6c47c93e8bc3a40f1296da0e42e"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\profile_cold_source.py",
+      "sha256": "6a191d63a15aebd9fa65accdb0b0f632dd05bf0605799fb358aa89490d4a828f"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\secondary_fields.py",
+      "sha256": "bc5a644ed32cee9e57afcca572d9ea8783a276385964b0c7f735d8c8e29b5586"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\shared_cache.py",
+      "sha256": "be36adba3d213feeabb935b5ac9bddc89a8410750bf4a4863b980231b524778a"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\sources.py",
+      "sha256": "9ab8a291e24f7fb426f4e355ddb72fb8416b0275839b565b128adad4efe2c1b7"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\spherical_chart.py",
+      "sha256": "f07190ef375976154b7616771646f7e75052e6bc1fcafcf0216f211ab8602767"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\surface_detail.py",
+      "sha256": "f5750212aa67e6ce7c981b1cd0938408fc44af378bb32a450cc30ce7a4152974"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\validate_real.py",
+      "sha256": "584dcfef2813fa8a7a4db57e609aa4c9a30259358739e8087b062c237d1b7a94"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_boundaries.py",
+      "sha256": "439a146446ba522f2a670eaa12bf0bdfbd9988a07a9680c304d2ec38051141cb"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_crater_events.py",
+      "sha256": "5bd5949409b569f4bf682cb84f1ceb5193a3d84eea2d04768fb78a8780b5d53b"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_joint_landforms.py",
+      "sha256": "9927ada3fc454115f21e95bffb1a4587a6a1151bebb1ecbf45dc955d7d552752"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_landforms.py",
+      "sha256": "b1ed52c84b5733688eb44534f2ee834a7fd7583256a761d26f38c5638426b96b"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_performance_cache.py",
+      "sha256": "57910ef33571ae50952f6c90cdd244b27c895cea7a4788ba395a4af016a0527f"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_reference_context.py",
+      "sha256": "b57528937b3a895598b3c8da72efa9a45c70dde9ee787f1a266956759b53241b"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_small_fixes.py",
+      "sha256": "c4297a86bc9f68174b0c18be96de4beacad4f5b601a19a94c9b5fecd524ff538"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\terrain_core\\verify_stage_one_completion.py",
+      "sha256": "bf3b037d0ce3a9c6b310d4ae91fab220cdce650db6e525f4d38d8079b6c7c4f3"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\celestial_world.gd",
+      "sha256": "909ed2c7c513f1b33f2113579ec315a7de953a0381fc6479cbbc4e2f61ad00df"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\lunar_shader.gd",
+      "sha256": "5df6d74dde2badd8a45596ad7b15692bcca60e820070c1fb8a2f3490682657e2"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\main.gd",
+      "sha256": "dcba53e8e0fe99304101f1bbaf9e8a82bc5afdadd56ec9213ce307565660dfcc"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\moon_data.gd",
+      "sha256": "f647d8a58f771bd7c9aed727c841a98b169631de50bca554553526f82f708154"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\planet_test.gd",
+      "sha256": "b093a06b6637b8b3c7e360e2f159e138aee1ead5436450d774b95af6f75cb747"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\render_visibility.gd",
+      "sha256": "32c350ce4226cdb59dea5a56af356c657820ebba77cdf41356d7472a5a322efc"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\rock_catalog.gd",
+      "sha256": "c9e2340a59f91ddd35d6ef378354f1d348dda5176a01d689eac31365502218dc"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\rock_runtime.gd",
+      "sha256": "494d5a0877e2eb4913c956f7e54f8bd731043ce7c681f8c5e93c5dd634b8a28d"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\rock_statistics.gd",
+      "sha256": "364a84c422cd2e11ebd9c4d1b6260a6df9e32cb7306cc377072e297e8d158421"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\runtime_metrics.gd",
+      "sha256": "f05dfcba5b44a59de13370da9f8592d13b28f0d3f649d29fcf7c592b592d97ef"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\settings_coordinator.gd",
+      "sha256": "b3f090e17ef3d6dd9666155685cf56bb3c44412420cdb50f2c9dadcf5f65fd2f"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\source_windows.gd",
+      "sha256": "59bd29ead20a298d01c8cb38779db0b8aaff84772ba5ad96553bfe80e3718d0b"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\spherical_frame.gd",
+      "sha256": "66fd4913d05f400476d2e022b2272225d00eced1edabb29ac21f12a996f9339c"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\surface_materials.gd",
+      "sha256": "83cd5f9cec810aa97c7a21afe4a42fca7619631b38bef7d693f97ed91b2a9c45"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_clipmap.gd",
+      "sha256": "191ed4bb221a8541461cbd357c3b091e5a472d8b171ae26782029416e6744609"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_depth_material.gd",
+      "sha256": "bbdeb099cc386c89336259c3d6d2c549353572059b70eb0ae04e8d2209745e5b"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_global.gd",
+      "sha256": "350f9913e24a44505928d3931d29ecba6a466058fdd5fb910ec1bc10f961f8fc"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_horizon.gd",
+      "sha256": "c42aa21849f50450ee4bb3aeaccd602977de3a373c75e0f9d1afaf552c8e54a9"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_retained.gd",
+      "sha256": "3b742f82e4dee3e13e08cd98ad43cb1c0dd1625f7e33aa160fb132bed98956b7"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_settings.gd",
+      "sha256": "c644ba4788d7563c108ae5263db2813f7e3b56a99a26edbcc85889c474795d18"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_shadow_grid.gd",
+      "sha256": "a2147d1613d9b6758cf0b44908e9654b33266d02493c44b9a642861ceff538cc"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\verify_global_stream.gd",
+      "sha256": "cf45c2099a255f20e5c3d335d3f71e2b6e86047d014cf43c57b32b072f888557"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\verify_lod_view.gd",
+      "sha256": "345ee0015ed87404cf892913ec09b8f406432bfab8d105f421f7eda313ab3b87"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\verify_worker_recovery.gd",
+      "sha256": "4294c565cd1379bc1d900608092bea113f4eee9040f3c2fd8b775aa63a150255"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\project.godot",
+      "sha256": "e76ecb11ee153eefa087f9cc412136e50f25331ff1686845d999f27093c69012"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\data\\manifest.json",
+      "sha256": "664df0b22ac95840eca3c53823a1b71fc65eafc26fb0681c57fe942828015083"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\文档\\00_规范与计划\\Godot引擎使用指南_AI必读.md",
+      "sha256": "693c74f7b7e9f262a57a28a3301a4765c6252376d307424eec7293fa1505fa4a"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\文档\\00_规范与计划\\引擎迁移计划书.md",
+      "sha256": "a8205f6a7e0e1779569f434aa89a8c15d88fde3777d12504232b6916a3b49d08"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\文档\\00_规范与计划\\总施工计划.md",
+      "sha256": "6fa8f0f55d09734bdd6da063ceb37c6fcc23bd9897d991070250212296b55708"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\文档\\00_规范与计划\\版本管理规则.md",
+      "sha256": "ec307dd12d53b2d39eaa46d8d08a459720f4f32151c97edfb0c3103136aa89ab"
+    },
+    {
+      "path": "A:\\Dev\\Studio\\Projects\\MoonLight\\文档\\00_规范与计划\\第一阶段施工规范.md",
+      "sha256": "16645c92dac39e1e6c48c7b57ed22a6ad80861018ae9a00a82df002c9a1f5585"
+    }
+  ]
+}

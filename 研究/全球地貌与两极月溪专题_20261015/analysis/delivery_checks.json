@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-15",
+  "inventory_count": 42,
+  "group_counts": {
+    "A": 10,
+    "B": 9,
+    "C": 6,
+    "D": 4,
+    "E": 5,
+    "F": 4,
+    "G": 3,
+    "H": 1
+  },
+  "sources": 25,
+  "local_link_count": 9,
+  "all_local_links_exist": true,
+  "protected_file_count": 66,
+  "protected_files_changed_since_snapshot": [
+    "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\main.gd",
+    "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\rock_runtime.gd",
+    "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\runtime_metrics.gd",
+    "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\source_windows.gd",
+    "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_global.gd",
+    "A:\\Dev\\Studio\\Projects\\MoonLight\\项目\\scripts\\terrain_settings.gd"
+  ],
+  "scope_note": "selected-file check, not full workspace/concurrency attribution; this research does not write project files",
+  "game_run": false,
+  "new_source_download_bytes": 0,
+  "photos_reused_verified": 2
+}

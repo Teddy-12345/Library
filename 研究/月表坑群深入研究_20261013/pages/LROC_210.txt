@@ -1,0 +1,105 @@
+
+
+    Concentric crater | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+Concentric crater
+
+The inner rim of Gruithuisen K (35.4° N, 317.3° E)  in LROC NAC frame M111877130L. Image width is 510 meters, north is up, and sunlight is from the lower right [NASA/GSFC/Arizona State University].
+
+Impact craters affect the entire surface of the Moon, from micron-sized pits to multi-ringed impact basins. Lunar craters also have a wide array of morphologies. Generally, the size and the morphology of a crater depends on the size and velocity of the impacting bolide. Lunar scientists have used crater size and form to group lunar craters into three basic categories: simple craters, complex craters, and multi-ringed basins. Simple craters are circular, bowl-shaped, and usually less than 10-15 km in diameter. Complex craters are usually larger than 10-20 km in diameter and have a well-defined central peak. Complex craters also often have a rim with one or more terraces. The central peak is brought up from great depths beneath the crater as the ground elastically rebounds after the shock and pressure of the bolide impact. Multi-ringed basins are remnants of the largest impacts on the lunar surface and usually have more than one rim (such as the 1100 km diameter Imbrium Basin). See Chapter 3 in the Geologic History of the Moon by Don Wilhelms for more information about lunar impact craters!
+
+LROC Wide Angle Camera context view for today's Featured Image centered on Gruithuisen K, next to the mare-highlands boundary. Subset of WAC frame M117773324 [NASA/GSFC/Arizona State University].
+
+Some craters possess characteristics outside of these basic categories. Elliptical, polygonal, and concentric craters are further classifications for craters on the Moon. Elliptical, or oval-shaped, craters form when the impactor hits the surface at an oblique angle, usually around 10° or less. Polygonal craters can form for a number of reasons, and usually the morphology results from pre-existing structural weaknesses in the material at the impact site, such as what is observed with the terrestrial Meteor Crater. Today's Featured Image is of Gruithuisen K, an example of a class of impact structure referred to as a concentric crater. Gruithuisen K has an inner and outer rim, as well as hummocky material between the inner and outer walls.  One possible explanation for concentric craters like Gruithuisen K is that geologic layers with different strength properties in the target zone produce the “rings” of concentric craters. Since the weathering processes (like wind and rain) that eventually obscure impact structures here on Earth don't occur on the Moon, the Moon's surface preserves billions of years of impact history and a variety of impact structure morphologies. Human and robotic exploration of lunar impact structures will therefore provide incredibly valuable new insights into this fundamental Solar System process along with the history of the Earth-Moon system.
+
+Browse the full-resolution NAC frame!!!
+
+Published by Sarah Braden on  4 August 2010
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

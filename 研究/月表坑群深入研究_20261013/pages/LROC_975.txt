@@ -1,0 +1,135 @@
+
+
+    Probing the Lunar Surface Using Small Impact Craters | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+Probing the Lunar Surface Using Small Impact Craters
+
+A fresh impact crater with finely detailed ejecta patterns. How has this crater changed since it was formed? Can the shape of this crater tell us anything about the surface in which it formed? The crater cavity (centered at 20.870°S, 350.299°E) is roughly 185 m in diameter, LROC NAC M183588912R [NASA/GSFC/Arizona State University].
+
+It has long been understood that the shapes of small craters (those that range in size from a few meters to several hundreds of meters in diameter) are influenced by the physical make-up of the materials in which they form. However, before LROC began mapping the Moon, we did not have sufficient high-resolution topographic information to take full advantage of the information these small craters can provide about the Moon's outermost surface structure and regolith. Now, the incredible three-dimensional details of these diminutive craters can be explored using digital terrain models derived from LROC images!
+
+A new study by Stopar et al. in a special issue of Icaurs reports the shapes of 950 craters scattered across the Moon. Many of the craters in the study are extremely fresh (that is, they appear to have formed recently) and display finely detailed and extensive ejecta patterns (including the crater at the top of the page). As craters age and erode, these fine details are erased.
+
+Examples of progressively more degraded craters (from top to bottom). Images (clockwise from upper left): M104848322, M1100760905, M109996313, M1118289531, M140222538, and M1118708967. After Stopar et al. (2017) [NASA/GSFC/Arizona State University].
+
+This new study examined how morphologic parameters like crater depth, diameter, and wall slope reflect how a crater formed and how it evolved (or eroded) over time. Beginning immediately after a crater cavity is excavated, poorly cohesive materials will begin to slide downward, shallowing both the crater and its walls. Craters remain deep, with steep walls, when the target material is strong or resists downslope movement and erosion.
+
+Hypothetical shape profiles of 1-km diameter crater (left) and a small 100-m diameter crater (right). The smaller crater is relatively shallow (lower depth-to-diameter ratio) and has lower wall slopes compared to the larger crater [NASA/GSFC/Arizona State University].
+
+By measuring the dimensions and shapes of fresh craters, Stopar and her colleagues found a surprising lack of any deep and steep craters on the Moon less than 200 m in diameter. This result was determined by measuring the depth and diameter of each crater, and taking a ratio of the two. When lunar craters are smaller than 400 m in diameter, their depth-to-diameter ratio (or, d/D) starts to decrease. The smaller the crater, the lower the ratio.
+
+Plot of the depths and diameters for fresh craters on the Moon (excludes complex and transitional crater forms). Craters larger than 400 m in diameter have depth-to-diameter ratios around 0.2. Craters between 200 and 400 m in diameter typically have smaller ratios (0.17). Craters between 100 and 200 m in diameter generally have ratios around 0.15, and craters between 30 and 100 m in diameter have ratios around 0.12. Plot after Stopar et al. (2017) [NASA/GSFC/Arizona State University].
+
+The lack of deep, small craters suggests a general lack of strong materials near or at the surface – instead, a loose soil (or regolith) is prevalent. Some of the studied craters formed on relatively young lava flows (less than 1 billion years old) and impact melt ponds, which are rockier, yet the shapes of superposed craters often suggest that the surface is covered with a degraded, less consolidated material like regolith. Though these craters were not as deep as expected for solid rock surfaces, they were a little deeper and steeper than craters of the same diameter found elsewhere on the Moon. This difference could reflect either the relatively young ages of the craters formed in impact melt deposits, a subtle difference in material strengths, or both. Future studies of lunar craters formed in materials with well-constrained ages might further improve on these initial interpretations.
+
+The study also found other minor differences in crater shapes formed on different types of surface materials. For example, craters that formed on maria (ancient lunar lava flows) more frequently display benches (breaks in slope) in the crater walls, even though they do not have greater depth-to-diameter ratios on average. This type of wall morphology results from a weak layer (regolith) overlying a stronger material, such as a solidified lava flow.
+
+Explore the area around this tiny crater:
+
+Reference:
+
+Stopar, J. D., M. S. Robinson, O. S. Barnouin, A. S. McEwen, E. J. Speyerer, S. Sutton, M. R. Henriksen (2017) Relative depths of simple craters and the nature of the lunar regolith, Icarus 298: 34-48, doi https://doi.org/10.1016/j.icarus.2017.05.022.
+
+Links to other crater morphology featured images:
+
+Shapes of Craters
+
+Slow Creep of Time
+
+Not so Simple!
+
+Published by J. Stopar on 20 October 2017
+
+                Copernican Crater
+
+                Ejecta
+
+                Topography
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

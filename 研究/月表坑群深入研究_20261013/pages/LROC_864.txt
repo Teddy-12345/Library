@@ -1,0 +1,151 @@
+
+
+    Shapes of Craters | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+Shapes of Craters
+
+Oblique view of Tycho crater looking from east-to-west. Image was acquired on 2 November 2014 from an altitude of 59 km (M1169552252LR). The central peak rises more than 2000 m (6562 ft) above the crater floor and the far wall exhibits more than 4500 m (14,764 ft) of relief.
+
+The lunar surface is peppered with craters that formed over time - and we know that impact craters still form to this day. A process that slowly and relentlessly reshapes the Moon's topography. Comparative study of the shapes of lunar craters helps scientists understand how the surface evolves with time. At first glance, impact craters generally look the same. However, in reality, each crater is unique in its own way, and over geologic time, will change in shape. By examining shapes of many craters we set out to determine if it is possible to mathematically model how craters degrade with time. Eventually, this effort might help scientists estimate the age of a single crater based simply on its topography.
+
+In many past studies, crater depth and diameter were the most common measurements for describing crater shape. However, these two simple measures do not come close to fully describing the detailed shape of a crater. For example, Tycho (above) and Linné are familiar lunar craters, with very different shapes. LROC images and elevation profiles (elevation values along a line drawn through the crater) emphasize the differences in their shapes. Tycho is the larger and rougher crater, while Linné is more radially symmetric and has no central peak.
+
+West-to-east elevation profiles of Tycho (left) and Linné (right) craters. Tycho is a complex crater with steep and terraced walls; a broad, flat floor; and a central peak. Linné is a simple crater just over 2 km wide, with a relatively small floor and no central peak.
+
+High-resolution topographic data make it possible to compare shapes at fine scales. In particular, LROC NAC topographic maps (known as digital terrain models, or DTMs) are the best available data sets to evaluate the shapes of lunar craters. As more DTMs become available, more craters can be compared. 
+
+Quantifying Crater Shapes
+
+In the example above, we qualitatively contrasted two craters that are very different from each other, but how can a precise, quantitative comparison be derived? And how can we quantify and compare the topography of a large number of craters (or perhaps even some day all lunar craters)?
+
+The answer lies in geometry. The simplest geometric description of a crater elevation profile is two straight lines meeting at an angle in the bottom of the crater, making a "V" shape. The length of the lines, and the angle between them, represents a cone in three dimensions. Since most craters are roughly radially symmetric, a single 2-dimensional profile through the center of a crater is a good representation of its three dimensional topography. However, a cone is not a very satisfying simplification for complex craters like Tycho. If a "V" is drawn over the profile of Tycho, it would not represent the shape of the crater (below). 
+
+Orange "V" superposed over Tycho crater's elevation profile (blue); a "V" (or cone, in three dimensions) is a poor match to the shape of Tycho crater.
+
+At larger and larger diameters crater shapes become more complex and their profiles are better represented by a series of shorter line segments (shown below). Ultimately, a sequence of curved lines provides the closest match to the crater's elevation profile.
+
+Series of line segments (orange) provides a better fit to the elevation profile (blue) of Tycho crater.
+
+Line segments (straight or curved) can be represented as mathematical expressions. Thus, craters can also be represented by mathematical expressions. To quantitatively compare the shapes of a large number of craters, we can compare the parameters of their mathematical representations. Mathematical expressions can have few parameters (as in y=x+5), or many parameters. The mathematical representation must work for all craters and should be relatively easy to obtain and interpret. Polynomial functions, for example, offer a method of representing crater shapes in fine detail (with a good fit to the elevation profile). A polynomial function is a mathematical expression consisting of variables and coefficients (for example, 3 is a coefficient of x2 in the polynomial function y=3x2+x). Among many polynomials, we found the Chebyshev polynomials to be particularly suited to successfully describe crater shapes.
+
+Chebyshev Coefficients
+
+We found that the topography of nearly all lunar craters can be represented by a relatively small set of the Chebyshev polynomials (a subset is shown below). In this representation, the individual polynomial functions are scaled and summed to approximate the actual crater elevation profile. The scaling factors are the Chebyshev coefficients.
+
+The individual Chebyshev functions each represent a component of the overall crater shape (such as, part of the crater rim, wall, or floor) and, combined with the corresponding coefficients, describes a particular crater. Thus only the coefficients change from crater to crater, allowing the creation of a vast and highly precise database of lunar crater shapes!
+
+The shapes of Chebyshev polynomials (left) and their use to construct any arbitrary crater elevation profile shape (right). Shapes for only the first 9 (and 33rd) Chebyshev polynomials are shown. For each of the polynomials, the maximum and minimum values are +1 and -1. The arrow from left to right represents the synthesis of any arbitrary crater profile from component shapes while the arrow from right to left represents the 'breaking up' (or analysis) of any arbitrary crater profile into component shapes. The order of approximation indicates the maximum number of components that are used.
+
+The figure below shows how the Chebyshev coefficients are used to interpret crater shapes for Tycho and Linné craters, which we qualitatively described earlier.
+
+An example of the conversion of elevation profiles from Linné and Tycho craters to Chebyshev coefficients. The first 9 coefficients are shown, from which the shape of the two craters can be compared. As an example, the C2 coefficient for Tycho is larger than for Linné, showing that Tycho is the deeper crater. The relative magnitudes of the C4 and C8 coefficients indicate elevated topography in the center of Tycho (central peak) that is absent from Linné. Magnitude of odd-numbered coefficients (C1and C3 for example) indicate asymmetry in topography - Linne is more symmetric.
+
+The topography of a lunar crater is initially a result of a random impact event followed by eons of relentless erosion, mostly by the cumulative effect of micro- and macro-meteorite bombardment, and seismic shaking. As a result it is not surprising that the topography of most lunar craters can be mathematically approximated with only 17 Chebyshev coefficients. By selectively multiplying the coefficients corresponding to one crater, we can estimate how it looked in the past or predict how that crater will look in the future. This mathematical description could also be used to make a realistic synthetic lunar landscape – perhaps for a computer game or a CGI movie.
+
+The next step in this story is to collect topographic profiles from thousands of lunar craters and compute their Chebyshev coefficients. With this new large dataset and analytical technique, we can gain an improved understanding of the range of crater shapes, how craters degrade over time, the relative ages of craters, and perhaps even absolute ages. Stay tuned as this fascinating work proceeds!
+
+For more details on using Chebyshev polynomials to investigate crater shapes see: A standardized approach for quantitative characterization of impact crater topography (Mahanti, P. et al., 2014, Icarus v. 241, p. 114–129).
+
+Related Featured Images
+
+Tycho Central Peak Spectacular!
+
+View From The Other Side
+
+Linné Crater
+
+Barnstorming Linné crater
+
+Published by Mark Robinson on 28 May 2015
+
+                Copernican Crater
+
+                Topography
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

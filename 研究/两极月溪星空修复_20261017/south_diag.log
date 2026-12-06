@@ -1,0 +1,16 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.351 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070 Ti Laptop GPU
+
+CLIPMAP_RENDERER Terrain3D 1.0.2 MSAA=2
+SPAWN lon=-11.533000 lat=-43.410000 elevation=-3099.539
+SOURCE_READY layer=far step=1024.0 seconds=1.70295400000032 accepted=1
+SOURCE_READY layer=near step=32.0 seconds=3.72845099999995 accepted=2
+SOURCE_READY layer=far step=512.0 seconds=0.36094559999947 accepted=3
+GROUND_READY chunks=9 cache_bytes=32768
+GLOBAL_VISIT lon=0.0 lat=-89.99
+SOURCE_READY layer=near step=32.0 seconds=0.71906680000029 accepted=4
+SOURCE_READY layer=mid step=256.0 seconds=0.60032500000034 accepted=5
+SOURCE_READY layer=near step=16.0 seconds=0.57802660000016 accepted=6
+SOURCE_READY layer=mid step=64.0 seconds=0.3647847000002 accepted=7
+SOURCE_READY layer=far step=1024.0 seconds=5.76601570000003 accepted=8
+SOURCE_READY layer=far step=512.0 seconds=1.24300049999965 accepted=9

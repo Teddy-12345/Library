@@ -1,0 +1,1366 @@
+{
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1194,
+      "sha256": "ef2588548311dce224f5e0cbac0d2b4002e1ec3b15f67638592a811fcff06c18",
+      "asset": null
+    },
+    {
+      "path": "工具/download_references.py",
+      "bytes": 2264,
+      "sha256": "d56b0b7d3de6172602b91c94d0b9da282f50875c5e7c6b3b1998b48ad50b1284",
+      "asset": null
+    },
+    {
+      "path": "工具/prepare_moon_tiles.py",
+      "bytes": 3436,
+      "sha256": "5ed67d8761ecc1354f5480a1ddd046fabf253e7ecfca3fb021712ff7e9b46017",
+      "asset": null
+    },
+    {
+      "path": "数据/data_validation.json",
+      "bytes": 2525,
+      "sha256": "47e393efc9598bb3685f6cb7d3fef913967bfd607f125ef82d9aa2f394dbb99d",
+      "asset": null
+    },
+    {
+      "path": "数据/download_manifest.json",
+      "bytes": 1857,
+      "sha256": "4ebff041cfa2aa4dbf75be11dd38c75568323721ce01853bb670c8e05618fb30",
+      "asset": null
+    },
+    {
+      "path": "数据/NASA源数据/ldem_64_uint.tif",
+      "bytes": 530934146,
+      "sha256": "0f40bce8b42864deddb6943a38474879e691d5b20647aa5e54c2612b23106499",
+      "asset": "ldem_64_uint.tif"
+    },
+    {
+      "path": "数据/NASA源数据/lroc_color_poles.tif",
+      "bytes": 518090428,
+      "sha256": "15a6b44b26dc963123ea6e14c4e1e193daa00162d8b40ac36bf3cc0e0740d287",
+      "asset": "lroc_color_poles.tif"
+    },
+    {
+      "path": "数据/地质分区/Unified_Geologic_Map_GIS_v2.zip",
+      "bytes": 224413040,
+      "sha256": "f3ec29803c1ad3b8c41a7fff3e9339bd66f9fbb8f63e30f13c52561b8d5559a1",
+      "asset": "Unified_Geologic_Map_GIS_v2.zip"
+    },
+    {
+      "path": "数据/坑目录/Robbins_2018_shapefile.zip",
+      "bytes": 137500989,
+      "sha256": "74a3be6946647c3da35fc35ff431ac59cf8e892684098fb21750441bdfbdab09",
+      "asset": "Robbins_2018_shapefile.zip"
+    },
+    {
+      "path": "数据/开发资料索引.md",
+      "bytes": 3450,
+      "sha256": "4539a5c9849e1a561e8137558aad2675e5ac10c7850bfba49ce5552b2eaab04a",
+      "asset": null
+    },
+    {
+      "path": "数据/数据清单.csv",
+      "bytes": 2128,
+      "sha256": "34b04aeee3fcb1f85a31c0b68a081593ca0f4a66acd0081b5e7871bce9d276b1",
+      "asset": null
+    },
+    {
+      "path": "数据/论文/Apollo_soil_reference.pdf",
+      "bytes": 8444081,
+      "sha256": "4082472ad112c7f450695b04844df66b895106c158b6dae7ba178a088dfff878",
+      "asset": null
+    },
+    {
+      "path": "研究/0046_20261017_两极月溪与星空投影修复.md",
+      "bytes": 8152,
+      "sha256": "b8e50b597333a07904715c6473c0443eabdec3ba387c29f35bf1a0db1ce9af50",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/0046_before.zip",
+      "bytes": 58633,
+      "sha256": "443e0d8a64e4bd7e9c590f965856d1fcb20794c8feb77f392dd0866198c968d7",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/0046_工程报告.md",
+      "bytes": 8152,
+      "sha256": "b8e50b597333a07904715c6473c0443eabdec3ba387c29f35bf1a0db1ce9af50",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/APOLLO15.LBL",
+      "bytes": 3569,
+      "sha256": "9a8efbafc3c704b2195950561f1e02a586d23d0cb5c3a5eecb056db98e19ca72",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/bake_stars.log",
+      "bytes": 189,
+      "sha256": "9a1fcc0841bef28a8f26f72763cf558fc7284db7709dacdab54830a23815e560",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/download.log",
+      "bytes": 183,
+      "sha256": "a63ec9e076bbcff16561ed8fcc31104e5f62ea5c73f9125d98ca665f3e43c035",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/hadley_overview.png",
+      "bytes": 882416,
+      "sha256": "a7f608377c615d80314b0e0fe6afd21e83d8de6effb8ecc4df8e2d5ec1f1d891",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/hadley_section.csv",
+      "bytes": 195834,
+      "sha256": "1f3da4d02c46b18966128ed1e9d3cf24cb7c1989156f1aa214ebdd9050847edb",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/hadley_wall.png",
+      "bytes": 545510,
+      "sha256": "2c5935691ffb32b7af06c5cf8c384b34ed4c231a6ae9664a345f4188213f95cc",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/hadley_wall_ground.png",
+      "bytes": 680672,
+      "sha256": "211837e41b0e4618c4ab897d0c3c42f24da354900017344646c9f7792da838bb",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/import.log",
+      "bytes": 1662,
+      "sha256": "6b43ca36860ac10639f554a83293fc09bdf223cf167999a554e0b401a8631510",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/north_cap.png",
+      "bytes": 481573,
+      "sha256": "e535ce78dab6625a087907e69e070fd104b52e8cee7f63acb2b6120594fe8faf",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/north_cap_ground.png",
+      "bytes": 473159,
+      "sha256": "29edb2cc56ff903fada9c87335c37ef55ac4dcfbde01c459a195874e704419c1",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/numeric.log",
+      "bytes": 680,
+      "sha256": "702712efe73d0e72f20e63db66fdab5f44ac7557b403490fda7db62c2c69520e",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/prepare.log",
+      "bytes": 276,
+      "sha256": "a9cbb74aa3b5b3eaca1444848922eeebefcca1ba5200b28fcaf916553e49f905",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/README_AI.md",
+      "bytes": 981,
+      "sha256": "f5164097bb082457cfdd2c884963ff1d11960d09d03b650e85b68dbdf8b51e61",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/runtime.log",
+      "bytes": 2199,
+      "sha256": "ff8a9e79e42f883f52889fdb48c1967224391ee9884f49c8286d09d879090872",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sky.log",
+      "bytes": 182,
+      "sha256": "b009e9571987b31635e0effbcc52dc927932deced7fbff46cee67b5e9209027c",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sky_cube_edge.png",
+      "bytes": 321403,
+      "sha256": "c146f6e3dc513cc47bf922b620ef90edf849002310603001d602d1bb2d724720",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sky_north.png",
+      "bytes": 396568,
+      "sha256": "14e2e12f6e7d918fa307bcb387f4e04a71846aae22d6278f71b45d24d72d8c9e",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sky_north_before.png",
+      "bytes": 350135,
+      "sha256": "a7c14e0d098c0a194693a51c1c234081dc3628e94f6cecf540ee21dbcb9dc331",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sky_ra_wrap.png",
+      "bytes": 193611,
+      "sha256": "e3542164b76fb242f9dfbc738a22c912801ed6450fc628f7108d9f81a476356f",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sky_south.png",
+      "bytes": 494157,
+      "sha256": "54d434574282382b8ea876cf2677374f92598f8fe172253fc1195eb4729437ca",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sldem.log",
+      "bytes": 23,
+      "sha256": "c43dd297d2b39d7baae7d99a9a770f940e49771fc116ac044cce95f514bf9578",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/hadley_sldem_roi.npy",
+      "bytes": 31457408,
+      "sha256": "53e6fe8b2af3be2cae04e09792aea6b013689097da046ae0d72483033848f871",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/ldem_80n_80m_float.img",
+      "bytes": 231040000,
+      "sha256": "ae605094ae2bfdbbc212f3da6625201ad2474fcd3a958b51a7fb8276454f62a9",
+      "asset": "ldem_80n_80m_float.img"
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/ldem_80n_80m_float.lbl",
+      "bytes": 4803,
+      "sha256": "f5fbddccade5dbca2b88e82a774198dc2ccdfce19bdf6cd886f0b25010ad4407",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/ldem_80s_80m_float.img",
+      "bytes": 231040000,
+      "sha256": "42a643ef7feaf09d255e31af5a58a249dd12ff578c625ef553a9974bc8d5c152",
+      "asset": "ldem_80s_80m_float.img"
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/ldem_80s_80m_float.lbl",
+      "bytes": 4871,
+      "sha256": "ad49a34be1b95a66b4bb2e12c46050cead656f6e97dc4e7d5d2c6900d51595b9",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/NAC_DTM_APOLLO15.TIF",
+      "bytes": 146373579,
+      "sha256": "adfc695c4cc5ccfc40db3fbed585f66259e60ab545c4d1451b20ebabb9725104",
+      "asset": "NAC_DTM_APOLLO15.TIF"
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/sources/SLDEM2015.LBL",
+      "bytes": 4692,
+      "sha256": "575e055a07344769d74546d3fdbc8c10c2704dd684eed17babc890429ee6412b",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/south_cap.png",
+      "bytes": 668776,
+      "sha256": "faf5f18f85c280b4e894d005a740466983bb9ee6325962b8523e4ee3c32c0129",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/south_cap_ground.png",
+      "bytes": 479643,
+      "sha256": "655d162f00be57b2146a448ac3a26c7e4837d3f411ae11259c1983ca3e7b3ca5",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/south_diag.log",
+      "bytes": 979,
+      "sha256": "75d1c654648e7ba2da1d6e8ffced6722465c240e64635d4304bcde2aa9c5deea",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/south_unshaded.png",
+      "bytes": 1013509,
+      "sha256": "974870d97754581bc22c6e002241f49095d81bf4fdf808697abadade46ee04c0",
+      "asset": null
+    },
+    {
+      "path": "研究/两极月溪星空修复_20261017/south_wire.png",
+      "bytes": 920793,
+      "sha256": "5c3117e493a9098156e73c7e1f49ec7a7dff1f0c19f096e250d947dfda40f56b",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/01_月球地貌分类与覆盖矩阵.md",
+      "bytes": 10766,
+      "sha256": "d36e88d39ebd3d1dc3370481a0ed5bb2bd13bfb65c41995c869f714849de9266",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/02_天文学与地质学研究报告.md",
+      "bytes": 10614,
+      "sha256": "5c45718ecdce14eb1c19c04c64aac137d4cce2da365e4255a4badbc861ef8f30",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/03_两极与哈德利诊断方案.md",
+      "bytes": 8319,
+      "sha256": "e339388f6b3fd0ca87db7f7bde2946ce6f8fe4f60e42c80b65769c3c7a70c740",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/04_混合内容架构与数据契约.md",
+      "bytes": 10309,
+      "sha256": "91f1afd26666df29890f4b8787e61e575fb6f3aaebd4dd6b759296fefeb5d77c",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/05_施工顺序与验收.md",
+      "bytes": 7622,
+      "sha256": "75371626f8f2f4337b6b953ceb862b79df93b9307ab7c1a94280dcbbe66321de",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/baseline.json",
+      "bytes": 13018,
+      "sha256": "cacc7e2d5c7c5fea32c89120cad4f2de93c5d5445952aa5287f81a1ab17ab7cb",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/delivery_checks.json",
+      "bytes": 1042,
+      "sha256": "1079c84ca1b13a0e823127c581c3c19d2d61fd5b862bc7365624cab738257fd6",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/hadley_source_profiles.csv",
+      "bytes": 195201,
+      "sha256": "3f7ca569ed0785aefc902f26375026b20cb9fe4187d976918556c293157bf9a7",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/hadley_vicinity_coarse_channels.geojson",
+      "bytes": 9296,
+      "sha256": "15af379d7d97f878391c045057598d8cbd441c70e7bb6b86b9a02f2e69702cbf",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/inspect_sources.py",
+      "bytes": 7959,
+      "sha256": "2b81874c1c2d7028c4cfa429ea3fbc792ad3e24e984d4a90a8b603c38cfda2cd",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/package_report.py",
+      "bytes": 10098,
+      "sha256": "e1ff20b02e8c806e51659bdd52af66521c185da274dcbef9479b3c21e51cc999",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/photo_reuse.json",
+      "bytes": 1153,
+      "sha256": "3095aa295ea4fb67251c3da6906c177a86959c36cb884e1667bd13ec1d1f4770",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/analysis/source_inspection.json",
+      "bytes": 10347,
+      "sha256": "1bb1bf4a918fd911e5dc18c9291637c4505bb3487d40ca86edcc73825f50c969",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/landform_inventory.csv",
+      "bytes": 9340,
+      "sha256": "d793be8a968b6038b9033961b75518e6fe46b75bde1d988bee041462da629047",
+      "asset": null
+    },
+    {
+      "path": "研究/全球地貌与两极月溪专题_20261015/README_AI.md",
+      "bytes": 4193,
+      "sha256": "d7afbc8b7e03a7250910aabd97e7dcca1b396fc733db216ab585fd5820258f68",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/HE_8.IMG",
+      "bytes": 8294400,
+      "sha256": "b924a0bf97f273ec38915d0fce32adc1aea72a87fad0de5b0e4ffb966b04b054",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/HE_8.LBL",
+      "bytes": 4748,
+      "sha256": "a9b5a8ce5f2672bb5a0f8f3dce68a4e694ea9e38808597f0a13ddf12dc24ac1f",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/LOLA_粗糙度产品目录.html",
+      "bytes": 506,
+      "sha256": "7684bc746df4f68e3a88f0aa955d1a5d8dfc5b80e1dc502395df21f6bb256413",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/LOLA_粗糙度产品说明.txt",
+      "bytes": 1278,
+      "sha256": "9b1ec6dc16919610cb6530e6a0079ece49622e3733965d39c685ed4604550ef2",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/LROC_Apollo16_地貌与照片.html",
+      "bytes": 53770,
+      "sha256": "ed2a407508e7a87fb4e1786f6e5b41f8173e576a8b5de9d025862c40d0b4f7d0",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/Mahanti2018_小坑形态与退化.pdf",
+      "bytes": 8467749,
+      "sha256": "e9be40195a4066367f4a350067973c36fc9e529967a03f2f5988bc948dea7246",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/MAS_225M_16.LBL",
+      "bytes": 4105,
+      "sha256": "2d764215d140bd97ae004f0c06f31cc23e1ea23d6f197a709d2d645cc25276c8",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/MAS_560M_16.LBL",
+      "bytes": 4105,
+      "sha256": "e5540f16d3ebf1be8654b9b903d6883539b2a7dc960aca7943938c5e89e55bb6",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/MAS_57M_16.LBL",
+      "bytes": 4097,
+      "sha256": "d01ea2361e7bd72080287dd9648f9d4958ba5016afd55b0df05eaed83cb32274",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/Minton2019_坑分布与退化.pdf",
+      "bytes": 4132263,
+      "sha256": "7f2e282d3b499f9f99342ce4f1cbc2501804ea73b2d5d98d50460332f618511a",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/NASA_Apollo_地形观察.html",
+      "bytes": 284674,
+      "sha256": "df1973c3c615c62f2ad9a2b40014794b23525ee137df9232ae31e0d0796e144c",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/NASA_AS11_40_5954_照片索引.html",
+      "bytes": 23,
+      "sha256": "174ecb4d6167accdf1eefc0fdca95b15e2c60adb2f68684fcf3118b8b05fb7f7",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/NASA_PGDA_多尺度坡度与Hurst.html",
+      "bytes": 7760,
+      "sha256": "5489f3cb74b1767e0350464b62c1d1d7ffe1cc2944e7bd638dc3749a1812078d",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/中尺度地貌实施计划.md",
+      "bytes": 1442,
+      "sha256": "e02d37c18ad250b89b0cc6203a1526aa6a6b9bb9db0134a1a8ff96291702d325",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/中尺度地貌工程工作报告.md",
+      "bytes": 7554,
+      "sha256": "11b94553546806956ef71988d3b3046f41b7a7e26aed788806ef966b8ffc3099",
+      "asset": null
+    },
+    {
+      "path": "研究/地形专项研究_20261013/月表中尺度地貌研究报告.md",
+      "bytes": 12741,
+      "sha256": "44d831d4d4e6b1e5586feb24e42bd93894cac940566d55bb9c562979f8d61602",
+      "asset": null
+    },
+    {
+      "path": "研究/数据接口与算法设计.md",
+      "bytes": 4939,
+      "sha256": "8643bb841f340b1ac7ac5464ca3fcfd067ca9324a9a9a3ffc0009864a603b4a2",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/0015_用户截图复查与阶段分工报告.md",
+      "bytes": 8466,
+      "sha256": "31eda10b61433040a797ce7bf33f08632b59d68ff55d7bc14a0c8003cf9a7af2",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1013_01.png",
+      "bytes": 903804,
+      "sha256": "17772c7a4c2cb185a4b765912d680e5232db1b9d6e5a6e680f922253ba446f34",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1013_02.png",
+      "bytes": 720505,
+      "sha256": "dc1676ad14893bf3274487b87bd09209a6f1426dca34e004f28b7c17fe9a47c7",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1013_03.png",
+      "bytes": 793027,
+      "sha256": "6a241fa32ca7b1f4c8a05002114935311ccd32b2d4cd48a4c4f50496409b1786",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1013_04.png",
+      "bytes": 526674,
+      "sha256": "907bb52b24dbf3ae830f1767d296a4eb241a53e6c3906cf047e654e4be301c12",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1086_01.png",
+      "bytes": 686518,
+      "sha256": "2cee39a3b064a79805ba65530b9c43e66c525cf92a647619cdfe9a9c4bad1a23",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1086_02.png",
+      "bytes": 896727,
+      "sha256": "f837d42205cd8e6b2abe44b63348ce7b9016a8c56c7006eab3b26e635b685f28",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1086_03.png",
+      "bytes": 2968455,
+      "sha256": "c79c4b9f8792c69138808345c720707a21504a11b4416575a5ab26361198b227",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1139_01.png",
+      "bytes": 948592,
+      "sha256": "ecfa6ef37cb3bc194f1c7473346447d1fc1ee3ce1051468268687cbfd0cd1c2d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1139_02.png",
+      "bytes": 407508,
+      "sha256": "7500aec8208bb9b6d11fad5e80d80397cc03c5e1acefd8d5a579232eb3ed732c",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1139_03.png",
+      "bytes": 1649500,
+      "sha256": "abeb71779ab6f09eb669a38da39dd822185460d0b6ca2f2c08d3dc73972580e4",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1139_04.png",
+      "bytes": 1365383,
+      "sha256": "a73fa13e48e92328217dc04675b361d16bd44ffb836a3a34b888d1a358b9f587",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1149_01.png",
+      "bytes": 2353742,
+      "sha256": "cf7833ac37285a14b2a5e46aefbdbb40b380f18632fbba6b4457061a38d000c3",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1149_02.png",
+      "bytes": 560250,
+      "sha256": "45086a58798f50ac2d2ede56f5084fdc526d4d8460484335424a8072b693f7e1",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1149_03.png",
+      "bytes": 749534,
+      "sha256": "f3db1b3563656da2d815abfcf3dc3f03041600098a8df080c6062bce64ae7595",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1149_04.png",
+      "bytes": 737521,
+      "sha256": "03d009dba36a96c29da275a7251961684bd255712c4852fc08754958e3973d07",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1157_01.png",
+      "bytes": 626386,
+      "sha256": "05cba491ed8ce2d1a16601931380d70d05f3c837f5139078b9a18451264c9bfc",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1157_02.png",
+      "bytes": 628649,
+      "sha256": "021b2c1133cd98a0ae0785938337bf8dda5330cdedaee81d5afcae077c90ecd1",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1157_03.png",
+      "bytes": 429155,
+      "sha256": "7bc95f857ca1192ed84f375385cd68533d1cbe325d1db2d62ef95254b5503058",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1169_01.png",
+      "bytes": 1018230,
+      "sha256": "baca79f10a2aa1f674377efbfdabd973250562a11c6f013d90e2a3e4410eeb5d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1169_02.png",
+      "bytes": 1342414,
+      "sha256": "591eb14afb182f87dfbec09a1f88852f04d3b78f7da72c4adaf49a094e45b6dc",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1169_03.png",
+      "bytes": 780982,
+      "sha256": "fc311aa86cc33c51079bcecfdb1a288a2710908de94d330bfe2ee7d4881624a8",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1169_04.png",
+      "bytes": 675954,
+      "sha256": "d14632c7db21556c2e59ac0eafe7c45a8f92906dbb422c467bdbc70966976e7d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1169_05.png",
+      "bytes": 723725,
+      "sha256": "b54350879fd4ded7d40babbf11e391f4fdd5c67d0034cba26c4b93fbdacb5233",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1252_01.jpg",
+      "bytes": 662638,
+      "sha256": "682596349bbcae9838e1c4b6c02bbdb486cdf0d516e311e58e75db8d4c2525ec",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1252_02.png",
+      "bytes": 570858,
+      "sha256": "2a1fa5ef35a999c464920cb6bd87dbc5d17220e862726b14daf7b1c9646d4d9d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1252_03.png",
+      "bytes": 404769,
+      "sha256": "fca5718fb93f08840221100e790ea340105c746ff1eb01a6660a5b458096bff1",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1252_04.jpg",
+      "bytes": 357949,
+      "sha256": "c84c6daa11f08811ff9a0c23a5cf0dfc1d5d31d1f68d059220e66565ae7c5d6a",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1256_01.png",
+      "bytes": 751951,
+      "sha256": "c58c50b54f10b66a9a85746be681ea887f8a928de2eeac4425a589d312b1c396",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1256_02.png",
+      "bytes": 1627150,
+      "sha256": "fd19ab58d5bc8acb8ebca02c5d230009d5279b614b8f3d288bb8f1ac6c2b2aeb",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_1256_03.png",
+      "bytes": 778023,
+      "sha256": "d423b016147be74b38cdb07e817d9a237e85a9542eda1c2128aaf92593ad1543",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_210_01.png",
+      "bytes": 645947,
+      "sha256": "0c22752e83d16fbc2a6498b6a1ce99324a840115dc7f340d261f7873e0f81973",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_210_02.png",
+      "bytes": 436679,
+      "sha256": "5386b3ffe923890457f1d627fb5f182f309181210fc9c1531fbdbf28e8a6f192",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_313_01.png",
+      "bytes": 556315,
+      "sha256": "2534ae3d5ee1c2ec2a0bd1fe95468b1e78a9c21f29b2c01fe4a54bb99615f745",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_313_02.png",
+      "bytes": 2041944,
+      "sha256": "642364398b7081c3bd19e953f17e5361f793f76331a76130b5c7b72160777908",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_32_01.png",
+      "bytes": 799767,
+      "sha256": "bc04a7562158482926d9e8fc2ac301a117e0dd610d92e5ec15964e376f61c14f",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_32_02.png",
+      "bytes": 694779,
+      "sha256": "b1aba522020a163eb3c37587ea95bf21b8f8987fb6fad510533656137e2342b1",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_440_01.png",
+      "bytes": 765571,
+      "sha256": "8d50e32ead576c94713bf13fc5e523894224c4ff1b2c0bb49931c6eb7cae47b4",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_440_02.png",
+      "bytes": 894903,
+      "sha256": "b12cc6d5c043a15173c8097005e22a56303cee20bd32fc3929e82ae99fbbe491",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_608_01.png",
+      "bytes": 495393,
+      "sha256": "0d8c068fdeb9b48616cf868bba09e4989b16b07e63538ec62cea7543a8b10387",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_608_02.png",
+      "bytes": 650321,
+      "sha256": "14910e7963b0a231806e8a8b2103222bc495cab06fb6dacfdd0198a65e60add7",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_719_01.png",
+      "bytes": 595663,
+      "sha256": "738691705a1b95aef34ec85dcb8731669200631c558608cefe8a6867c0348115",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_719_02.png",
+      "bytes": 1413522,
+      "sha256": "eb045b36c9f2e882454dab3350ca2671bd730c85d6e2788465dc5d9af4ecf909",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_723_01.png",
+      "bytes": 833147,
+      "sha256": "e8d9d73e4d6df2044d86a211e26cf03b38635cebcba216a5eb69acdf6f6fb74d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_723_02.png",
+      "bytes": 616709,
+      "sha256": "32961756f1704cfcf839e9816f2c1d0ce0a50dfe6eeace16aba694dac26463b3",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_761_01.png",
+      "bytes": 814121,
+      "sha256": "83b42b419d86a09148ddc54c2aca62f4d80e8c7800a34269db34a1e1f5f67fe0",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_761_02.png",
+      "bytes": 420363,
+      "sha256": "51a5b74b568206745b299a7e0a89372c491b973a07cbb22152312ecd086bf335",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_769_01.png",
+      "bytes": 541264,
+      "sha256": "c90390b8ee822fbb2ec528133d36a19d68a6c024eed6d99b3a27daee07dcf2ba",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_769_02.png",
+      "bytes": 1769044,
+      "sha256": "73d59760f0d672cd098f8f798e3aa7ae45d2f325fc1145604b0df3da67908566",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_769_03.png",
+      "bytes": 2322325,
+      "sha256": "26dbcd4c70466cb5039492f9e29199a83169c2a90df6c4f720aea0871f605154",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_769_04.png",
+      "bytes": 1175169,
+      "sha256": "daeafde6875b8cc76d1c1e76ebd1d94309b8e6c49bcc973dd432fe3d86ff213f",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_76_01.png",
+      "bytes": 630434,
+      "sha256": "9ab008f094cf1044273eddc407aeb5deee69a828295ab196949e03bd5400903b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_851_01.png",
+      "bytes": 2090035,
+      "sha256": "97447461454c8173cbd493f9f7f0f7911dda0e04ea5caffd3eab94c8925b566b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_851_02.png",
+      "bytes": 654721,
+      "sha256": "c5a245219819a0c264f6e8b8a175b4d36f80db4e7fb64a79fc8d7c6fe9aef68c",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_864_01.png",
+      "bytes": 751769,
+      "sha256": "0f82a6b2d06df86c2e149d0923c45128d2df4af67e123bde823643e853b7582e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_864_02.png",
+      "bytes": 817779,
+      "sha256": "3f173234f1b47a2f91bf0daa082122364e90a9616e521d6bcf9b9875557d4ca0",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_864_03.png",
+      "bytes": 50202,
+      "sha256": "82e6c1ef76a22bfe1d3f14970fe7468938569670e24351bf77baf8039d4d0ccd",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_864_04.png",
+      "bytes": 45647,
+      "sha256": "549c8d2d9d31e0e9b5843e0296d4220dd1a3a17f72f8ff30b9dbaf7fdbf9f6bb",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_864_05.png",
+      "bytes": 209401,
+      "sha256": "7e9dec88d187cb885cef50283af45a71dcb9980379c4043ff71ddd7b269974ed",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_864_06.png",
+      "bytes": 1026246,
+      "sha256": "6931dc98549d3500980921cfe9acb08b207acb1c93ac033bfc05878fe195271c",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_975_01.png",
+      "bytes": 717259,
+      "sha256": "4bcead73c0134548ac462e9bddc4e79e1eb31dc39f50d7a5173abcef16ad8a0d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_975_02.png",
+      "bytes": 1015881,
+      "sha256": "88ccc1ad91609b7e82d50511e1636a4b3e0c8abe1c0c0ca76dbba67174460707",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_975_03.png",
+      "bytes": 107718,
+      "sha256": "92599bb7031bdd9896694a9f22110c865de3370265f8e61987b34e5add20cb5b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/LROC_975_04.png",
+      "bytes": 118762,
+      "sha256": "e1a8dd955303ca21f69f0da5f8959b1f4ecae91c5615868f7587fc072b20f328",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as11-40-5881.jpg",
+      "bytes": 80179,
+      "sha256": "f514dc452bdcbfc83eb0bd6052f54d9c227e4e3edde0be67dd54c53d22ae6502",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as11-40-5915.jpg",
+      "bytes": 82374,
+      "sha256": "48b6ae2e35dedd2ad3948e09e6d49259e3a11973c10f8ad0627a1fc11ed516f0",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as11-40-5917.jpg",
+      "bytes": 84316,
+      "sha256": "8619a8485e9a605cd04ce1b0ce744659bc4babec0537050a3f5f860aac538021",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as11-40-5927.jpg",
+      "bytes": 58745,
+      "sha256": "00abb7f448973f0d37a70adc0d677d851fec874f6b745b799f97eead3a62f362",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as14-66-09277.jpg",
+      "bytes": 68515,
+      "sha256": "80d90836d38c183807581b0501563317752d5c48d26937fddaac588841c9f642",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as14-66-09340.jpg",
+      "bytes": 67482,
+      "sha256": "c6cd003efb0e9c40a5c9126703dab51cc3d8c9ea7a905c985d5d28485396499f",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as14-67-9367.jpg",
+      "bytes": 65853,
+      "sha256": "b632d5d80cbea642716343b8284a34bff92136967b89237298cecc5fa631791a",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_as14-68-9414.jpg",
+      "bytes": 98956,
+      "sha256": "3cadfd0672b1e84e57cfba9d073809006e27e4a3500ea1b98fb563cdd9c6774e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_jsc2004e52772.jpg",
+      "bytes": 10433,
+      "sha256": "b27239e0610b4f5562ddd442e01afd97db84d57d6ab765a9ea7472d44972c0d9",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_jsc2004e52775.jpg",
+      "bytes": 7291,
+      "sha256": "d9a70b56441aba7dd8881f8a49c07e5f619b0a6df6d5107d44557b3c80876f27",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_jsc2004e52776.jpg",
+      "bytes": 18379,
+      "sha256": "3e0e520b16b93949923344385e4835d3edc88cc7f40f216850288e28f545e4af",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/images/NASA_jsc2004e52777.jpg",
+      "bytes": 6824,
+      "sha256": "c466c33b677a6c5d0e69d17b2fcb0b243fb4b9ce247d51a196464a64c7b0a147",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1013.html",
+      "bytes": 51148,
+      "sha256": "95680ee951c0357d7df4d4e5feb606105349c26e1bd23fbea81adc1237d68bac",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1013.txt",
+      "bytes": 8353,
+      "sha256": "ecbdc7436660a48676643bef6fbf34f750d21921503d4df42d6822d245e28713",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1086.html",
+      "bytes": 54684,
+      "sha256": "dfeb7272a1a1f8f95e9960174b1fc96dacdf135872495625db68a03dc3b8b780",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1086.txt",
+      "bytes": 9710,
+      "sha256": "54628540848dd493490ffec128bf6d1a54f611b252379ff809731603143c7692",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1139.html",
+      "bytes": 49499,
+      "sha256": "e9f1cab4a43cb557ad6a6b2dc86ff26928c8339cb508892185f6ec9e3c552dc2",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1139.txt",
+      "bytes": 5360,
+      "sha256": "2f8b272e60dbf93f8fed58b37ce35eeba7103502d6d6035bbf4770f23659c36d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1149.html",
+      "bytes": 48256,
+      "sha256": "0ea31965d18ebac75db2ea7cdd5b6fc3ea14f4dd2372a9b6a78d07a307b65f4b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1149.txt",
+      "bytes": 4923,
+      "sha256": "99666f90f1661c09b6eceb43c795070b32f269fae9ad4bdb87ae07ad1d02fb0f",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1157.html",
+      "bytes": 45798,
+      "sha256": "6c439f1f3c5af75b40d3624d925107446e1589ac09ee93eb76bdf810b363e051",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1157.txt",
+      "bytes": 4271,
+      "sha256": "4befc8ef182ce6c76bf50af0c11c878e26167131c72215b76632bae00564228e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1169.html",
+      "bytes": 49484,
+      "sha256": "6cce07c984e89dcd8b12f3155d9fc360e3aa1c445a6c0f1c5330f553311bcf16",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1169.txt",
+      "bytes": 5045,
+      "sha256": "90e70b0de4c2c19c1c8c8e188e9c575b113c633d1d44e8c860fc9eb8b3e06700",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1252.html",
+      "bytes": 53770,
+      "sha256": "f30461466d128323b25d4eda7e63ea9df812e2564f37f6e2f8c3fbb7db57cc7e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1252.txt",
+      "bytes": 10313,
+      "sha256": "d46645fcbb98fee6b99529bddd5c4b1720523d3f9ec8a848d7ede5b7576e503a",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1256.html",
+      "bytes": 46471,
+      "sha256": "6be3e24b28e2776cb9067274f04e8f4deeb7b9c47b487b63f2b167be8f8a3932",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_1256.txt",
+      "bytes": 5035,
+      "sha256": "89fc5eca9273cb0bd09b9492da02c17cbe331ab4942d1dce4f4520d4669d707b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_210.html",
+      "bytes": 46697,
+      "sha256": "9fc4c3b4f87fe5db45f064ddb366aa1f490830e799ce0ba292fa29da2af06dec",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_210.txt",
+      "bytes": 4851,
+      "sha256": "424de92610df058109563590e3255a479618cb487c731db3315b4c5ec30d53f8",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_313.html",
+      "bytes": 47110,
+      "sha256": "5768d8cf5fccea51ddb42a462eb964745b7313386d65c498f9e7691b9c0d97fe",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_313.txt",
+      "bytes": 4594,
+      "sha256": "3adbc45cd081ef5fc04212ae67233d46f0afbd906f51bc6a5dd98859fe1b5ba8",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_32.html",
+      "bytes": 49428,
+      "sha256": "091b9dbc9805a330ac2892065199400f728cd5b2d4ac2a77c07c9af6137bc272",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_32.txt",
+      "bytes": 6186,
+      "sha256": "2a6c6a463e2abe4dde33542e988b625a6eb60d6d64370580feca11b6fc601825",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_440.html",
+      "bytes": 45320,
+      "sha256": "c70e0b2cbd0869f5a8b8d4408e0ffff7f0cf8c7a2a8d9fc3b07efb9915d2e291",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_440.txt",
+      "bytes": 3378,
+      "sha256": "446e0eb71cbaf05c5425914667d7ed48dfa9e77e3048a7154e92bc8f65cb2f3c",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_608.html",
+      "bytes": 45590,
+      "sha256": "bc3d643fff4da5da335c0ceef333d2ad18fef027a442450194acd5a542cf8ab4",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_608.txt",
+      "bytes": 3566,
+      "sha256": "a1fb817c5c76c3acdbf46f649b8c589ced1c3d07a18754967bfd91bef181e1a7",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_719.html",
+      "bytes": 47051,
+      "sha256": "f95dc1fd9d179040ae34eaa7f94fabb7d2c23061ee872c3b96eec55cacee6af3",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_719.txt",
+      "bytes": 4266,
+      "sha256": "5f877bbd0b799b32931ec68bcb406d8178aed992b3420bdaa2a23dd0039f257b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_723.html",
+      "bytes": 47139,
+      "sha256": "a68bff9f7bcd2d5ccad387d248b00b328051aefd6566826c39b5d0736b8b2911",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_723.txt",
+      "bytes": 4879,
+      "sha256": "47c2d6e82eac8b0670c331bfd6d485de546c3aa76052eaffeb09d1c2d2fb441d",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_76.html",
+      "bytes": 45811,
+      "sha256": "45b4c5b6c501f0a29b0936e467451df2aabc04c304f584b16ccbc3d12e49f532",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_76.txt",
+      "bytes": 3908,
+      "sha256": "bc886481d4112b9518b9410de8533e3656630dfde7667f0a1a2fb6695885761e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_761.html",
+      "bytes": 49018,
+      "sha256": "e3bf97a9ea3f597e8772cd8f0d00b318bc2f2a6109956e34ac4b14eb5c1740a9",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_761.txt",
+      "bytes": 5599,
+      "sha256": "eedb71c11cecb9875e31fe885435b141c6114dc9db79604e08dfe9b133649b67",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_769.html",
+      "bytes": 51032,
+      "sha256": "07468b983bdcf01e6c2eb55b53a73dc8282b73d5efc6403bd793fa820125f25a",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_769.txt",
+      "bytes": 5717,
+      "sha256": "a831ce832ea6ac18600c86223fe6ac1eea4dc7eb0bf591ba7023bd341c5dcc92",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_851.html",
+      "bytes": 44443,
+      "sha256": "e443f6f25d1d32048aef237c043ba2ed0d45b96163f826579528e99c5929dee5",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_851.txt",
+      "bytes": 2478,
+      "sha256": "d0e941b14703f25b09aa11e31ca855506156a5a064c0f3a040108b93adaee47f",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_864.html",
+      "bytes": 53135,
+      "sha256": "700f2206539cb4cd7ae396d6e14709c1d1e55122b9c177331ab3681bc62b1145",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_864.txt",
+      "bytes": 10068,
+      "sha256": "a8070cede0ab6d0a279680cb31e576c49c78992e860fc7425f74438690aa23ef",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_975.html",
+      "bytes": 50204,
+      "sha256": "4720157f57d2775a0b6be1ad8587ae68ca12aa257bdfe57877d500b0951c0295",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/pages/LROC_975.txt",
+      "bytes": 7113,
+      "sha256": "bae9890e277f4cd34ad2b7a1f4eab2f91641665db5cd627237b94aefa688637e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Bottke1999_elliptical_abstract.pdf",
+      "bytes": 162911,
+      "sha256": "2af5a83df736f5ae596d1de952fe52496711e14e6902a37953da7c710cd16904",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Bottke1999_elliptical_abstract.txt",
+      "bytes": 10706,
+      "sha256": "abc529f586cec28b765654897eacce463e8cf8d1e7fe66bf67877fb3d331a4cd",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/NASA2025_regolith_experiment.pdf",
+      "bytes": 934639,
+      "sha256": "c1952b314fa04563774917281ff71b919f868953c06ed182e36b73fd2bd2def7",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/NASA2025_regolith_experiment.txt",
+      "bytes": 6569,
+      "sha256": "7216b4f269838e7aa3a3f495b3d927c90ccadc9454b3511c64a13a7a7bdf5192",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Robbins2014_count_variability.pdf",
+      "bytes": 1506094,
+      "sha256": "7e94ee71506bcf62c25512af93f73a5f624336cc94d6af76c80dd2adeb20c7f6",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Robbins2014_count_variability.txt",
+      "bytes": 126027,
+      "sha256": "93fc6cae0a6c4af2f325a5377124cf831666dfe62bf4e37b3635b1a566af466c",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Singer2020_secondaries.pdf",
+      "bytes": 5651818,
+      "sha256": "94df0ec175b9bed1bc565f5512a74ca12a00b677e7a87cee5db81fca9a5bcb39",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Singer2020_secondaries.txt",
+      "bytes": 126788,
+      "sha256": "0fca008a285bfbfa9a3bdfdfeda8e2d483f0e07e91c2c0ea9d90f79a9a8835a2",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Singer2020_secondary_coordinates.xlsx",
+      "bytes": 426317,
+      "sha256": "31d892f243628239fe3a3359caed5f275efdde4c3350018db4c61f2aaa2c978f",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Stopar2017_depths.pdf",
+      "bytes": 4066128,
+      "sha256": "c503c8e5605e765e13246cea0e982c190a0a3872bca47c1d09608db6128e7d93",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Stopar2017_depths.txt",
+      "bytes": 97978,
+      "sha256": "3a1b93ccfc74a8a9b6d41066d80b2f4505b420c60e4eaccfe0a7bdb92aa40180",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Wilcox2005_regolith.pdf",
+      "bytes": 952074,
+      "sha256": "23dd5bf88bbd893c7190b714d6f52378965a16f72ff824f0dfa61deedc888825",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/papers/Wilcox2005_regolith.txt",
+      "bytes": 70145,
+      "sha256": "dc1d52226aff487c98c0cc1d8057087c5f18f8000bbe74803f07f92b6c4c547b",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/README_AI.md",
+      "bytes": 1276,
+      "sha256": "6005e6033ea3733dbf0d382962919e75e6f395b6061cb07b2e2c24a6f5bf61f8",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_01.jpg",
+      "bytes": 272073,
+      "sha256": "d3496d14ba7cd086eb478350b8066710817b69aaa6a93ba647438a7c65dbfcfe",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_02.jpg",
+      "bytes": 309335,
+      "sha256": "1563f13522b82448bc5146ca45707c8b958ffef34a32cfd22925073df825f8b1",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_03.jpg",
+      "bytes": 261608,
+      "sha256": "e956d923d0423d8bac0753eec3ddc608d92a0586d92bc013c992b69e9d226fb6",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_04.jpg",
+      "bytes": 216798,
+      "sha256": "7a9c4be06a97d44c60a01c31806ab79bfee5b955e603837c029cfaa5cb0bc0a5",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_05.jpg",
+      "bytes": 247651,
+      "sha256": "285db00e3afa58afb3144ca8822c6b2d503dae1bb2096a27d8e2dd311ffdb1d4",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_06.jpg",
+      "bytes": 238542,
+      "sha256": "d8da0fc8d7426a13f7ad558277b1de032c37b89f9abb5da403ca7ee798be1204",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_07.jpg",
+      "bytes": 277205,
+      "sha256": "f56eda5052780613453c082b6e2bd0023706af6ca51fed0600036b9296b5a229",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_08.jpg",
+      "bytes": 245480,
+      "sha256": "ab745b16113540c6f35289481147230b4a523488f5b40f9ff693dcabfeb1b00e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/contact_09.jpg",
+      "bytes": 49030,
+      "sha256": "127a45e7fff9cb24cd6e7d252038e9b28c0dd720a1077ed0248a2d5dede4ac1e",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/review/Mahanti2018_text.txt",
+      "bytes": 122412,
+      "sha256": "2bd207518a3761da17625a231a6f82e94db142cecf28d2d2c6ec96a8935cbfd2",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/图片参考索引.md",
+      "bytes": 12805,
+      "sha256": "a7e1efdc189d5cf41fa2d757f7fa11a91359619124775b96bd5fecdb713386ad",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/月表坑群深入研究报告.md",
+      "bytes": 17359,
+      "sha256": "a3e26c036a76fa46472f98c6fcfd0b96ad8dd9ec157dda65fa9700ff2e7c2ad6",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/联合地貌实施方案.md",
+      "bytes": 1291,
+      "sha256": "b1bdea912f08a7e42959916fe068d8900fc781a1f13e208899a3ef226d1b8e99",
+      "asset": null
+    },
+    {
+      "path": "研究/月表坑群深入研究_20261013/联合地貌工程工作报告.md",
+      "bytes": 9559,
+      "sha256": "0fcd5be03990d36b648f05798ba518fb7b61380cf4634405756f3bce3f1e1505",
+      "asset": null
+    },
+    {
+      "path": "研究/观测高程替换与星空投影接口.md",
+      "bytes": 2829,
+      "sha256": "dd2b0a25ec74b6ab481b1b10cbebc729a1cf76e9d11f1798d90b9e7979ce520a",
+      "asset": null
+    }
+  ]
+}

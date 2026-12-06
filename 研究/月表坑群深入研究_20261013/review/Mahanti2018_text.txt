@@ -1,0 +1,2077 @@
+Icarus 299 (2018) 475–501 
+Contents lists available at ScienceDirect 
+Icarus 
+journal homepage: www.elsevier.com/locate/icarus 
+Small lunar craters at the Apollo 16 and 17 landing sites - morphology 
+and degradation 
+P. Mahanti ∗, M.S. Robinson , T.J. Thompson , M.R. Henriksen 
+School of Earth and Space Exploration, Arizona State University, Tempe, AZ, USA 
+a r t i c l e i n f o 
+Article history: 
+Received 19 October 2016 
+Revised 7 August 2017 
+Accepted 10 August 2017 
+Available online 12 August 2017 
+Keywords: 
+Small lunar craters 
+Crater shapes 
+Moon 
+Crater degradation 
+a b s t r a c t 
+New analysis and modeling approaches are applied to high-resolution images and topography of the 
+Apollo 16 and 17 landing sites to investigate the morphology and estimate degradation of small lunar 
+craters (SLCs; 35 to 250 m diameter). We ﬁnd SLCs at the two sites are mostly degraded with an aver- 
+age depth-diameter ratio ( d 
+D ) < 0 . 1 , resulting in a landscape dominated by shallow, inverted cone-shaped 
+craters. An improved standardized morphological classiﬁcation and a novel set of quantitative shape in- 
+dicators are deﬁned and used to compare SLCs between the two sites. Our classiﬁcation methodology 
+allows morphological class populations to be designated with minimal (and measurable) ambiguity sim- 
+plifying the study of SLC degradation at different target regions. SLC shape indicators are computationally 
+obtained from topography, further facilitating a quantitative and repeatable comparison across study ar- 
+eas. Our results indicate that the interior slopes of SLCs evolve faster and through different processes 
+relative to larger craters ( > 500 m). Assuming SLCs are formed with large initial depth-to-diameter ra- 
+tio ( d 
+D ≥ 0 . 2 ), our observation that even the fresher SLCs are relatively shallow imply that a faster mass 
+wasting process post-formation stabilizes the crater walls and eventually slows down degradation. We 
+also found that the Apollo 16 Cayley plains have a higher percentage of fresh craters than the Apollo 17 
+Taurus Littrow (TL) plains. A combination of a less-cohesive target material and/or seismic shaking re- 
+sulting from moonquakes or the impact of Tycho crater secondaries was likely responsible for a higher 
+degradation rate in the TL-plains compared to the Cayley plains. This study explores the relationship be- 
+tween the symmetry and probability densities of key morphological traits like d 
+D , mean wall slope and 
+rate of degradation. We show that the shape of d 
+D probability density function of SLCs in a study area 
+encodes their rate of degradation. Comparison of power-law ﬁtting and probabilistic modeling of depth- 
+diameter relations shows that probabilistic methods complement regression models and are necessary 
+for robust prediction of SLC depths from diameter (and vice versa) for different geological targets. 
+© 2017 Elsevier Inc. All rights reserved. 
+1. Introduction 
+In contrast to larger craters (diameter ( D ) > 10 km) and 
+basins, which shaped the baseline morphology of the Moon 
+( Wilhelms et al., 1987 ), small lunar craters (SLC; 35 m ≤ D ≤ 250 
+m) continue to form ( Robinson et al., 2015 ) and modify the 
+local regolith and topography. Smaller craters, which form more 
+frequently than larger craters, also typically experience faster 
+degradation rates ( Trask, 1971; Craddock and Howard, 20 0 0; 
+Fassett and Thomson, 2014 ). The Lunar Reconnaissance Orbiter 
+(LRO) and Kaguya spacecraft high-resolution imaging systems (e.g., 
+LRO’s Narrow Angle Cameras (NAC) ( Robinson et al., 2010 ) and 
+Kaguya’s Terrain Camera ( Haruyama et al., 2006 )) now provide 
+∗ Corresponding author. 
+E-mail address: pmahanti.lroc@gmail.com (P. Mahanti). 
+high resolution stereo derived topography. Accordingly, previous 
+studies of lunar crater morphology based on measurements of 
+local topography and shadow measurements (e.g. Lunar Orbiter, 
+Apollo) generally focused on craters with diameters greater than 
+10 km ( Pike, 1974, 1977b; Baldwin, 1963, 1965; Elachi et al., 1976 ). 
+However, the formation and degradation of SLCs are signiﬁcant 
+contributors to regolith production, depth, and structure. The 
+shapes of SLCs reﬂect, at least in part, the target properties where 
+a crater formed and, perhaps, various layers below the surface. 
+Target properties also play a role in the modiﬁcation of crater 
+shapes from formation to the time of observation ( Pike, 1981; 
+De Hon, 1982; Head, 1976; Bray et al., 2008; Smith and Hartnell, 
+1978 ). In general, SLCs degrade rapidly relative to larger craters, 
+making their existence somewhat transient over geologic time. 
+Accurate characterization of SLC topologies will elucidate impact 
+cratering processes for small craters (and allow tests of existing 
+formation and degradation models) across the full range of lunar 
+http://dx.doi.org/10.1016/j.icarus.2017.08.018 
+0019-1035/© 2017 Elsevier Inc. All rights reserved. 
+476 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+target materials. From an exploration point-of-view, investigating 
+the morphology of small craters is also relevant, as small craters 
+are common and will always be in the exploration path for robotic 
+and/or human explorers and characterization of crater slopes and 
+depths will guide future engineering design decisions. 
+Past geomorphologic studies of SLCs can be divided into two 
+phases –a r o u n d the Apollo mission timelines (1960–1980) and 
+more recently when the Moon was re-imaged from orbiters (2008- 
+Current). As mentioned earlier, the primary difference between 
+these two phases is the current availability of remotely-sensed 
+topographic data and higher resolution images. In the Apollo-era 
+work, theoretical studies were common, mostly based on crater 
+counts, or crater size-frequencies, as well as the nature of crater 
+size-frequency distributions on surfaces with different target 
+properties. These studies include the work of Trask (1967) and 
+Trask and Rowan (1967) , who analyzed Ranger 8 and 9 images 
+and found that craters less than 100 m in diameter are more 
+abundant than larger craters and later derived a template for 
+crater age-dating based on degree of modiﬁcation ( Trask, 1971 ). 
+Another direction to the size-frequency distribution analyses was 
+the small scale erosion of craters ( Soderblom, 1970; Marcus, 1970; 
+Schultz et al., 1977 ), including qualitative interpretations based 
+on crater size-frequencies and crispness of the crater rims visible 
+in images ( Florensky et al., 1976 ), and the evolution of small 
+craters on slopes ( Bazilevskiy and Popovich, 1979 ). Morphologies 
+and cumulative frequency distributions of small craters were 
+also qualitatively studied by Moore et al. (1980) and cumulative 
+frequency curves for morphology types (young, fresh, mature, old) 
+were derived based on the classiﬁcation scheme of Trask (1971) . 
+Another morphological classiﬁcation scheme was developed by 
+Pohn and Oﬃeld (1970) , where three classes were assigned to 
+craters based on successive differences in morphological criteria 
+attributed to ageing e.g. preservation of rays, rim crest sharpness 
+and rim texture. 
+Recent work based on high-resolution images and topography 
+focuses on the measurement of crater depths ( d ; rim-to-ﬂoor 
+depth). Some initial observations ( Mahanti et al., 2012; Stopar 
+et al., 2012 ) from NAC (pixel scales of 50 cm) and NAC digital 
+terrain models (DTMs; post spacing of 2–5 m/pixel) revealed that 
+SLCs are shallower (lower depth-to-diameter ratio, or d 
+D ) than pre- 
+dicted from some of the earlier scaling laws ( Pike, 1976a, 1977a ). 
+A probabilistic approach towards improved interpretation of the 
+correlation of observed depth and diameter was also suggested by 
+Mahanti et al. (2013) . Analyses of d 
+D ratios at the two Lunokhod 
+landing sites led to the modeling of crater degradation rates based 
+on cumulative size frequency distributions ( Basilevsky et al., 2014 ). 
+Variation in degradation rates were also discussed with respect 
+to d 
+D for small crater populations observed globally ( Mahanti 
+et al., 2014b, 2015 ) at locations where a NAC DTM was available. 
+Daubar et al. (2014) compared small, recent craters on Mars and 
+Moon (10 m < D < 1 km), interpreting changes in d 
+D as primarily 
+resulting from target material differences. 
+In this work, we present a focused study of craters near the 
+Apollo 16 ( Fig. 1 ) and Apollo 17 ( Fig. 2 ) landing sites to improve 
+our general understanding of SLC morphology and degradation. 
+Trends and relationships associated with depth, diameter, wall 
+slope and rim curvature of craters are analyzed. Stochastic mod- 
+els (probability density functions (PDFs) and cumulative distribu- 
+tion functions (CDFs)) for describing depth – diameter correlations 
+and probability densities of d 
+D are also introduced in this work. 
+Quantitative measurements of SLC morphological parame- 
+ters is used to reﬁne morphological classiﬁcations. Novel local 
+slope-based shape indicators are introduced to quantitatively 
+compare shapes from crater topographic proﬁles and show how 
+crater shapes change predictably with degradation. Finally, we 
+estimate and compare degradation rates at the plains of Apollo 
+16 and 17 and discuss how target strength properties control SLC 
+lifetimes. 
+2. Methods 
+2.1. NAC DTMs and digitization of craters 
+2.1.1. NAC DTMs 
+NAC stereo pairs are acquired through images taken from 
+two orbits, with a minimum of one off-nadir slew. Slew angles 
+have a range of 0 ° and 30 °, while the convergence angles be- 
+tween the stereo observations range from 10 ° to 45 °. To minimize 
+lighting differences between two stereo observations, images are 
+nominally acquired on consecutive orbits. NAC stereo observa- 
+tions are reduced to DTMs through the use of a combination of 
+USGS Integrated Software for Imagers and Spectrometers (ISIS; 
+Anderson et al. (2004) ) and SOCET SET (BAE Systems). The obser- 
+vations are bundle adjusted and controlled to Lunar Orbiter Laser 
+Altimeter (LOLA; Smith et al. (2010) ) data with GRAIL ( Zuber et al., 
+2013 ) gravity model improvements to improve DTM accuracy. 
+Elevation values are then extracted using the Next Generation 
+Terrain Extraction algorithm ( Zhang et al., 2007 ) in SOCET SET to 
+obtain the NAC DTMs ( Henriksen et al., 2017 ). 
+2.1.2. Digitization of craters 
+Image mosaics, slope maps and shaded relief data products 
+obtained from the NAC DTM are used to help identify degraded 
+craters. Crater rims are digitized using the ArcMap (ESRI) add-on 
+Cratertools ( Kneissl et al., 2011 ), which uses a three-point method 
+to determine a circle. Some of the larger, more degraded craters are 
+much easier to detect in the slope map than the image mosaic. The 
+.diam ﬁle created using Cratertools is then utilized to automatically 
+crop a region-of-interest (ROI) that is a square area with side equal 
+to 3 times the diameter of the crater, with the crater centrally po- 
+sitioned in this cropped DTM. A similar-sized area is cropped from 
+the co-registered image so that corresponding image and eleva- 
+tion information is present for each crater. The range of diameters 
+for SLCs considered in this study is from 35 m to 250 m and all 
+craters within this range were digitized; though craters were iden- 
+tiﬁed in the 30 m–300 m range for completeness, and then only 
+the sub-population (35 m – 250 m) was considered for analysis. 
+2.2. Obtaining morphological data for SLCs 
+2.2.1. Rim identiﬁcation 
+The accurate identiﬁcation of crater rims is key to successful 
+morphological characterization; here a combination of manual and 
+automatic steps are employed to obtain high-ﬁdelity detection of 
+the crater rim. Detection of the crater rim ( Fig. 3 ) with the DTM 
+is accomplished with the following steps (some steps are similar 
+to the process used for martian craters in other works ( Robbins, 
+2007; Watters et al., 2015 )). In the ﬁrst step after digitization, a 
+crater mask is made to approximately identify the crater rim. The 
+crater mask (raster) has pixel value = 1 inside the crater rim; the 
+rest of the mask pixels are set to zero. In step 2 the crater mask is 
+used to stack the azimuthal elevation data from the center of the 
+crater going outwards to twice the radius, and the distance of az- 
+imuthal elevation is scaled to a fraction of R ( R is the radius of the 
+crater obtained from the .diam ﬁle). This process (Cartesian to po- 
+lar transformation of elevation) reduces the crater to a rectangular 
+matrix ( E ) of distance from center (row) vs azimuth (0-359 °) (col- 
+umn), and the value of the pixel is elevation. In step 3 each column 
+of E is analyzed between 0.8 times R to 1.2 times R for a maxima 
+in the elevation value, which should correspond to the position 
+of the rim crest. An ideal rim-crest position will have the highest 
+elevation in an azimuthal proﬁle and its derivative (slope) will be 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 477 
+Fig. 1. (A) Apollo 16 landing site (LRO NAC mosaic) with selected crater locations (B) Geologic classiﬁcations from pre-Apollo 16 photo-geologic map ( Hodges, 1972 ) super- 
+imposed on NAC mosaic. 
+zero at this elevation maxima. Also as the rim crest position is 
+approached from the crater center going outwards, the slope will 
+ﬁrst increase and then decrease. It may be noted that an idealized 
+smooth crater proﬁle is considered here, and the slope baseline is 
+assumed to be neither too large nor too ﬁne. As craters degrade, 
+ﬁnding the rim crest position is challenging by only using the 
+elevation maxima, so other local information is also used to infer 
+the rim crest location. For example the rim position is identiﬁed 
+from the locations with the smallest changes in slope magnitude. 
+If there are multiple such positions along the azimuthal vector, the 
+mean of these positions is obtained. The ambiguity in rim position 
+varies up to 3 pixels ( = 6 m). Once the rim positions at each az- 
+imuthal vector are known, a circular ﬁt is obtained via regression 
+(uncertainty for crater radius estimation is < 2 pixels). Finally, the 
+points on the ﬁtted circle are displayed on screen, overlaid on the 
+mesh deﬁning the crater topography, and is veriﬁed manually; 
+about 10% of the SLCs required some degree of manual interven- 
+tion. Once the veriﬁcation is complete, the center of the circle and 
+the radius is stored as the center and radius for the crater. 
+2.2.2. Measurement of morphological parameters 
+After the crater rim is detected, azimuthal proﬁles are stacked 
+and the median value is computed for each radial distance lo- 
+cation (sampling density same as DTM resolution) to obtain the 
+representative elevation proﬁle (hereafter called radial elevation 
+proﬁle) for the crater. The radial elevation proﬁle (center to rim) 
+is deﬁned over a horizontal axis normalized (0 to 1) with respect 
+to crater radius, R . The crater wall is deﬁned between 0.1 R and 
+0.7 R (crater rim at 1.0 R ; Fig. 4 ). The morphological parameters are 
+determined from the radial elevation proﬁle. 
+2.2.2.1. Depth. To compute the depth of the crater, the difference 
+between the average height of the rim and the altitude of the 
+lowest bin of the proﬁle is obtained. It may be noted that before 
+obtaining the rim position, a plane ﬁtted to points 3 R distance 
+from the crater center ( Fig. 4 ), considered representative of the 
+surrounding surface, is subtracted from the DTM, thus crater 
+depths obtained from the radial elevation proﬁle are already cor- 
+rected for local topographical slopes. It is noted (similar to Mars 
+crater morphometry ( Watters et al., 2015 )) that for most cases the 
+choice of the ﬁtted plane is similar but not exactly parallel to the 
+local equipotential surface. 
+2.2.2.2. Wall slopes. Wall slopes can be determined in two dimen- 
+sions, but in this work we use the radial elevation proﬁle ( Fig. 3 F). 
+Strictly deﬁning the slope baseline (distance or area across which 
+slope is computed) is critical comparing slopes across datasets. 
+The median wall slope (MWS) is obtained on the crater wall from 
+the slopes computed for a moving window of width 0.2 R (slope 
+478 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Fig. 2. (A) Apollo 17 landing site (LRO NAC mosaic) with selected crater locations (B) Geologic classiﬁcations from pre-Apollo 17 photo-geologic map ( Scott et al., 1972 ) 
+superimposed on NAC mosaic. Note that only a small population of craters were found on the hills and massifs. 
+Fig. 3. Digitization of craters (A) Plan view crater appearance in NAC image (B) Circled crater rim obtained from ArcMap Cratertools by selecting 3 points on rim (C) Rim 
+projected on 3D surface (imagery and topography). (D) Points detected on true rim and least square circle ﬁt through the detected points on rim (E) Crater with ﬁnal circular 
+rim (F) Radial crater proﬁle obtained from NAC DTM. 
+baseline) and then estimating the median of all the slope esti- 
+mates. Since, the slope baseline is proportional to the radius of the 
+crater, the number of slope estimates is invariant to the size of the 
+crater and similarly robust median statistics are obtained for each 
+crater. Thus in our comparisons of slopes, the scaling property is 
+implicit enabling comparison of small and large craters. Maximum 
+wall slope can be computed similarly (as MWS) by obtaining a 
+maximum statistic. While describing statistics for a SLC population 
+(e.g. in Results or Discussion sections), all slope statistics (median 
+or maximum) for the population are grouped to obtain a ﬁnal 
+statistic for the population. For a median wall slope, the median 
+of all MWS is estimated. Maximum slopes ( θmax ) were estimated 
+robustly at the 95th percentile. 
+2.2.2.3. Rim curvature. Degradation of rim topography was an- 
+alyzed in previous works for craters on the Moon, Mars and 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 479 
+Fig. 4. (A) Crater diameter from plan view circle in units of pixels. (B) Elevation mesh of a crater and plane representing the slope of surrounding surface. (C) Metrics derived 
+from radial proﬁles of individual craters. (D) Shape indicator metrics derived from radial slope proﬁle of crater. 
+Earth ( Pike, 1978; Watters et al., 2015 ). Sharpness of crater rim 
+topography signiﬁes the maturity of a crater (degradation state). 
+Early changes in fresh crater topography occurs with the reduction 
+of rim height, followed by gradual degradation of the walls and 
+in-ﬁlling of the crater ( Ross, 1968 ). The state of the crater rim to- 
+pography can be analyzed from measurements such as rim-height 
+( Pike, 1978 ), and/or rim-span ( Watters et al., 2015 ). For SLCs, 
+rim-height is not signiﬁcant (from preliminary analysis of crater 
+proﬁles < 3 m), and we choose not to use rim-height. Instead, 
+the metrics rim-curvature and rim angle (an approximate for 
+rim-angle is obtained as weighted average of slope at rim, and is 
+equivalent to the upper rim span ( Watters et al., 2015 ), see Section 
+3.4 ) are expected to have higher signal-to-noise-ratio (SNR) (true 
+measurement to DTM elevation uncertainty) values, since their 
+measurement requires the use of neighboring topography leading 
+to reduction in noise by averaging. The rim curvature radius is 
+obtained by ﬁtting a circle to the radial elevation proﬁle between 
+0.8 R and 1.2 R . As with slope, the rim curvature radius is divided 
+by the crater radius to get the normalized rim curvature (NRC). 
+2.2.3. Comparison of elevation and slope proﬁles 
+Comparison of crater proﬁle shapes is accomplished by trans- 
+lating the radial variation of elevation proﬁle to between 0 and 1 
+in order to compare proﬁle shapes of both small and large craters 
+–a method similar to an earlier work ( Settle and Head, 1979 ) 
+where the radial variation of interior topography for kilometer 
+sized lunar craters ( D ≤ 15 km) was compared for shape. Slope 
+of the crater proﬁle is computed using a moving window of 0.2 R 
+on the radial elevation proﬁle and computing the slope. From 
+exploratory data analysis, radial elevation proﬁles for SLCs is 
+sigmoidal where the radial slope ﬁrst increases from the crater 
+center and then decreases to zero at the rim. 
+2.2.4. Shape indicators for SLCs 
+Interior shapes of larger simple lunar craters ( D > 1 km) 
+( Florensky et al., 1976; Pike, 1978; Settle and Head, 1979 ) are 
+described as conical or V-shaped, parabolic, U-shaped, ﬂat-ﬂoor 
+with terraced wall, or fractured ﬂoor. However, the shape names 
+above (e.g. V-shaped, U-shaped) are only qualitative and not 
+suitable for computation based classiﬁcation. Hence we deﬁne 3 
+indicators of crater shape that can be computed based on radial 
+slope proﬁle ( Fig. 4 D). Radial slope proﬁles capture the ﬁrst order 
+change in local elevation, and while doing so, transforms the 
+arbitrary dependent variable (elevation) range of each crater to the 
+slope angle which has a ﬁxed range for all craters, allowing easier 
+usage in a metric for comparison. 
+The ﬁrst indicator of shape ( S 1) we investigated is the slope 
+standard deviation between 0.1 R and 0.7 R (beginning slightly away 
+from the rim, and close to crater center). If the crater wall slope 
+does not vary along the proﬁle, such as for a near-linear-ramp 
+proﬁle (the crater wall is similar to an inverted cone), the standard 
+deviation will be small in comparison to a crater with walls having 
+more curvature (more sigmoidal radial elevation proﬁle). 
+The second indicator of shape ( S 2) we utilize is the position of 
+the sign change in the curvature within a crater. The normalized 
+crater cavity proﬁle for SLCs ( Fig. 14 , Y-axis on left) was compared 
+to a symmetrical sigmoid function deﬁned between 0 (crater 
+center) and R (crater rim), which changes curvature midway - at 
+0.5 R . If the curvature sign change occurs before 0.5 R , then the 
+crater slope would not have changed much before this point and 
+480 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+the proﬁle resembles more an inverted cone. On the other hand, 
+if the sign change in curvature occurs after 0.5 R , the crater has a 
+more rounded elevation proﬁle near the ﬂoor. 
+The third indicator of shape ( S 3) is an approximation of the 
+angle at the rim obtained by weighting and averaging the slopes 
+at 0.8 R , 0.9 R , 1.0 R , 1.1 R and 1.2 R ( Fig. 4 D). A smaller weighted rim 
+slope correlated to a sharp rim and a large weighted rim slope 
+corresponds to a more degraded rim. 
+2.3. Classiﬁcation of craters from images 
+Crater degradation stage is typically assigned as a visual clas- 
+siﬁcation exercise. Previous classiﬁcation efforts for small craters 
+suffered from a large variation of crater diameter and inconsistent 
+classiﬁcation criteria. Early work by Florensky et al. (1971) clas- 
+siﬁed craters based on ‘morphological prominence’; as referred 
+to in the later work by Basilevsky et al. (2014) . The classes 
+were: A (most prominent), B (intermediate prominence) and C 
+(signiﬁcantly subdued, with AB and BC being the transitional 
+classes). The diameter range of craters in Florensky’s work was 
+not explicitly cited, but from the table of co-evolving craters 
+(Table 2 in Basilevsky (1976) , outcome from Florensky’s 1971 
+work) the range was approximately 40 m–2.5 km. Follow-on 
+work by Bazilevskiy and Popovich (1979) classiﬁed craters with 
+diameters of 1 m to 1–2 km into classes A (very steep sloping 
+craters, clearly deﬁned rim and pronounced blocky ejecta zone), 
+B (moderately steep sloping, smoothed rims, blocks only on rim), 
+C (very gently sloping craters with non-prominent rims) and 
+intermediate classes AB (steep sloping, well deﬁned yet ﬂattened 
+rim and discernable blocky ejecta zone) and BC (gently sloping, 
+poorly deﬁned rim). Recent work by Basilevsky et al. (2014) uses 
+the same description of classes with the range of diameter of 20 
+m–400 m. The classiﬁcation for 30 m–300 m diameter craters 
+adopted by Stopar et al. (2012) is –A (crisp rims, visible ejecta 
+and no superposed craters), AB (distinct rims and some ejecta) 
+and B (degraded yet distinct rims) and excludes heavily degraded 
+craters. 
+Our work includes craters with diameters ranging from 35 m 
+to 250 m. A two step process is used –t h e ﬁrst step is nearly 
+identical to previous work, where craters are classiﬁed visually, 
+except that in our work all craters are determined to be either 
+A, B, or C (no intermediate classes). Here, we have adhered to 
+a deﬁnition such that the visual classiﬁcation process is simple 
+and can be replicated with minimum classiﬁcation errors. Class A 
+craters have distinct rims and visible ejecta distinguishable as high 
+reﬂectance relative to the nearby substrate; class B craters also 
+have distinct rims but no identiﬁable ejecta. For class C craters, 
+the rim is not distinct and thus the crater boundary is not easily 
+discerned. In many cases for class C craters, the crater can only be 
+identiﬁed from the slope maps, it is not immediately identiﬁable 
+in the NAC image mosaics. 
+In the second step the intermediate classes AB and BC are 
+determined through statistical analysis of the initial (A, B, C) 
+classiﬁcation. Note that if the intermediate classes are also visually 
+identiﬁed, the descriptive nature of class boundaries is subject 
+to user interpretation resulting in inconsistent class assignment 
+by different workers for the same craters (e.g. while very steep 
+(A), moderate (B) and very gentle (C) slopes may be distinctly 
+interpreted, each user may have their own interpretation of steep 
+(AB) and gentle (BC)). To achieve standardization, the three main 
+morphological classes (A, B, C) are reﬁned based on d 
+D values. The 
+d 
+D PDF is ﬁrst modeled for classes A, B and C. Since target proper- 
+ties do not affect the rules of visual classiﬁcation, d 
+D measurements 
+of same morphological class across geological units are grouped to 
+increase statistical robustness. Once model d 
+D PDFs were obtained 
+for Type A, B, and C craters, the intermediate classes (AB, BC) were 
+deﬁned at the 50% level (of PDF) (also see Section 4.3 ). 
+2.4. Crater target area classiﬁcation 
+Photogeologic maps were produced by the USGS for the 
+Descartes ( Hodges, 1972 ) and Taurus–Littrow ( Lucchitta, 1972; 
+Scott et al., 1972 ) regions of the Moon prior to the Apollo 16 
+and 17 missions. The maps and associated descriptions provide 
+information on the physiography and geology at the landing 
+sites. These 1:50,0 0 0 scale maps were downloaded from the 
+Lunar Planetary Institute Geologic Atlas of the Moon website 
+and geo-referenced by tying small craters in the geologic map to 
+NAC controlled mosaics. Unit boundaries on the geo-referenced 
+geologic maps were digitized as polygons ( Figs. 1 and 2 ). The 
+geologic classiﬁcation was derived from the intersection of the SLC 
+shapeﬁle and the geology polygon layer ( Fig. 5 ). 
+Five distinct geologic units are identiﬁed for our work ( Fig. 6 A, 
+Table 1 ). Three of these are highland type regions (Apollo 16: 
+Descartes formation (Descartes); Apollo 17: terra massifs (Mas- 
+sif) and sculptured hills (Hills)) while two are plains (Apollo 
+16: Cayley plains (Cayley) and Apollo 17: Taurus–Littrow plains 
+(TL-plains)). The geological units were selected such that only the 
+USGS geological unit boundaries were used and regions outside 
+the boundaries, not covered in the LROC DTMs were excluded 
+(e.g. south of Apollo 16 image/DTM mosaic). SLCs within distinct 
+ejecta boundaries for North Ray and South Ray craters were also 
+excluded from the population. For each distinct geologic unit, the 
+total area (in square kilometers) and number of craters ( n ) was 
+obtained ( Table 1 ). Results from the image-based morphological 
+classiﬁcation indicates that TL-plains have the maximum percent- 
+age of class C craters while the Massif and Hills have a higher 
+percentage of class A and B craters. 
+The relative age sequence of geological units at the Apollo 16 
+site ( Fig. 1 ) from oldest to youngest is Imbrian, Eratosthenian, 
+and Copernican. The Imbrian materials constitute the majority of 
+ground area through the Descartes formation and Cayley forma- 
+tions. The Apollo 17 site ( Fig. 2 ) includes Pre-Imbrian aged material 
+making up the terra-massifs and hilly regions above the Imbrian 
+aged smooth and rolling plains. Together these Pre-Imbrian and 
+Imbrian materials compose the three distinct geological units from 
+which SLCs are analyzed (Hills, the TL-plains and the Massif). 
+2.5. Stochastic modeling of crater depth-diameter distributions 
+In addition to the classic linear and power law ﬁtting of depth 
+vs. diameter values, the relationship between crater depth and di- 
+ameter (as 2-variables) and the distribution of crater d 
+D value (as 1- 
+variable) is explored here using bi-variate normal and log-normal 
+distributions, respectively. Previously, Mahanti et al. (2012) demon- 
+strated that the often-used ﬁtting models (e.g. linear least-square 
+regression ﬁtting of power-laws in the log-log domain) deempha- 
+sized the density of the depth-diameter observations (and the 
+formation of clusters) such that predictions made from such mod- 
+els can be over-generalized. Examples of similar clustering can be 
+found for SLCs in other work ( Mahanti et al., 2014a, 2013; Stopar 
+et al., 2012; Daubar et al., 2014 ). A bi-variate normal distribution 
+model (see Appendix C ) can characterize the clustering of the 
+depth – diameter relationships, and provides a unique uncertainty 
+margin to each point in a ﬁt. 
+The PDF of d 
+D tends to have a skewed normal distribution for 
+which a log-normal distribution is intuitively a better model (see 
+Appendix C ). All PDFs in this work are modeled using the method 
+of expectation maximization ( Moon, 1996 ), which is an iterative 
+method for ﬁnding maximum likelihood or maximum a posteriori 
+estimates of parameters in statistical models. 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 481 
+Fig. 5. Examples of qualitative crater classiﬁcations for Apollo 16 and 17 study sites. Class A craters have visible ejecta rays, Class B craters have distinct rims and Class C 
+craters do not have a distinct rim. 
+Fig. 6. (A) The ﬁve geologic units from which SLCs were analyzed in this work. Cayley and Descartes are the two units for the Apollo 16 landing site, the Terra Massif 
+(denoted Massif) in the north and south, the smooth mare TL-plains (denoted plains) in the center and the sculptured hills in the east are the three units for the Apollo 17 
+landing site region. Areas excluded from the Apollo 16 landing site include mapped area of ejecta from North Ray and South Ray craters and crater chain material in the 
+northwest portion of the map. Presumed debris-ﬂow material and low hills at the base of mountains are excluded from the Apollo 17 landing site region. (B) Slope maps 
+illustrate the topography within the same areas. 
+3. Results 
+Owing to their relatively small size, SLCs are more suscep- 
+tible to events that can induce topographic changes. Hence the 
+modiﬁcation process of SLCs is faster than for larger craters and 
+correlation between morphological indicators (values of crater wall 
+slope, etc.) and morphological state (or degradation state) is ex- 
+pected. Further, SLC initial shapes and degradation rates are more 
+sensitive to target properties and local slopes than larger craters. 
+Two aspects of the results that follow are different from 
+all other past work involving SLCs. First; the results focus on 
+Apollo 16 and Apollo 17 regions only and cross-compare SLC 
+morphology for adjacent contrasting geologic units. Second; the 
+results represent an exhaustive collection (all craters that could 
+be identiﬁed) in the 35 m–250 m diameter range for the Apollo 
+16 (n = 2568) and Apollo 17 (n = 2543) regions. Hence the 
+(diameter limited) population represents the complete life-cycle 
+for the crater population. Analysis of all identiﬁable SLCs in a 
+study area leads to robust morphological statistics which repre- 
+sent the local target properties and degradation rate. In contrast, 
+statistics obtained over the entire Moon will dilute/normalize local 
+effects (target material property, slope etc.). The mixing percent- 
+ages across morphological class and size of craters is preserved 
+only in an exhaustive crater dataset and global statistics from 
+diverse geological units will be different than what is observed 
+here. 
+482 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Table 1 
+Geologic units at Apollo 16 and 17 landing sites for studying SLC morphology. 
+Region Assigned names Basic geology Area(km 2 ) Number( n ) of craters %B %C 
+Apollo 16 Cayley Cayley plains 134 1471 29 70 
+Descartes Descartes highlands 72 559 26 72 
+Apollo 17 Massif Terra massif 212 302 35 64 
+TL-plains Taurus–Littrow plains 171 1372 12 88 
+Hills Sculptured hills 109 189 36 61 
+Fig. 7. Morphological class percentages for the ﬁve geological units. Small percent- 
+age of class A craters (less than 3%) and large percentage of class C craters (greater 
+than 60%) can be observed at each geological unit. 
+3.1. Visual classiﬁcation of SLC morphology 
+The results of our visual morphological classiﬁcation show that 
+between Apollo 16 (Cayley and Descartes) and Apollo 17 (only TL- 
+plains), the former has a larger percentage of fresher (class A+B) 
+craters ( > 25% compared to < 20%). However, both regions are 
+dominated by degraded craters –m o r e than 70% SLC in both re- 
+gions are class C and less than 3% are class A; Fig. 7 ; Table 1 ). Note 
+that the Hills and Massifs have higher slopes ( Fig. 6 B) and fewer 
+craters per unit area, compared to the other units. Our observa- 
+tions are similar to those obtained previously for Lunokhod 1 and 
+2 mare areas, where only small percentage of SLC were fresh, and 
+a signiﬁcantly larger percentage were degraded ( Basilevsky et al., 
+2014 ). Our results suggest that a large percentage of SLCs on the 
+Moon are degraded and Class A craters are rare, and represent a 
+small percentage of an evolving small crater population. 
+At larger size ranges, there is a larger percentage of class C 
+craters (vs. class B) –f o r example there are more class C craters 
+in the range 100 m–250 m compared to the range 50 m –1 0 0 
+m ( Table 2 ). It is likely that that larger diameter craters degrade 
+slower and remain in the population longer, whereas smaller 
+craters degrade to obliteration quickly. Class A craters were mostly 
+small (19 of 23 class A craters in Apollo 16 and 20 of 23 class A 
+craters in Apollo 17 had D < 100 m). With respect to distinct geo- 
+logic units the following observations are made: The Massifs and 
+the Hills show nearly identical percentages of B and C craters –
+a larger percentage of class B craters are observed for the Massifs 
+and the Hills compared to all other units. Cayley and Descartes 
+have similar percentages of B and C craters but the TL-plains 
+appear to have the most degraded craters with ∼ 90% craters in 
+class C. 
+Comparison of the size frequency distributions ( Fig. 8 ) shows 
+that the normalized count in units with smaller slopes (Cayley 
+and TL-plains) is about ﬁve times the normalized count relative 
+to the units (Hills and Massifs) with steeper ( > 15 °) slopes. This 
+Fig. 8. Normalized count of craters and cumulative crater frequency (inset) at the 
+ﬁve geological units. 
+difference decreases with increasing crater size until about 150 m 
+- the lifetime of craters is short on steep slopes and the rate at 
+which craters are obliterated is largest for craters with diameters 
+100 m or less. There is also a difference between the normalized 
+counts for Cayley plains and TL-plains –t h e TL-plains are depleted 
+of craters (per unit area; Table 1 ) in comparison to Cayley. 
+3.2. Depths and diameters 
+Smaller values of depth and diameter are more frequent for 
+SLCs and the corresponding PDFs ( Fig. 9 ) are skewed to the right, 
+gradually tailing-off asymptotically for larger values (of d, D ). 
+Peaks in the PDFs occur close to D ∼ 50 m and d ∼ 4 m for all the 
+geological units. The spread of crater sizes is more uniform for the 
+TL-plains across the 35 m – 250 m diameter range relative to all 
+the other units. 
+The median depth (and the standard deviation) increases with 
+crater size ( Fig. 10 A & B). SLCs with depth larger than 10% of 
+diameter are more frequent in the Massifs and Hills. Smaller 
+craters ( D < 50 m) have a smaller percentage ( ∼ 55% compared to 
+more than 90% for larger craters D > 100 m) of degraded craters 
+( d 
+D < 0 . 1 ) and the overall d 
+D value ( Fig. 10 C) decreases between D 
+= 35 m and D = 100 m. 
+3.2.1. Relationships between depth and diameter 
+Crater depth vs. diameter was ﬁtted for the entire population 
+and sub-populations, to a power law ( d = a D b ). Note, as indicated 
+in previous work ( Mahanti et al., 2012 ), ﬁts to a straight line 
+( d = aD + b) could also be used instead of power laws, and they 
+were found to have somewhat similar performance, especially 
+when the crater size range was large. However, in our analysis 
+we correlate the power coeﬃcient ( b ) with the radial elevation 
+proﬁle shape and will not discuss/analyze linear ﬁts for depth 
+vs. diameter in this work. The power laws relating depth and 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 483 
+Table 2 
+Percentage of craters in morphological classes B and C. 
+SLC size bins: 35–250 m 35–50 m 50–100 m 100–250 m 
+Cayley n 1471 558 644 269 
+Type B(%) 29 43 25 9 
+Type C(%) 70 56 74 91 
+Descartes n 559 203 262 94 
+Type B(%) 26 35 26 7 
+Type C(%) 72 64 72 91 
+Massif n 302 140 138 24 
+Type B(%) 35 41 33 13 
+Type C(%) 64 57 66 88 
+TL-Plains n 1372 245 584 543 
+Type B(%) 12 44 9 1 
+Type C(%) 88 55 91 99 
+Hills n 189 110 58 21 
+Type B(%) 36 41 40 0 
+Type C(%) 61 57 53 100 
+Fig. 9. Probability density function for diameter (A) and depth (B) of SLCs for the ﬁve geologic units. 
+Fig. 10. (A) Scatterplot of diameter and depth measurements for SLCs. Note that majority of the data points are below the d = 0 . 1 D line. (B) Plot of crater depth at 10, 50 
+and 90th percentile across crater diameter bins (binsize 10 m). (C) Scatterplot of d 
+D vs. D for SLCs. 
+484 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Table 3 
+Geologic unit speciﬁc bi-variate ( d, D ) normal distribution model 
+parameters. 
+Parameter μD (m) μd (m) σD (m) σd (m) ρ
+Cayley 73 6 42 3. 0.70 
+Descartes 71 6 40 3 0.73 
+Massif 62 6 34 3 0.81 
+TL-plains 98 7 51 4 0.85 
+Hills 62 6 36 3 0.76 
+diameter for the fresh SLCs (classes A+B) are (the ﬁts are to units 
+of meters): Cayley: d = 0 . 23 D 1 . 27 , Descartes: d = 0 . 19 D 1 . 17 , Massif: 
+d = 0 . 21 D 1 . 21 , TL-plains: d = 0 . 20 D 1 . 20 , Hills: d = 0 . 38 D 1 . 41 
+Power law ﬁts to sub-populations to speciﬁc diameter range 
+( Appendix B, Table B.1 ) show lower R-squared values compared 
+to the ﬁts to entire population (full D range). Fits obtained for 
+individual morphological classes (B, C in Table B.1 ) have higher 
+R-squared values compared to the ﬁt obtained for the mixed 
+population (‘All’ in Table B.1 ). Since craters at similar degradation 
+states will have similar shapes, the goodness-of-ﬁt (R-Squared in 
+this case) for a population with the same morphological class is 
+expected to be higher than when classes are combined. For all 
+geologic units, the overall (35 m – 250 m) power-law ﬁts appear 
+more appropriate (higher R-squared) for class B (fresher craters). 
+A bi-variate ( D, d ; X and Y axis respectively) normal distribu- 
+tion (see Appendix C.1 ) models the inter-dependence of depth and 
+diameter across the SLCs. The resulting model parameters ( Table 3 ) 
+for the bi-variate distribution emphasize the density (clustering) 
+of the observations and are not the same as the sample mean and 
+standard deviation statistics obtained for each of the D, d datasets. 
+The statistics obtained without bi-variate modeling have larger 
+magnitudes and over-emphasize the contribution of very large (or 
+very small) depths and diameters. 
+Note that the pair ( μD , μd ) for each geological unit represents 
+the jointly occurring depth and diameter values with maximum 
+probability –e . g . SLCs with diameter ∼ 72 m and depth 6 m 
+are more frequent in both Cayley and Descartes units. However, 
+there is a clear distinction between the TL-plains ( μD = 98 m) and 
+the highland regions (Massif, Hills: μD = 62 m). The depth and 
+diameter correlation coeﬃcient ( ρ) is > 0.7 for all regions and 
+highest for the TL-plains. 
+3.2.2. Statistical distribution of d 
+D 
+Typically, d 
+D f o rf r e s hc r a t e r si se x p e c t e d to be close to 0.2, and 
+the ratio d 
+D for a given crater decreases over time due to degra- 
+dation as proposed by earlier Apollo studies ( Pike, 1977b; Elachi 
+et al., 1976 ) based on observations of larger craters (size ∼ 500 
+m and larger). Recent studies have shown that in the case of the 
+SLCs, however, d 
+D values for fresh craters are lower ( Mahanti et al., 
+2012; Stopar et al., 2012; Basilevsky et al., 2014; Daubar et al., 
+2014 ) than those for large craters of similar degradation state. 
+The following observations are made for the Apollo 16 (2568 
+craters) and Apollo 17 (2543 craters) regions ( Fig. 16 A), after initial 
+classiﬁcation (groups A, B and C only; no intermediate groups): 
+1. Craters form distinct groups with d 
+D = 0.1 being the boundary 
+between the classes B ( 0 . 10 < d 
+D ≤ 0 . 12 ) and C ( d 
+D ≤ 0 . 10 ). Class 
+A craters have d 
+D > 0 . 12 , the boundary between classes A and 
+B is not as distinct as for B and C. 
+2. The overall d 
+D values of the class B and C SLCs in the two Apollo 
+regions are below 0.2, with more than 80% of the craters hav- 
+ing a d 
+D value less than 0.12 ( Fig. 11 ). For the Apollo 17 SLCs, d 
+D 
+values are even lower with more than 90% less than 0.12. 
+3. The individual regions have asymmetric (skewed) distributions 
+(most symmetric distribution is Descartes) with the Cayley and 
+Table 4 
+Geologic unit speciﬁc log-normal d 
+D distribution model parameters. 
+Mean d 
+D 
+d 
+D Variance μ Std. Err. σ Std. Err. 
+Cayley 0.08 0.03 −2.58 0.01 0.37 0.01 
+Descartes 0.09 0.03 −2.42 0.01 0.33 0.01 
+Massif 0.1 0.03 −2.33 0.01 0.29 0.01 
+TL-plains 0.08 0.02 −2.63 0.01 0.3 0.01 
+Hills 0.1 0.03 −2.32 0.01 0.29 0.01 
+TL-plains showing small d 
+D median (0.08 and 0.07) while the 
+Hills and Massif have higher median values (0.11 and 0.10). 
+SLCs for Descartes have a median d 
+D value of 0.09. 
+4. More than 99% of the SLCs have a d 
+D value between 0.04 and 
+0.17 –A d 
+D value greater than 0.17 is rare. 
+5. Fresh craters (class A and B; d 
+D ≥ 0 . 12 ) are typically smaller 
+(90% of fresh craters have D < 100 m for Apollo 16 and 96% for 
+Apollo 17), Class A craters with D > 100 m are rare ( < 4% of 
+all fresh craters). The typical d 
+D range observed for class A is 
+0.13-0.17 (mean = 0.15, standard deviation = 0.02, min = 0.1, 
+max = 0.19). 
+6. Cayley plains and TL-plains unit craters have similar d 
+D values 
+for both class B (median 0.11) and class C (median 0.07) craters. 
+7. A larger percentage of SLCs are class C in the TL-plains 
+compared to Cayley plains (88% vs. 70%) 
+A log-normal distribution (Appendix C.2) was chosen to model 
+the d 
+D probability density function for three reasons. (1) The 
+skewed nature of the d 
+D PDFs obtained for SLCs. (2) The d 
+D distri- 
+bution is deﬁned only for positive d 
+D values, hence a normal dis- 
+tribution which is symmetric and extends out to negative d 
+D val- 
+ues is not an appropriate model. (3) The log-normal distribution is 
+often used to model growth processes ( Mitzenmacher, 2004 ), par- 
+ticularly when the distribution models an observation ( d 
+D in this 
+case) that is a product of various independent causes. If we as- 
+sume the measured d 
+D is a result of progressive changes to the d 
+D 
+value such that the changes are applied as a product then the log- 
+normal ﬁt is a very eﬃcient choice for modeling the d 
+D distribu- 
+tion. Qualitatively, the decay in crater d 
+D value is due to a change 
+in shape over time (depth decreases while diameter increases). If 
+a simple erosional model is considered then the change in shape 
+at any point is proportional to the existing shape –s u c h a change 
+follows an exponential rule where each subsequent change is ap- 
+plied as a product (but is additive in the power). The log-normal 
+model obtained (standard error < 3% for all μ and σ parameters) 
+for each of the ﬁve geological units has a mean between −2.3 and 
+−2.6 (log domain) and a standard deviation between 0.29 and 0.37 
+( Table 4 ). 
+3.3. Wall slope and rim curvature 
+Crater wall slopes are sensitive to seismic shaking and other 
+mass wasting processes and the degree to which these processes 
+affect the slopes is dependent on the geometry, the material of 
+the wall and the amount of elapsed time since crater formation. 
+To test the sensitivity of our dataset to a choice of baseline we 
+computed slopes over several baselines and found that slope 
+estimates were invariant for baselines of 2 m, 6 m, and 10 m 
+( Fig. 12 A). The magnitude of slope was also invariant when a 0.2 
+times R (radius of crater) baseline was used. 
+The MWS for SLCs range between 4 ° and 27 ° ( Fig. 12 B). 
+Amongst terrain types the MWS is 11 ° for Cayley and TL-plains 
+and 16 ° for the Hills, Massif and Descartes. The slope distributions 
+are asymmetric with either an excess of SLCs with shallow sloping 
+walls (slope PDF positively-skewed) or an excess of SLCs with 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 485 
+Fig. 11. Probability density function and cumulative distribution function (B) for d 
+D observations at the ﬁve geologic units. The PDFs of the plains (Cayley and TL) are 
+right-skewed while the PDFs for Massif and Hills are left-skewed. 
+Fig. 12. Median wall slopes for SLCs at (A) Apollo 16 and 17, at multiple baselines varying from 2 m to 25 m (B) the ﬁve geological units plotted separately with a baseline 
+of 0.2 R . 
+steeper walls (slope PDF negatively-skewed). Since wall slope is 
+associated with the maturity or degradation state of the crater, 
+SLCs in the Hills and Massif have a larger proportion of fresh 
+craters. 
+A smaller value of normalized rim curvature indicates a more 
+acute angle at the rim (a smaller circle can be ﬁt –s e e Fig. 4 C) and 
+hence a ‘crisper’ rim. The value of this ratio ranges between 0 and 
+5 (for more than 95% of the population) and the variance of the 
+NRC distribution varies with unit – Hills, Massif, Descartes, Cayley 
+and TL-plains (also note that the probability density decreases 
+and shifts right; Fig. 13 ). The sharpness of rim decreases in the 
+same order, with maximum sharpness for the SLCs in the Hills 
+and minimum for the TL-plains. 
+Median statistics for SLC morphology are compared ( Table 5 ) 
+across crater sizes (full range, 35 m –5 0 m, 50 m –1 0 0 m, 100 
+m – 250 m), degradation states (all, class B, class C) and geologic 
+units. Complete statistics can be found in the extended tables in 
+Appendices A .1 –A .4 and the signiﬁcance of trends observed for d 
+D 
+and MWS are discussed in Section 4 . 
+3.4. Shapes of SLCs 
+The median normalized radial elevation proﬁles characterize 
+SLC shapes ( Fig. 14 ) - a sigmoidal inner cavity proﬁle (Y-axis on 
+left hand side), with variations dependent on degradation state 
+and geology. The radial slope (Y-axis on right hand side), going 
+outward from the crater center ﬁrst increases (until about midway 
+within the crater) and then decreases, approaching zero at the 
+Fig. 13. Probability density function of normalized rim curvature for the SLCs at 
+ﬁve geologic units. 
+rim. Steeper slopes are observed for SLCs in the Hills, Massifs and 
+Descartes, followed by Cayley and shallowest slopes occur within 
+the TL-plains; crater wall slopes are greatest for SLCs in highland 
+regions (Descartes, Massifs, Hills) relative to plains or ﬂat regions 
+(Cayley and TL-plains). 
+Shape indicators deﬁned based on radial slope proﬁle ( Section 
+2.2.4 ) provide a quantitative understanding of the change in shape 
+486 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Fig. 14. Normalized elevation (y-axis on left hand side) and slope (y-axis on right hand side) proﬁles for SLCs. The maximum slope occurs approximately at 0.5 times the 
+radius, on the wall of the crater. 
+Fig. 15. (A) Shape indicator metrics (B) PDF of shape indicator 1 (S1) showing slope standard deviation (C) PDF of shape indicator 2 (S2) showing the distribution of inﬂection 
+point position along fractions of crater radius. (D) PDF of shape indicator 3 (S3) showing probability of weighted slope average at crater rim. Note that the distribution of S3 
+is left-skewed indicating smooth rims for a large population of craters. 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 487 
+Fig. 16. The two main morphological classes of SLCs at the Apollo 16 and 17 sites (A) Morphological classes B and C and the median d 
+D values at each of the ﬁve geological 
+units. A d 
+D value of 0.1 separates the two classes B and C. The Cayley and TL-plains have smallest median d 
+D value in each class. (B) Class A craters with d 
+D value ≤ 0 . 11 . 
+Table 5 
+SLC: Summary of morphological parameters. 
+35–250 m 35–50 m 50–100 m 100–250 m 
+All Type B Type C All Type B Type C All Type B Type C All Type B Type C 
+Depth (m) Cayley 4.5 5 4.3 3.7 4.1 3.5 4.7 6.8 4.2 8.4 15.7 7.9 
+Descartes 5.3 5.8 5.1 4.2 4.4 4.2 5.5 8 5.2 9.3 14 8.7 
+Massif 5.2 5.5 5 4.4 4.5 4.4 5.8 7.3 5.4 12.6 18.8 12.5 
+TL-plains 5.8 5 6 3.9 4.1 3.6 4.9 7.7 4.7 9.8 15.2 9.7 
+Hills 5.1 4.9 5.1 4.5 4.2 4.6 6.7 8 5.5 10.1 0 10.1 
+d 
+D Cayley 0.08 0.11 0.07 0.09 0.1 0.08 0.07 0.11 0.06 0.06 0.13 0.06 
+Descartes 0.09 0.12 0.08 0.1 0.11 0.1 0.09 0.12 0.08 0.07 0.12 0.06 
+Massif 0.1 0.12 0.09 0.1 0.11 0.1 0.1 0.12 0.09 0.08 0.14 0.08 
+TL-plains 0.07 0.11 0.07 0.09 0.11 0.08 0.07 0.13 0.06 0.07 0.11 0.07 
+Hills 0.11 0.11 0.1 0.11 0.11 0.11 0.11 0.12 0.09 0.06 0 0.06 
+MWS ( °) Cayley 12 17 11 14 16 13 11 17 10 9 19 9 
+Descartes 15 18 13 16 17 15 15 19 13 10 18 10 
+Massif 16 18 14 16 17 16 15 19 14 13 22 12 
+TL-plains 11 17 10 15 16 13 10 18 10 11 15 11 
+Hills 16 18 15 17 16 17 16 20 14 9 0 9 
+NRC Cayley 3 1.6 3.7 2.2 1.6 2.6 3.5 1.5 4.2 4.4 1.2 4.7 
+Descartes 2.6 1.5 3 1.9 1.6 2 2.8 1.4 3.2 4.5 2.3 4.8 
+Massif 2.4 1.7 2.9 2 1.7 2.3 2.7 1.8 3.2 3.7 2.9 5 
+TL-plains 3.5 1.6 3.7 2.1 1.7 2.7 3.7 1.5 3.8 3.9 1.9 3.9 
+Hills 2 1.5 2.5 1.6 1.5 1.9 2.6 1.4 4 6.9 0 6.9 
+% of craters Cayley 99 29 70 99 43 56 99 25 74 100 9 91 
+Descartes 98 26 72 99 35 64 98 26 72 98 7 91 
+Massif 99 35 64 98 41 57 99 33 66 100 13 87 
+TL-plains 100 12 88 99 44 55 100 9 91 100 1 99 
+Hills 97 36 61 98 41 57 93 40 53 100 0 100 
+for the crater population. The PDF of the slope standard deviation 
+(S1) shows that > 90% of craters have a standard deviation of 5 °
+or less, and about 60% of craters have standard deviation less than 
+3 ° –o n l y a small number of SLCs have sigmoidal/rounded proﬁles. 
+Within the different geological units, the maximum deviation in 
+slope is observed for the Hills and Massifs, in these regions the 
+SLCs have more variety in their shape. In contrast, Cayley and the 
+TL-plains show minimum variation in slope –m o s t SLCs in these 
+regions are inverted-cone shaped ( Fig. 15 B). 
+The PDF for the position where the curvature sign changes 
+(S2) shows that for most SLCs (more than 70%), a large change in 
+proﬁle curvature occurs before 0.5 R , for Apollo 17 SLCs, the change 
+occurs before 0.4 R for most (more than 85%) craters ( Fig. 15 C). 
+Beyond 0.4 R , Cayley and Descartes clearly have more craters than 
+the Apollo 17 geologic units. The Hills and Massifs show bimodal, 
+ﬂatter PDFs signifying more variety in the shapes. 
+The approximate weighted rim slope for SLCs (S3) varies from 
+150 ° (most conical rim) to 180 ° (ﬂattened rim). Probability of a 
+larger weighted rim slope value for the different geologic units 
+increase in the following order: Hills, Massif, Descartes, Cayley 
+and TL-plains –t h e Hills has an almost uniform distribution of 
+weighted rim slope between 160 ° and 180 ° while the mare plains 
+show small variance in the weighted rim slope distribution, with 
+an average of 175 ° ( Fig. 15 D). Similar to the other shape indicators, 
+the weighted rim slope also indicates that the Hills have more 
+variation in crater shapes than the other units, and the TL-plains 
+have the most degraded, similar looking craters. 
+SLCs were found to be generally of three categories based 
+on the crater wall slope-based shape indicators: Inverted- 
+cone shaped ( S 1 < 2; S 2 < 0.3; S 3 > 170 °), the sigmoid type 1 
+(2 < S 1 < 5; 0.3 < S 2 < 0.5; 165 °< S 3 < 170 °) and the sigmoid type 
+2 ( S 1 > 5; S 2 > 0.5; S 3 < 165 °). The ﬁrst category is typical for 
+degraded craters observed in this work while the other two 
+categories are variations of the classic ‘parabolic or bowl shape 
+e.g. Pike (1967) typically associated with larger fresh craters. The 
+sigmoid name is chosen to establish a difference from the larger 
+craters. Note that there are transitional shape classes in-between 
+these three main shapes. 
+488 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+4. Discussion 
+4.1. Accuracy of SLC morphometry 
+Absolute uncertainties in NAC DTMs vary, and are the result of 
+residuals in the bundle adjustment, noise in the DTM, the uncer- 
+tainties in the LOLA data used for geodetic control, and the ground 
+sampling distance (GSD) of the DTM ( Henriksen et al., 2017 ). The 
+relative uncertainty of the elevation is more relevant in this work 
+and is < 1 m for the 2 m/pixel DTMs. The maximum uncertainty 
+associated with difference in elevations is about 1.4 m (quadrature 
+sum of errors) when the difference is directly computed between 
+DTM grid-points. Our measurements of morphological indicators 
+are based on the averaged radial crater proﬁles (The crater raster 
+elevation data is converted to polar coordinates –s e e Methods, 
+Section 2 ). Thus the maximum uncertainty can be reduced by 
+about 6 times, i.e. ∼ 0.23 m (36 angular positions, 10 ° intervals), 
+for a smooth, symmetric crater. More pixels are encountered 
+with increasing radial distance and the elevation estimates are 
+increasingly robust going outwards from the center). For our 
+computations of uncertainty a more conservative value of ±0.5 m 
+is used here. 
+Uncertainty in depth and(or) diameter depends on crater size, 
+for example, the median depth for smaller craters (35–50 m) is 
+∼ 4m (see Table 5 ), i.e. a percentage uncertainty of 12.5%, but for 
+the larger SLCs (100–250 m), the percentage uncertainty is 5% 
+(median depth ∼ 10m). The maximum uncertainty associated with 
+crater radius estimation is < 2 pixels, i.e. < 11% for D = 35 m, 
+but < 8% when D > 50 m. Uncertainties associated with ratio 
+measures, e.g. d 
+D or slope, is smaller and depends strongly on the 
+size of the crater (smaller uncertainty for larger craters) or slope 
+baseline (smaller uncertainty for larger baselines) and the value 
+of the ratio itself (by standard rules of error propagation: δ(d 
+D 
+)
+= 
+(d 
+D 
+)√ (δD 
+D 
+)2 
++ 
+(δd 
+d 
+)2 
+; δ indicates the uncertainty function). Un- 
+certainty associated with d 
+D values range from 0.002 (obtained for 
+the largest, most degraded craters d 
+D = 0.04; D = 250 m) to 0.02 
+(obtained for the smallest, freshest craters d 
+D = 0.17; D = 35 m) 
+with a median value of 0.01 for this work. The computations above 
+include both relative and crater proﬁle estimation uncertainties. 
+4.2. Crater depth-diameter ratios and relations 
+4.2.1. Inferences from d 
+D statistics 
+The evolution and range of morphological states of SLCs is 
+reﬂected by the statistics obtained from d 
+D distributions. The small 
+number of class A craters and a large overlap between classes A 
+and B can be interpreted as a faster transition from class A to 
+B, when compared to the B to C transition. Crater degradation 
+in class C is slow, and slower for larger craters ( D > 100 m) 
+( Basilevsky, 1976 ). Faster degradation and obliteration of smaller 
+craters on slopes (mostly fresh craters are observed) and a higher 
+percentage of large ( D > 100 m) degraded craters at the Cayley and 
+TL-plains (large class C craters remain in the observed population) 
+results in comparatively higher median values of d 
+D at the Hills 
+and Massifs, than the plains. The smallest value of d 
+D (0.04) for 
+which SLCs are consistently identiﬁable by eye (from NAC images 
+and slope-maps) is ﬁxed as the lower limit for computing reliable 
+statistics –a crater with d 
+D below 0.04 is considered obliterated 
+(not part of the statistical computations). The majority of class A 
+craters (83%) have d 
+D between 0.12 and 0.17 with exceptions where 
+a shallow crater ( d 
+D = 0 . 1 ) was visually classiﬁed as class A. Likely 
+explanations are either that a strength boundary is reached during 
+formation ( Quaide and Oberbeck, 1968 ) and resulting morpho- 
+logical signatures are eroded (central features with topographic 
+Fig. 17. Hypothesis why most observed SLCs are topographically degraded, even the 
+ones with visible ejecta (Class A). Note that the age of the crater is ∼ /Delta1t 2 , time 
+spent for the slow degradation process dominates. 
+signatures are rarely observed for class A), or these craters resulted 
+from low velocity secondaries. 
+The entire range of d 
+D for class A (0.12 –0 . 1 7 ) SLCs is lower 
+than what is expected for larger ( D > 1 km) fresh craters ( d 
+D ∼ 0 . 2 ). 
+Assuming that the SLCs are formed with a d 
+D ≥ 0 . 2 , then rapid 
+sequence of events following the crater excavation must be re- 
+sponsible for the lower d 
+D relative to larger craters. We propose 
+the hypothesis ( Fig. 17 ) that for most SLCs, either the late stages 
+of formation or just after formation, there is a signiﬁcant collapse 
+(or a combination of creep and collapse) of the crater walls, which 
+reduces the transient d 
+D to a range between 0.12 and 0.17 (de- 
+pending on the local steepness and coherent nature of the target 
+material). We propose this signiﬁcant initial collapse is due to 
+forming in a fragmental regolith. Seismic events (either tectonism 
+or impacts ( Schultz and Gault, 1975 )) may trigger such collapses. 
+4.2.2. Depth vs. diameter regression relations 
+Power law relations ( d = a D b ) were obtained for SLCs to com- 
+pare with earlier work by Pike and others. An updated form for 
+this relation (two equations for two diameter ranges) was based 
+on Apollo photogrammetric data ( ∼ 200 craters between 60 m 
+and 275 km; Pike (1974) ): 
+d = 0 . 196 D 1 . 010 ; D < 15 
+d = 1 . 044 D 0 . 301 ; D > 15 
+(1) 
+where both d, D are in kilometers. Coeﬃcient a varies with crater 
+size and has little to do with the shape of a crater –t h u s usage of 
+a alone for crater morphological classiﬁcation is not recommended 
+(For example, a ﬁtting simple linear relationship d = aD implicitly 
+assumes negligible curvature on crater walls). If d,D are in meters 
+a must be scaled by a factor 10 0 0 b−1 if we were to re-use the 
+above equations for our observations. Coeﬃcient b is the power 
+coeﬃcient and varies with the shape of the crater. 
+Similar power-law scaling relationships include terrestrial me- 
+teorite craters ( Pike, 1972 ), a global sample of small ( D < 200 m) 
+fresh lunar craters ( Mahanti et al., 2012 ) obtained from NAC DTMs, 
+and Apollo 15 landing site and Mare Ingenii (30 m < D < 1 km; 
+fresh and degraded craters ( Daubar et al., 2014 ), NAC DTM and 
+shadow measurements). Power law ﬁts to complex craters include 
+craters from Apollo era measurements ( Pike, 1977b, 1978, 1976a ) 
+(photogrammetric data) and global ( Kalynn et al., 2013 ) measure- 
+ments obtained for both mare and highland regions ( Table 6 ). 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 489 
+Table 6 
+Comparing d vs. D power law regressions . 
+Power Law (d, D in km) Region & dataset D range Crater morphology Power coeﬃcient Reference 
+d = 0 . 196 D 1 . 010 Apollo 15-17 D < 15 km Simple, Fresh 1.01 Pike (1976a , 1977b) 
+d = 0 . 105 D 0 . 98 Terrestrial meteorite craters, eroded D < 15 km Simple, Degraded 0.98 Pike (1974) 
+d = 0 . 22 D 0 . 88 Global D < 200 m Simple, Fresh 0.88 Mahanti et al. (2012) 
+d = 0 . 007 D 1 . 05 Apollo 15 D < 1 km Simple, Fresh 1.05 Daubar et al. (2014) 
+d = 0 . 007 D 1 . 06 Mare Ingenii D < 1 km Simple, Fresh 1.06 Daubar et al. (2014) 
+d = 0 . 819 D 0 . 341 Apollo 15-17, Highlands D > 15 km Complex 0.34 Pike (1976b) 
+d = 1 . 028 D 0 . 317 Apollo 15-17, Mare D > 15 km Complex 0.32 Pike (1976b) 
+d = 0 . 87 D 0 . 352 Global, Highlands D > 15 km Complex 0.35 Kalynn et al. (2013) 
+d = 1 . 558 D 0 . 254 Global , Mare D > 15 km Complex 0.25 Kalynn et al. (2013) 
+d = 0 . 22 D 1 . 23 Apollo 16 35 m < D < 250 m Simple, Fresh (no ejecta rays) 1.23 This work 
+d = 0 . 21 D 1 . 21 Apollo 17 35 m < D < 250 m Simple, Fresh (no ejecta rays) 1.21 This work 
+d = 0 . 03 D 0 . 73 Apollo 16 35 m < D < 250 m Simple, Degraded 0.73 This work 
+d = 0 . 04 D 0 . 80 Apollo 17 35 m < D < 250 m Simple, Degraded 0.80 This work 
+Comparison of the power coeﬃcients shows that complex 
+craters have the smallest value of b ranging from 0.2 –0 . 3 , and 
+simple craters have values of b which are larger by about 0.5, 
+ranging between 0.7 and 1.2 with more degraded craters having 
+smaller b values (0.7 –1 . 0 ) . The power coeﬃcient is correlated 
+to the shape of the inner crater –i t describes the crater cavity. 
+A look into smaller size bins (35 to 50 m, for example) of the 
+whole range (35–250 m; Appendix Table B.1 ) however reveals 
+that the power coeﬃcients vary with diameter and between target 
+properties. For craters with smaller diameters, the target material 
+property plays a dominant role in deﬁning the primary crater 
+morphological descriptors, D and d . Hence, a comparison of small 
+crater morphology based solely on power law coeﬃcients is pos- 
+sible, but only with comparable target properties (diameter ranges 
+and morphological class ﬁxed). The inﬂuence of target properties 
+becomes increasingly important for crater diameters below 100 
+m (transition from gravity to strength regime ( Holsapple, 1993 )). 
+Using power law ﬁtting ( d vs D ) for shape/morphological clas- 
+siﬁcation as in the case of craters > 1 km diameter (e.g. Pike 
+(1976a) ; Settle and Head (1979) ) is insuﬃcient in the context 
+of SLCs. 
+When power laws ( d vs. D ) are used to ﬁt an entire evolving 
+population of small craters, overall power coeﬃcients in the 
+0.7–1.2 range are expected for lunar SLCs. This is because, small 
+lunar craters spend a major portion of their lifetime as degraded 
+craters ( Basilevsky, 1976 ) and for any evolving population, a major 
+percentage of SLCs are already degraded at observation time. 
+Hence, the ﬁtting obtained for all SLCs is more representative of 
+class C degraded craters. 
+Power laws for describing crater shapes from Apollo studies 
+derived from craters with D > 1 km are not relevant for SLCs (35 
+m–250 m). Large fresh craters (1 km < D < 15 km) are typically 
+deeper (higher d 
+D ) in comparison to SLCs thus large crater d vs. 
+D relationships overestimate depths for SLCs. Sub-dividing craters 
+into diameter size bins before obtaining d vs D ﬁts results in 
+higher goodness-of-ﬁt values, however the optimal diameter size 
+bins need to be determined ﬁrst (some size bins can have very 
+few craters). If SLCs are pooled with larger craters (e.g. range 50 
+m < D < 1 km) within a single geologic unit, the larger number of 
+smaller craters will cluster locally on the D, d plane such that only 
+the centroid of the cluster is represented in a regression/ﬁtting 
+exercise. A subsequent least-square ﬁt for such a set will not 
+represent the true population density and can lead to inaccurate 
+interpretations ( Mahanti et al., 2013 ). As an example, trends in 
+depth inferred from three different power laws derived from 
+craters of different degradation states from the Apollo 15 site 
+( Daubar et al., 2014 ) is correct for craters smaller than 75 m but 
+yield inaccurate predictions for larger craters. To correct for such 
+errors, the density of observations must be taken into account 
+when describing d vs. D regression relations for SLCs. 
+4.2.3. Relating depth and diameter via probability models 
+Probabilistic models (of joint distribution of D and d ) provide 
+a better understanding of the correlation between depth and 
+diameter when the observations are spread non-uniformly over 
+the D, d plane. The bi-variate normal distribution model described 
+earlier ( d and D are the two variables, see Section 3.2.1 ) describes 
+the observed trends and dependencies of depth and diameter 
+( Fig. 18 ). The distribution of SLC sizes is right-skewed ( Fig. 9 A) and 
+observations for the ﬁve ( Fig. 18 B–F) geologic units form a single 
+dense cluster in the D, d plane. Accordingly, the joint probability 
+distribution is modeled as a bi-variate (and not multi-variate) to 
+keep the model simple, intuitive and to prevent over-ﬁtting. The 
+bi-variate D, d model parameters for the ﬁve geological units were 
+provided in Table 3 . 
+The main advantages of using a probabilistic models are: 
+1. No mathematical expression (ﬁtting) is enforced (such as the 
+power law). There are no rules set as to how depth should vary 
+with diameter for SLCs. This is essential since target properties 
+have a greater control and excavated depths will vary between 
+targets (other impact conditions remaining same). The joint 
+distribution model does not predict a depth given a diameter, 
+but given a ( D, d ) pair, the model can robustly compute the 
+possibility for such an observation. Alternately, given a diam- 
+eter value, the model can evaluate robustly the probability of 
+a particular depth being observed. We maintain, that close to 
+the regolith ( ∼ top 50 m) and within the strength regime, 
+the observed depth is a complex function of many variables 
+including the diameter and a statistical estimation procedure is 
+more suitable than the regression ﬁtting approach that works 
+well for larger craters. 
+2. The model accurately portrays data density and can resolve 
+conditional queries –f o r example, it is possible to answer 
+questions such as: given that a craters computed diameter is 
+50 m, how likely is it that the crater belongs to class A, i.e. 
+very fresh? If we use typical d 
+D value for class A, the d 
+D of the 
+crater should be more than 0.12 which means the depth should 
+be larger than 6 m. Hence, the question is then to ﬁnd the 
+probability for the ( D = 50, d = 6) pair which is readily available 
+from the color coded joint distribution visualization (e.g. very 
+high for Massif and Hills, low for Cayley and TL-plains). The tra- 
+ditional regression ﬁt can be used to compute a value (implicit 
+assumptions are that the model and the coeﬃcients remain 
+same for each ( D, d ) pair.) but the associated uncertainty is not 
+available since regression uncertainty (computed typically as 
+standard deviation) is ﬁxed in a typical least-squares approach. 
+In contrast, it is possible to estimate the uncertainty at each 
+point in the bi-variate normal distribution model completely 
+based on prior observations. As the number of observations 
+increase over the entire D, d plane, so does the conﬁdence in 
+490 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Fig. 18. Joint (D, d) probability density for the ﬁve geologic units. Deeper red color indicates higher probability. Note that if each (D,d) combination had equal probability, 
+then the uniform joint probability density value will be 1 . 3 ×10 −5 . The highest observed probability value ( 2 . 5 ×10 −3 ) is approximately 200 times higher. The dotted line 
+represents the least-square-error power law estimated from the same observations. Observation density and uncertainty changes along the dotted line, so any power law 
+regression ﬁt has varying levels of uncertainty, and in the regions where population is sparse ( D > 150 m), the ﬁt does not represent a useful relation. 
+Fig. 19. Overlap of joint probability contours at ﬁxed levels (P = 0.5 (A) and P = 0.9 (B)). 
+the prediction from the model ( Fig. 18 A). The contours of the 
+bi-variate distribution form ellipses ( Figs. 18 A and 19 ) whose 
+major axis represents the expected value of the depth with 
+respect to an expected value of diameter (this major axis line 
+may be obtained by the total-least-squares regression method). 
+It is noted that the best ﬁt power law (dotted line in Fig. 18 ) 
+is consistent with full range of points and the validity of the 
+power law representation is indicated by the probability ( P ) 
+from the distribution at each point on the dotted line. In the 
+range 35 m–100 m, the distribution peakedness (and hence 
+P ) decreases in the following order: Massif, Hills, Descartes, 
+Cayley, and TL-plains. The joint PDF in the background al- 
+lows quick visual estimation of the validity of the power law 
+regression with respect to density of observations. 
+3. The model allows for ease of cross-comparison across various 
+geologic units. The joint distributions across geological units 
+are different and this is visible from their extent (span of equal 
+probability ellipses; Fig. 19 ) and peakedness. From the density 
+of observations (peakedness and elongated nature of ellipse), 
+the TL-plains (larger craters) can be easily distinguished from 
+the Hills (smaller craters) –s i z e difference between TL-plains 
+and Hills increases at larger joint probabilities (at P = 0 . 9 , the 
+distribution contours for TL-plains and Hills do not overlap, 
+Fig. 19 ). The joint distributions for each geologic unit do not 
+have consistent overlap. It is easier to ﬁnd a low probability 
+overlap of ( D, d ) between the 5 geological units than a high 
+probability overlap ( Fig. 19 ). For example, there is at least 50% 
+chance ( P ≥ 0.5) of ﬁnding a crater with D = 80, d = 8 in all the 
+5 regions but for P ≥ 0.9 the overlap (shaded area in Fig. 19 A 
+and B) is signiﬁcantly smaller. Note that the Hills had to be 
+excluded for P ≥ 0.9. 
+4.3. Quantitative morphological classiﬁcation of SLCs 
+4.3.1. Classiﬁcation based on d 
+D and wall slope 
+A two step process was used in our work to achieve standard- 
+ization in classiﬁcation (see Section 2 ). Visual classiﬁcation rules 
+for classes A, B and C are similar to earlier effort s and model d 
+D 
+PDFs obtained for the visually classiﬁed Type A, B, and C craters 
+( Fig. 20 A) is used to deﬁne the intermediate classes (AB, BC) were 
+at the 50% level (Figure 20B).This method of statistically obtain- 
+ing intermediate class boundaries standardizes the classiﬁcation 
+methodology for SLCs. The model PDFs are normalized such that 
+the maximum PDF value 1 occurs at the mean of the distribution. 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 491 
+Fig. 20. (A) probability density function (PDF) of d 
+D for initial morphological classes determined visually. B) Modeled probability distribution functions for d 
+D overlap. Value 
+of d 
+D corresponding to probability density function = 0.5 are the class boundaries. C) Revised class percentages D) Correlation of d 
+D and maximum wall slope and relation to 
+the classes. 
+For our merged dataset (Apollo 16 and 17) class A has the smallest 
+number of observations (n = 46) followed by B (n = 1259) and C 
+(n = 3806). 
+From our classiﬁcation, the following boundary d 
+D values were 
+determined: A and AB - 0.14, AB and B - 0.11, B and BC - 0.09, 
+BC and C - 0.07. Mean d 
+D values were A = 0.15, AB = 0.12, B = 
+0.10, BC = 0.08 and C = 0.06. Corresponding median values were 
+same as the mean, rounded to two decimal places. While a strict 
+comparison with previous work is not possible (due to inconsis- 
+tent diameter ranges, datasets, etc.), corresponding mean values 
+for the previous classiﬁcation scheme by Florensky (1972) are A = 
+0.2, AB = 0.167, B = 0.125, BC = 0.1, C = 0.07; and corresponding 
+intervals deﬁned by Basilevsky (1976) are A- 1/3 to 1/5, AB-1/5 to 
+1/7, B-1/7 to 1/10, BC-1/10 to 1/12, C < 1/12. Note the contrasting 
+high d 
+D values for fresh craters is due to more number of larger 
+sized craters. For simple crater shapes (no terracing or ﬂat ﬂoors), 
+wall slopes are strongly correlated to d 
+D values ( Fig. 20 D) –b o t h 
+maximum and median wall slopes increase with increasing d 
+D 
+(freshness). Maximum slopes ( θmax ; in degrees) were estimated 
+robustly at the 95 th percentile and can be related to d 
+D as: 
+θmax ≈ 161 
+d 
+D 
+(2) 
+In general, median wall slopes for the same class across differ- 
+ent geologic units are consistent (maximum standard deviation of 
+∼ 2 °) and can be alternately used for morphological classiﬁcation 
+of SLCs - A: 20 °−24 °; AB: 17 °−20 °; B: 14 °−17 °; BC: 12 °−14 °, C: 
+8 °−12 °. Note that maximum wall slope ranges for classes are 
+not as consistent across geological units - median wall slope 
+represents the general nature of crater wall steepness which 
+is related to the degradation state of the crater but maximum 
+wall slopes can describe local properties (not averaged over the 
+entire crater). Maximum wall slopes obtained for the fresh craters 
+in this work ( Table 7 ) are shallower than those obtained by 
+Basilevsky (1976) likely due to the inclusion of larger craters in the 
+previous work and also perhaps more accurate topographic data 
+available for our study. The slope difference between A and B in 
+Basilevsky (1976) is ∼ 20 °, which is twice the difference for SLCs 
+in this work, however this comparison suffers from incompatible 
+diameter ranges. We infer that the fresh crater statistics in earlier 
+work is dominantly affected by craters larger than 250 m in 
+diameter. 
+The maximum wall slope for SLCs on the Hills is different 
+compared to the maximum slopes for the Cayley and TL-plains. 
+The local topography of Hills may not allow wall slopes as high as 
+those within the TL-plains (effect of target strength and steepness) 
+and there may be more collapses leading to the lower maxi- 
+mum slopes. Craters are obliterated at a quicker pace on terrains 
+( Basilevsky, 1976 ) with higher slopes (Hills and Massifs) so the 
+resulting observed population is younger in terms of absolute 
+age even though their degradation states are similar to the other 
+regions. 
+4.3.2. Variation of crater shape 
+Craters can also be classiﬁed based on their shapes, as quanti- 
+ﬁed by the shape parameters (S1,S2,S3, Section 2.2.4 ). To show this 
+classiﬁcation, we obtain a median elevation proﬁle corresponding 
+to each class and scale the proﬁle by the average d 
+D value of 
+the morphological class (obtained earlier) to replicate the effect 
+492 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Table 7 
+Morphological classiﬁcation boundaries ( d 
+D and MWS) for SLCs. 
+Class d 
+D range Median wall slope; Maximum wall slope Maximum slopes ( Basilevsky, 1976 ) 
+Cayley Descartes Massif TL-plains Hills Global; D ≤ 2 km) 
+A d 
+D > 0.14 21 °±2 °; 34 °±3 ° 22 ±2 °; 32 ±3 ° 22 ±3 °; 35 ±3 ° 22 ±2 °; 35 ±3 ° 21 ±2 °; 27 ±2 ° 35 °–45 °
+AB 0.11 < d 
+D < = 0.14 18 ° ±2 °; 29 °±3 ° 18 °±2 °; 27 °±2 ° 18 °±2 °; 28 °±3 ° 18 ° ±2 °; 29 °±3 ° 19 ° ±2 °; 25 ° ±2 ° 25 °–35 °
+B 0.09 < d 
+D < = 0.11 15 °±2 °; 23 °±2 ° 16 °±1 °; 22 °±2 ° 15 °±2 °; 25 °±2 ° 15 °±2 °; 26 °±3 ° 16 °±2 °; 25 ±3 15 °–25 °
+BC 0.07 < d 
+D < = 0.09 13 ° ±1 °; 21 °±2 ° 13 °±1 °; 22 °±2 ° 13 °±2 °; 22 °±2 ° 13 ° ±1 °; 22 °±2 ° 13 ° ±2 °; 21 ° ±2 ° 10 °–15 °
+C d 
+D < = 0.07 9 °±2 °; 18 °±3 ° 10 °±2 °; 19 ° ±3 ° 10 °±2 °;19 ° ±3 ° 10 °±2 °; 17 °±2 ° 10 °±2 °; 20 °±3 ° <10 °
+Fig. 21. Normalized elevation proﬁle (A) and slope proﬁle (B) of the ﬁve morphological classes of SLCs is plotted against normalized distance from the center of crater (at 
+rim normalized distance = 1.0). The normalized elevation is obtained by a linear transformation of the true elevation domain for the elevation proﬁle to a 0 to 1 scale. The 
+slope is obtained over a 0.2 R baseline for the true elevation proﬁle (not the normalized proﬁle). In the ﬁgure only the median proﬁles are shown. 
+Table 8 
+Slope-based shape indicator median values . 
+S1 S2 S3 
+B C B ( 40 − 53 m) B C B ( 40 − 53 m) B C B ( 40 − 53 m) 
+Cayley 3.8 2.3 3.5 ±1.2 0.42 0.35 0.4 ±0.13 162 ° 174 ° 169 ° ±5 °
+Descartes 4.0 2.8 3.9 ±1.2 0.41 0.34 0.3 ±0.11 161 ° 173 ° 168 °±4 °
+Massif 4.0 2.9 3.9 ±1.5 0.35 0.29 0.4 ±0.14 164 ° 174 ° 167 °±5 °
+TL-plains 4.0 2.4 4.5 ±2 0.40 0.30 0.4 ±0.14 159 ° 174 ° 170 °±6 °
+Hills 3.8 3.3 4.4 ±1.5 0.42 0.28 0.4 ±0.13 166 ° 172 ° 170 °±4 °
+of degradation causing the crater to shallow (to facilitate visual 
+comparison of the proﬁles). 
+The majority of craters (35 m–250 m) have shapes similar to 
+an inverted shallow cone (see Section 3 ). Craters are rarely bowl 
+shaped (very sharp radial curvature) –t h e fresher craters (A, AB) 
+show small magnitudes of curvature in the radial direction (easily 
+observed in a radial topographic proﬁle – Sigmoid type 2). With 
+aging, the crater becomes shallower and wider and the radial 
+curvature magnitude decreases i.e. a transition from Sigmoid Type 
+2 to Sigmoid Type 1 (mostly class B and BC craters). Further degra- 
+dation leads to the inverted shallow cone shape found mostly in 
+the class C craters. The inner walls of class C craters have minimal 
+radial curvature (in the ideal case, the crater wall in elevation 
+proﬁle becomes a straight line). 
+The variation in crater shapes can be quantitatively summa- 
+rized ( Fig. 21 ) in terms of the slope-based shape indicators (S1, S2, 
+and S3; see Section 3.4 ). The freshest craters (Sigmoid type 2) have 
+the smallest values for S3 and largest for S1 and S2. The inverted 
+shallow cone shape will have the smallest values for S1 and S2 
+and largest for S3 and the craters of intermediate freshness (Sig- 
+moid type 1) will have S values in between. For the ﬁve different 
+geological units ( Table 8 ) we ﬁnd that median values for S1 and S2 
+are greater for class B craters compared to class C craters and the 
+median values for S3 are smaller for class B compared to class C. 
+The average representative fresh crater shape varies with geo- 
+logic unit. On comparing the S1 values of smaller sized (40 m –
+53 m), relatively fresh craters (class A and AB) in the Cayley and 
+TL-plains, it is found that S1 is larger for the TL-plains ( Table 8 ). 
+A larger S1 value indicates that crater wall topography for fresh 
+craters shows more variability in the TL-plains, compared to the 
+Cayley plains - possibly due to a general non-uniformity in the 
+TL-plains. 
+4.4. Degradation rates from the d 
+D probability density function 
+The time-dependent degradation state of SLCs is compared by 
+analyzing the population density vs. d 
+D for the Cayley formation 
+and TL-plains with methods similar to a study based on craters in 
+mare regions ( Basilevsky et al., 2014 ). The ﬂat local topography at 
+these two units ( Fig. 6 B) ensures that pre-existing target topogra- 
+phy has minimal effect on the slow impact-induced degradation 
+process. 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 493 
+Fig. 22. Computed N 
+(d 
+D 
+)
+from deﬁnition and N 
+(d 
+D 
+)
+computed from probability den- 
+sity function of d 
+D observations. 
+As a surface ages, smaller craters ( D < 200 m) form a steady 
+state population such that craters disappear at the same rate 
+as others of the same diameter are formed ( Soderblom, 1970; 
+Shoemaker, 1965; Moore, 1964 ). The size range (35 m – 250 m) 
+of craters analyzed in this work are at equilibrium ( Xiao and 
+Werner, 2015; van der Bogert et al., 2016 ). At equilibrium, a very 
+small change in the cumulative population ( N ) can be equated 
+to the product of the slope of the cumulative population vs. d 
+D 
+and the small change in d 
+D . Further, since the system is at equi- 
+librium, the following partial derivative equation can be written 
+( Basilevsky et al., 2014 ) 
+∂N 
+∂t 
+= 
+∂N 
+∂( d/D ) 
+· ∂( d/D ) 
+∂t 
+∂( d/D ) 
+∂t 
+= 
+∂N 
+∂t 
+[ ∂N 
+∂( d/D ) 
+]
+−1 (3) 
+Setting ∂N 
+∂t = β as the production rate we have the form 
+− ∂( d/D ) 
+∂t 
+= −β
+[ ∂N 
+∂( d/D ) 
+]
+−1 (4) 
+Here N is a function of d 
+D and is the number of craters with d 
+D 
+greater than a given d 
+D value in the considered crater population 
+and β is the crater production rate obtained from previous work 
+( Hartmann, 1999; Neukum et al., 2001; Marchi et al., 2009 ). Hence, 
+an appropriate model for ∂N 
+∂( d/D ) directly allows the computation 
+of the average degradation rate (for the population of craters), 
+which takes us a step further in comparing the average freshness 
+between observed SLC populations. The d 
+D PDF is an asymmetric 
+bell-shaped curve with the majority of the SLC population (in 
+equilibrium) having smaller d 
+D values, i.e. shallow in depth. A 
+similar observation was made earlier ( Mahanti et al., 2014a ) for 
+a global dataset of relatively fresh craters (classes A, AB, B) in 
+the size range 20 − 200 m, showing that the median d 
+D was 
+0.13. The shape of the PDF captures the degree of skewness that 
+arises from the absence of craters with large d 
+D values, encoding 
+the rate of degradation of SLC population. We observe that the 
+cumulative distribution function is directly obtained from the PDF 
+(contains the population vs. d 
+D information) and relates to N above 
+as N( d/D ) = 1 − CDF ( d/D ) , where both N and CDF are smooth 
+functions of d 
+D ( Fig. 22 ). Note that while it is possible to model N 
+based on the shape ( N vs. d 
+D , by ﬁtting), in this work we use the 
+CDF since it is obtained directly from the observations and takes 
+into account the population density. Once N is obtained from a 
+CDF ( Fig. 22 ); the corresponding degradation rate is estimated as 
+Fig. 23. Degradation rates for the Cayley plains and TL-Plains. 
+a product of crater production rate, and inverse of ∂N 
+∂( d/D ) weighted 
+by β, and the resulting degradation rate was compared for the 
+Cayley plains and TL-plains SLCs. The crater production rate was 
+obtained from previous work ( Le Feuvre and Wieczorek (2011) ) 
+and was found to vary between 10 −10 and 10 −8 km −2 yr −1 for 
+the diameter range 35–250 m. Our estimated degradation rates 
+originating from the change in crater shape with time are directly 
+proportional to the true absolute physical degradation rate. 
+Relative degradation rates for SLCs (at equilibrium) at the 
+TL-plains were higher compared to the Cayley plains, resulting in 
+a faster transition from a fresh state to a degraded state ( Fig. 23 ). 
+A crater production rate of 10 −9 km −2 yr −1 yields degradation rates 
+(measured as change in d 
+D value per unit time) varying from 0.65 
+×10 −6 p e ry e a r( w h e nd 
+D = 0.17) to 0.04 ×10 −6 p e ry e a r( w h e n 
+d 
+D = 0.1) for the Cayley plains. In contrast, corresponding rates 
+for TL-plains were 2.95 ×10 −6 per year and 0.05 ×10 −6 per year. 
+Degradation slows over time such that the difference in degrada- 
+tion rates also decreases as craters mature. The apparent faster 
+degradation rate in the TL-plains vs. Cayley plains is counter- 
+intuitive since degradation rates in the highlands (deeper regolith) 
+are expected to be faster compared to mare regions for smaller 
+craters ( Robinson et al., 2002; Bell et al., 2012 ). Degradation rates 
+for larger craters (800 m–5 km) were estimated to be 10 × slower 
+in the maria in a recent work ( Fassett and Thomson, 2014 ). Thus, 
+at crater sizes investigated here, the degradation process differs in 
+some signiﬁcant manner from that of larger craters. 
+The time evolution for SLCs is evident in morphological class 
+percentages that are proportional to the time spent in each mor- 
+phological class ( Fig. 24 ). For the Cayley plains, the percentage of 
+total evolution time spent in the ﬁve classes A, AB, B, BC and C 
+are 3%, 13%, 20%,11%,53% and the same for the TL-plains is 3%, 8%, 
+11%, 11%, 67%. The total evolution time ( T 0) is the age of the crater 
+at which it can no longer be deﬁnitively identiﬁed (corresponds to 
+d 
+D < 0 . 04 in this work). 
+Degradation is relatively rapid in the early stages (even more 
+so for the TL-plains), only about 3% of the total evolution time 
+is spent in morphological state A, while more than 50% of the 
+time is spent in state C, for the Cayley plains and TL-plains. The 
+average rates of crater degradation estimated for the evolution at 
+state A and AB ( d 
+D changes from 0.18 to 0.11), state B and BC ( d 
+D 
+changes from 0.11 to 0.07) and state C ( d 
+D changes from 0.07 to 
+0.04) are found to be in the proportion 6:2:1 for Cayley plains and 
+11:3:1 for TL-plains. From the above ratios, the degradation rate 
+in the initial evolution phase (A and AB) is > 5 times faster than 
+the last phase (C) for both sites - most of the crater lifetime is 
+spent as class C. Comparing the Cayley Plains and TL-plains, the 
+494 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Fig. 24. Lifetime of SLCs at the Cayley and TL-plains. (A) Percent of total evolution time spent in a morphological class (B) Approximate age of SLCs using method of 
+Basilevsky (1976) , not including the 30% uncertainty. 
+Fig. 25. Factors affecting degradation rate in small craters. 
+average degradation rate during the initial evolution of a small 
+crater (states A and AB) is about 2-times faster for the TL-plains, 
+compared to the Cayley plains. For similarly sized craters, the 
+target materials can affect the degradation rate –f o r example, a 
+stronger more cohesive target will retain a larger ratio of class A 
+vs. class C craters. Target properties affect the crater degradation 
+at all evolution stages, but the effect on morphology is more 
+perceptible in the earlier stages (A, AB, and B). 
+Previously ( Basilevsky, 1976 ), crater lifetime was analyzed in 
+the context of superposed, intersecting craters of various morpho- 
+logical states and sizes leading to an empirical relationship for 
+crater lifetime; the authors multiply the crater diameter (meters) 
+by a dimensionless constant (2.5) and then convert this product 
+to millions of years (i.e. a crater 100 m in diameter has a lifetime 
+of 250 million years). The authors estimated that this empirical 
+method had an accuracy of ± 30%. We use this empirical method 
+to estimate crater evolution time for the SLCs at Cayley plains and 
+TL-plains and then use the percentage of total evolution time vs. d 
+D 
+variation (ﬁt a smooth curve) to obtain ages for the SLCs ( Fig. 24 ). 
+For both units, ∼ 60% of the SLCs have age < 100 Ma , ∼ 10% 
+have age > 200 Ma and ∼ 2% have age > 500 Ma. The Cayley 
+plains have a larger percentage of older craters (ages more than 
+800 Ma). Also, a smaller percentage of craters are observed at 
+each age bin below 200 Ma for the TL-plains (compared to Cayley 
+plains). It must be noted that the ages have 30% uncertainty (not 
+included in Fig. 24 ). However, it seems unlikely that any of the 
+SLCs formed before 1 Ga. 
+The lifetime of small craters is affected by factors other 
+than the average production rate ( Fig. 25 ), and impact-based 
+degradation rate. The dynamics of the equilibrium of crater for- 
+mation and crater obliteration can change within an equilibrium 
+population, and SLCs can degrade faster (or slower) than the aver- 
+age equilibrium rate based on local conditions ( Schultz et al., 
+1977 ). Less-cohesive (weaker) targets have accelerated 
+degradation. Material property and layering controls target 
+strength. For example, effusive and (or) explosive volcanism can 
+add discontinuous strength boundaries in the target layers that 
+accelerate or slow the pace of degradation. Seismic and im- 
+pact events can also weaken existing targets, either instantly or 
+progressively. 
+We propose three causes for the faster degradation rate for TL- 
+plains vs. the Cayley plains. Seismic shaking originating either from 
+the impact of Tycho secondaries ( Lucchitta and Sanchez, 1975; 
+Schultz and Gault, 1975 ) and/or movement along the Lee-Lincoln 
+scarp ( van der Bogert et al., 2012 ) could have contributed to 
+weakening the target materials constituting the TL-plains and also 
+directly accelerated degradation. Based on our earlier discussions, 
+approximately 30% the SLC population at the TL-plains could have 
+existed as fresh craters at the time of formation of Tycho crater 
+(assuming an age ∼ 100 Ma) and the impact of secondaries could 
+have been responsible for a spike in the degradation rate (seismic 
+shaking). However, this hypothesis is dependent on the uncertainty 
+in the total lifetime computation from the empirical relationship 
+as well as the uncertainty associated with the age of Tycho. We 
+ﬁnd that d 
+D values TL-plains do not vary as a function of distance 
+from Lee-Lincoln (and the landslide) ( Fig. 26 ) as would be ex- 
+pected from a point source (seismic jolt). Lee-Lincoln is one of the 
+largest known lobate scarps on the Moon and its formation must 
+have released correspondingly large energy into the local terrain 
+at least once, if not many times. However, we cannot reasonably 
+estimate the decay of the seismic energy as a function of distance 
+from the source as we do not know the magnitudes of the putative 
+moonquake(s) and whether the decay effect is sampled effectively 
+(spatially) within the TL-Plains by the observed d 
+D values. 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 495 
+Fig. 26. Spatial distribution of d 
+D for craters at TL-plains. Location based correlation 
+(closeness to Lee-Lincoln scarp and degradation state measured by d 
+D ) is not evident 
+for Lee-Lincoln scarp. 
+A third possibility for the relatively faster degradation rate at 
+the TL-plains is that perhaps a relatively unconsolidated target 
+material is present within the TL-plains, for example intercalated 
+effusive and pyroclastic layers at various depths ( Wolfe et al., 1975; 
+Lucchitta and Sanchez, 1975; Gaddis et al., 2011; van der Bogert 
+et al., 2016 ). However, the existence of a relatively continuous py- 
+roclastic layer is not evident from the Apollo 17 ﬁeld experiments, 
+so the uniform nature of increased degradation is not clear. In 
+comparison, discontinuities and layering of materials within Cayley 
+plains is evident at all sampled locations ( Ulrich et al., 1981 ) and 
+the Cayley plains are not thought to be a cohesive target (with 
+strength discontinuities found at 3 –5 m). 
+5. Conclusion 
+In this work, we investigated the morphology of small craters 
+(35 m ≤ D ≤ 250 m) at the Apollo 16 and 17 sites, using 
+high-resolution (2 to 5 m pixel scales) LROC NAC DTMs. Key 
+morphological traits e.g. d 
+D , mean wall slope and rate of degra- 
+dation vary between subgroups (size bins between 35 and 250 
+m), and compared to the larger size craters ( ≥ 500 m) SLCs have 
+smaller d 
+D and mean wall slope and faster degradation rates. As- 
+suming SLCs are formed with larger depth-to-diameter ratio ( d 
+D ≥
+0 . 2 ). We propose that initially SLCs undergo rapid degradation 
+until their shapes attain stability, following which SLCs degrade at 
+a slower rate. We found that even the freshest SLCs are relatively 
+shallow ( d 
+D < 0 . 17 ), have moderate wall slopes (median wall slopes 
+∼ 22 °) and most are degraded (class C), resulting in a landscape 
+dominated by shallow, inverted cone-shaped craters. When factors 
+like topographical slope are considered, we found that crater 
+degradation on both mare and highlands is faster when the crater 
+is freshest (morphological state A). The rate of degradation of 
+craters progressively decreases from morphological state A to C 
+such that more time is spent in a more degraded state and more 
+than half of the total crater evolution time is spent as a degraded 
+crater (class C). However, local slope ( ≥ 10 °, 1 km baseline) ac- 
+celerates the degradation such that class C craters disappear much 
+faster on slopes than on ﬂat surfaces, resulting in a higher per- 
+centage of fresh craters and an overall higher median values of d 
+D . 
+SLC shape is a function of target properties, speciﬁcs of the 
+impact event, and subsequent processes that stabilize the crater 
+walls of the freshly formed crater, as well as the events that 
+initiate mass wasting. Due to their small size, the degradation 
+of SLCs (as an evolving population conﬁned to a geological unit) 
+is strongly linked to the regolith/target properties and is likely 
+signiﬁcantly affected by seismic shaking. The degradation rate 
+within a geologic unit can be estimated by analyzing the shapes 
+(via a proxy e.g. d 
+D ) of the crater population. Faster degradation 
+rates (compared to other geologic units) reﬂect target properties of 
+the top 10 to 100 m of the surface, and the past seismic history. 
+Since remote sensing based measurements interrogate the top 
+few meters of the regolith, understanding the evolving morphol- 
+ogy of SLCs over time provides valuable guidance. 
+Comparing the crater degradation rates at the Cayley plains 
+and the TL-plains starting with d 
+D probability density functions, we 
+ﬁnd that the average degradation rates are faster for the TL-plains 
+and propose that seismic shaking and/or relatively unconsolidated 
+target materials are responsible for the higher degradation rates. 
+Possible origins of seismic shaking at the TL-plains could be the 
+impact of Tycho secondary craters and/or movement along the 
+Lee–Lincoln scarp, which could have contributed to the weakening 
+of the mare materials and also, directly accelerated degrada- 
+tion. A combination of the above causes is likely responsible for 
+the increased degradation of small craters at TL-plains. How- 
+ever, we cannot make a deﬁnitive conclusion with the existing 
+observations; similar DTM based studies at other well-known sites 
+may allow an unambiguous resolution of this conundrum. 
+Since SLC shapes evolve relatively fast under the interaction of 
+many factors operating at different scales, modeling relationships 
+between morphological parameters and degradation is com- 
+plex. We ﬁnd that generic regression models are not suﬃcient in 
+describing morphological relationships for SLCs. However, probabil- 
+ity based models coupled with regression models can adequately 
+describe morphological relationships and quantify uncertainties. 
+This study explores the relationship between the symmetry and 
+overall nature of probability distributions of key morphological 
+traits like d 
+D , mean wall slope and rate of degradation. A skewed 
+d 
+D probability distribution indicates that overall degradation rates 
+are unequal across the observed d 
+D values, and we ﬁnd that the 
+nature of the asymmetry indicates the overall cumulative effect 
+from SLC formation and degradation rates. 
+In this work, a new classiﬁcation method was introduced 
+that enables standardized morphology-based cross-comparison 
+of SLC degradation states. Using the above classiﬁcation method, 
+meaningful quantitative parameter ranges were obtained at the 
+Apollo 16 and 17 sites ( d 
+D based morphological classiﬁcation 
+boundaries for SLC obtained for these two sites: A and AB - 0.14, 
+AB and B - 0.11, B and BC - 0.09, BC and C - 0.07). The same 
+or similar statistical boundaries may apply to other regions on 
+the Moon, depending on target properties and history of past 
+seismic shaking. Three different crater shapes (Sigmoid type 2, 
+Sigmoid type 1 and inverted cone) were also formally deﬁned to 
+standardize the comparison of SLC shapes across the Moon. 
+Acknowledgment 
+We gratefully acknowledge the work of LRO and LROC opera- 
+tions personnel who made it possible to acquire high-resolution 
+topographic data. This work was supported by the National Aero- 
+nautics and Space Administration Lunar Reconnaissance Orbiter 
+Project. 
+496 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+Appendix A. Extended Statistics of Morphological Parameters in the Apollo 16 and Apollo 17 regions 
+A1. Depth(m) statistics for SLCs 
+Table A1 
+Depth statistics for different crater size bins . 
+35 m–250 m 35 m–50 m 50 m–100 m 100 m–250 m 
+All Type B Type C All Type B Type C All Type B Type C All Type B Type C 
+Cayley n 1471 427 1036 558 240 314 644 163 478 269 24 244 
+Average 5.5 6.2 5.2 3.8 4.2 3.5 5.2 7.5 4.5 9.8 17.4 9 
+Median 4.5 5 4.3 3.7 4.1 3.5 4.7 6.8 4.2 8.4 15.7 7.9 
+Max 33.2 33.2 22.4 7.8 7.8 7.5 17.2 17.2 16.6 33.2 33.2 22.4 
+Min 1.3 1.5 1.3 1.4 1.5 1.4 1.3 3.6 1.3 3.1 7.9 3.1 
+Std.Dev. 3.4 3.9 3 1.1 1.1 0.9 2.3 2.5 1.6 4.8 6.6 3.8 
+Descartes n 559 146 405 203 72 130 262 67 189 94 7 86 
+Average 6.2 6.7 5.9 4.4 4.7 4.2 6.2 8 5.4 10.2 15.6 9.7 
+Median 5.3 5.8 5.1 4.2 4.4 4.2 5.5 8 5.2 9.3 14 8.7 
+Max 23.2 21.6 23.2 7.7 7.7 7.2 15 15 11.4 23.2 21.6 23.2 
+Min 2.1 2.2 2.1 2.1 2.2 2.1 2.4 4.6 2.4 3.8 8.9 3.8 
+Std.Dev. 3.1 3.2 3 1 1.1 0.9 2.3 2.3 1.7 4.1 4.7 3.8 
+Massif n 302 106 192 140 58 80 138 45 91 24 3 21 
+Average 6.1 6.3 5.9 4.5 4.6 4.5 6.4 7.7 5.6 13.4 18.2 12.7 
+Median 5.2 5.5 5 4.4 4.5 4.4 5.8 7.3 5.4 12.6 18.8 12.5 
+Max 22.2 22.2 20.8 7.6 7.6 7.6 12.9 12.9 11.9 22.2 22.2 20.8 
+Min 1.9 1.9 2.6 1.9 1.9 2.8 2.6 4.2 2.6 6.9 13.5 6.9 
+Std.Dev. 3.1 3.1 3.1 1.1 1.2 1 2.3 2.3 1.8 4.2 4.4 3.8 
+TL-Plains n 1372 167 1202 245 109 134 584 53 530 543 5 538 
+Average 7.1 5.8 7.3 4 4.2 3.7 5.3 8.1 5 10.6 14.9 10.5 
+Median 5.8 5 6 3.9 4.1 3.6 4.9 7.7 4.7 9.8 15.2 9.7 
+Max 25.2 20.7 25.2 7 7 7 13.9 13.9 12.7 25.2 20.7 25.2 
+Min 1.7 2 1.7 1.7 2 1.7 1.9 3.5 1.9 4.1 9.9 4.1 
+Std.Dev. 4 2.9 4.1 1.1 1 1.1 1.9 2.5 1.6 4.1 4.1 4 
+Hills n 189 68 115 110 45 63 58 23 31 21 0 21 
+Average 5.9 5.6 5.9 4.5 4.4 4.6 6.9 8.1 5.6 10.3 0 10.3 
+Median 5.1 4.9 5.1 4.5 4.2 4.6 6.7 8 5.5 10.1 0 10.1 
+Max 19.4 16.6 19.4 7.1 7.1 6.5 16.6 16.6 9.9 19.4 0 19.4 
+Min 2.2 2.2 2.4 2.2 2.2 2.5 2.4 4 2.4 5.1 0 5.1 
+Std.Dev. 2.7 2.5 2.8 1 1.1 1 2.6 2.8 1.8 3.2 0 3.2 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 497 
+A2. Depth-to-Diameter ratio statistics for SLCs 
+Table A2 
+Depth-to-Diameter statistics for different crater size bins. 
+35 m–250 m 35 m–50 m 50 m–100 m 100 m–250 m 
+All Type B Type C All Type B Type C All Type B Type C All Type B Type C 
+Cayley n 1471 427 1036 558 240 314 644 163 478 269 24 244 
+Average 0.08 0.11 0.07 0.09 0.1 0.08 0.08 0.11 0.07 0.07 0.13 0.06 
+Median 0.08 0.11 0.07 0.09 0.1 0.08 0.07 0.11 0.06 0.06 0.13 0.06 
+Max 0.19 0.19 0.17 0.17 0.17 0.15 0.18 0.18 0.17 0.19 0.19 0.14 
+Min 0.03 0.04 0.03 0.04 0.04 0.04 0.03 0.07 0.03 0.03 0.07 0.03 
+Std.Dev. 0.03 0.02 0.02 0.02 0.02 0.02 0.03 0.02 0.02 0.03 0.03 0.02 
+Descartes n 559 146 405 203 72 130 262 67 189 94 7 86 
+Average 0.09 0.12 0.08 0.1 0.11 0.1 0.09 0.13 0.08 0.07 0.13 0.07 
+Median 0.09 0.12 0.08 0.1 0.11 0.1 0.09 0.12 0.08 0.07 0.12 0.06 
+Max 0.22 0.22 0.16 0.17 0.17 0.15 0.22 0.22 0.14 0.17 0.17 0.16 
+Min 0.04 0.05 0.04 0.04 0.05 0.04 0.04 0.08 0.04 0.04 0.08 0.04 
+Std.Dev. 0.03 0.02 0.02 0.02 0.02 0.02 0.03 0.02 0.02 0.03 0.03 0.02 
+Massif n 302 106 192 140 58 80 138 45 91 24 3 21 
+Average 0.1 0.11 0.09 0.11 0.11 0.1 0.1 0.12 0.09 0.09 0.15 0.08 
+Median 0.1 0.12 0.09 0.1 0.11 0.1 0.1 0.12 0.09 0.08 0.14 0.08 
+Max 0.17 0.17 0.17 0.17 0.16 0.17 0.17 0.17 0.15 0.16 0.16 0.1 
+Min 0.04 0.05 0.04 0.05 0.05 0.06 0.04 0.07 0.04 0.06 0.13 0.06 
+Std.Dev. 0.03 0.03 0.03 0.02 0.02 0.02 0.03 0.02 0.03 0.03 0.02 0.01 
+TL-Plains n 1372 167 1202 245 109 134 584 53 530 543 5 538 
+Average 0.08 0.11 0.07 0.09 0.11 0.09 0.07 0.12 0.07 0.07 0.11 0.07 
+Median 0.07 0.11 0.07 0.09 0.11 0.08 0.07 0.13 0.06 0.07 0.11 0.07 
+Max 0.18 0.17 0.18 0.17 0.17 0.16 0.18 0.17 0.18 0.12 0.12 0.12 
+Min 0.03 0.05 0.03 0.04 0.05 0.04 0.03 0.07 0.03 0.04 0.09 0.04 
+Std.Dev. 0.02 0.02 0.02 0.03 0.02 0.03 0.03 0.02 0.02 0.02 0.01 0.02 
+Hills n 189 68 115 110 45 63 58 23 31 21 0 21 
+Average 0.1 0.11 0.1 0.11 0.11 0.11 0.1 0.13 0.09 0.07 0 0.07 
+Median 0.11 0.11 0.1 0.11 0.11 0.11 0.11 0.12 0.09 0.06 0 0.06 
+Max 0.18 0.18 0.15 0.15 0.15 0.15 0.18 0.18 0.15 0.11 0 0.11 
+Min 0.03 0.06 0.03 0.06 0.06 0.06 0.03 0.08 0.03 0.04 0 0.04 
+Std.Dev. 0.03 0.02 0.03 0.02 0.02 0.02 0.03 0.02 0.03 0.02 0 0.02 
+498 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+A3. Median Wall Slope statistics for SLCs 
+Table A3 
+Median wall slope statistics for different crater size bins. 
+35 m–250 m 35 m–50 m 50 m–100 m 100 m–250 m 
+All Type B Type C All Type B Type C All Type B Type C All Type B Type C 
+Cayley n 1471 427 1036 558 240 314 644 163 478 269 24 244 
+Average 13 17 11 14 16 13 12 18 10 10 19 10 
+Median 12 17 11 14 16 13 11 17 10 9 19 9 
+Max 27 27 23 24 24 21 26 26 23 27 27 19 
+Min 2 6 2 6 6 6 2 11 2 2 11 2 
+Std.Dev. 4 3 3 3 3 3 5 3 3 4 4 3 
+Descartes n 559 146 405 203 72 130 262 67 189 94 7 86 
+Average 14 18 13 16 17 15 15 19 13 11 19 10 
+Median 15 18 13 16 17 15 15 19 13 10 18 10 
+Max 29 29 24 24 24 22 29 29 22 24 23 24 
+Min 5 11 5 8 11 8 6 14 6 5 14 5 
+Std.Dev. 4 3 4 3 3 3 4 3 4 4 4 3 
+Massif n 302 106 192 140 58 80 138 45 91 24 3 21 
+Average 15 17 14 16 17 16 15 18 14 13 21 12 
+Median 16 18 14 16 17 16 15 19 14 13 22 12 
+Max 26 26 26 26 25 26 26 26 22 22 22 16 
+Min 4 9 4 6 9 6 4 10 4 7 20 7 
+Std.Dev. 4 4 4 3 3 3 4 4 4 4 1 2 
+TL-Plains n 1372 167 1202 245 109 134 584 53 530 543 5 538 
+Average 12 17 11 15 16 14 11 18 11 11 15 11 
+Median 11 17 10 15 16 13 10 18 10 11 15 11 
+Max 25 24 25 24 24 24 25 24 25 19 19 19 
+Min 5 8 5 7 8 7 5 8 5 5 9 5 
+Std.Dev. 4 3 3 4 3 4 4 3 3 3 3 3 
+Hills n 189 68 115 110 45 63 58 23 31 21 0 21 
+Average 16 17 15 17 16 17 16 19 14 10 0 10 
+Median 16 18 15 17 16 17 16 20 14 9 0 9 
+Max 24 24 24 24 22 24 24 24 21 15 0 15 
+Min 5 10 5 9 10 9 5 11 5 6 0 6 
+Std.Dev. 4 3 4 3 3 3 5 3 4 3 0 3 
+A4. Normalized rim curvature statistics for SLCs 
+Table A4 
+Normalized rim curvature statistics for different crater size bins. 
+35 m–250 m 35 m–50 m 50 m–100 m 100 m–250 m 
+All Type B Type C All Type B Type C All Type B Type C All Type B Type C 
+Cayley n 1471 427 1036 558 240 314 644 163 478 269 24 244 
+10 th Percentile 1.3 0.9 1.9 1.2 1.1 1.7 1.2 0.8 2.1 2.3 0.6 2.8 
+Median 3 1.6 3.7 2.2 1.6 2.6 3.5 1.5 4.2 4.4 1.2 4.7 
+90 th Percentile 8.2 3.8 9.4 4.1 3.5 4.5 8.6 4.4 9.8 18.8 4.7 21.9 
+Descartes n 559 146 405 203 72 130 262 67 189 94 7 86 
+10 th Percentile 1.1 0.9 1.5 1.1 1 1.3 1 0.8 1.5 2.3 0.7 2.4 
+Median 2.6 1.5 3 1.9 1.6 2 2.8 1.4 3.2 4.5 2.3 4.8 
+90 th Percentile 7.2 3.2 8.9 3.7 2.7 3.9 6.8 4.2 7.4 26.1 6.5 29.5 
+Massif n 302 106 192 140 58 80 138 45 91 24 3 21 
+10 th Percentile 1.1 1 1.3 1.1 1.1 1.2 1 0.9 1.4 1.8 0.8 2 
+Median 2.4 1.7 2.9 2 1.7 2.3 2.7 1.8 3.2 3.7 2.9 5 
+90 th Percentile 9.6 7.2 11.7 5.3 5.4 5.3 14.2 19.6 14 54.3 3.5 94.1 
+TL-Plains n 1372 167 1202 245 109 134 584 53 530 543 5 538 
+10 th Percentile 1.6 1 2.1 1.1 1.1 1.3 1.9 0.8 2.4 2.1 0.8 2.2 
+Median 3.5 1.6 3.7 2.1 1.7 2.7 3.7 1.5 3.8 3.9 1.9 3.9 
+90 th Percentile 9.3 3.7 9.9 4 3.5 4.4 7.4 4.9 7.8 16 9.1 16.5 
+Hills n 189 68 115 110 45 63 58 23 31 21 0 21 
+10 th Percentile 1.1 1 1.3 1.1 1.1 1.3 1 0.8 1.4 2.5 0 2.5 
+Median 2 1.5 2.5 1.6 1.5 1.9 2.6 1.4 4 6.9 0 6.9 
+90 th Percentile 9.1 2.8 11.9 3 2.6 4.2 11.6 13.8 13.7 27.5 0 27.5 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 499 
+Appendix B. Regression coeﬃcients for power law ﬁtting 
+Table B1 
+Regression coeﬃcients for power law. 
+35 m–250 m 35 m–50 m 50 m–100 m 100 m–250 m 
+All Type B Type C All Type B Type C All Type B Type C All Type B Type C 
+Cayley n 1471 427 1036 558 240 314 644 163 478 269 24 244 
+a 0.04 0.23 0.03 0.05 0.14 0.1 0.02 0.39 0.02 0.05 0.35 0.06 
+b 0.72 1.27 0.76 0.85 1.11 1.07 0.59 1.45 0.62 0.91 1.5 0.97 
+R 2 0.49 0.86 0.62 0.11 0.22 0.17 0.09 0.69 0.13 0.2 0.66 0.37 
+Descartes n 559 146 405 203 72 130 262 67 189 94 7 86 
+a 0.04 0.19 0.03 0.04 0.15 0.04 0.03 0.15 0.02 0.05 0.09 0.06 
+b 0.67 1.17 0.68 0.73 1.1 0.73 0.56 1.07 0.51 0.84 0.82 0.99 
+R 2 0.53 0.78 0.64 0.11 0.27 0.1 0.13 0.53 0.16 0.27 0.41 0.44 
+Massif n 302 106 192 140 58 80 138 45 91 24 3 21 
+a 0.06 0.21 0.05 0.04 0.08 0.03 0.07 0.19 0.03 0.05 0.5 0.06 
+b 0.83 1.21 0.78 0.71 0.9 0.64 0.88 1.18 0.63 0.7 1.59 0.88 
+R 2 0.66 0.83 0.76 0.1 0.18 0.07 0.24 0.57 0.14 0.34 0.89 0.69 
+TL-Plains n 1372 167 1202 245 109 134 584 53 530 543 5 538 
+a 0.05 0.2 0.06 0.01 0.13 0.02 0.03 0.24 0.04 0.09 0.15 0.09 
+b 0.83 1.2 0.94 0.35 1.08 0.51 0.7 1.25 0.83 1.14 1.17 1.14 
+R 2 0.72 0.81 0.76 0.02 0.21 0.01 0.14 0.66 0.26 0.59 0.88 0.6 
+Hills n 189 68 115 110 45 63 58 23 31 21 0 21 
+a 0.04 0.38 0.03 0.3 0.49 0.21 0.04 0.36 0.01 0.04 0 0.04 
+b 0.69 1.41 0.62 1.33 1.48 1.22 0.71 1.39 0.17 0.77 0 0.77 
+R 2 0.59 0.82 0.67 0.35 0.45 0.26 0.21 0.72 0.02 0.38 0 0.38 
+Appendix C. Mathematical models 
+Appendix C1. Bi-variate normal distribution 
+The bi-variate normal distribution has a probability density function (PDF) given by 
+p(x, y ) = 
+1 
+2 πσx σy 
+√ 
+1 − ρ2 
+e 
+[ 
+− q (x,y ) 
+2(1 −ρ2 ) 
+] 
+(C.1) 
+and q ( x, y ) is expressed as 
+q (x, y ) = 
+(x − μx 
+σx 
+)2 
+− 2 ρ
+(x − μx 
+σx 
+)(
+y − μy 
+σy 
+)
++ 
+(
+y − μy 
+σy 
+)2 
+(C.2) 
+where ( μx , μy ) is the mean vector, ρis the correlation coeﬃcient and ( σx , σy ) are the standard deviations for x and y . The corresponding 
+variance-covariance matrix (a typical output during distribution modeling) is 
+[
+V ar(X ) Cov (X, Y ) 
+Cov (X, Y ) V ar(Y ) 
+]
+= 
+[
+σ2 
+x ρσx σy 
+ρσx σy σ2 
+y 
+]
+(C.3) 
+Note that the PDF is completely characterized by μx , μy , σx , σy and ρ. The variables x and y represent crater diameter and crater depth 
+respectively. 
+Appendix C2. Lognormal distribution 
+A Log-normal PDF model for d 
+D has the form 
+p(x ) = 
+1 
+√ 
+2 πσx 
+e − ( log (x ) −μ) 2 
+2 σ2 ; x = 
+d 
+D 
+(C.4) 
+where μ and σ are the mean and standard deviation of the logarithm. 
+500 P. Mahanti et al. / Icarus 299 (2018) 475–501 
+References 
+Anderson, J. , Sides, S. , Soltesz, D. , Sucharski, T. , Becker, K. , 2004. Modernization of 
+the integrated software for imagers and spectrometers. In: Lunar and Planetary 
+Science Conference, 35, p. 2039 . 
+Baldwin, R. , 1963. The Measure of the Moon., 1. [Chicago] University of Chicago 
+Press . [1963] 
+Baldwin, R. , 1965. A Fundamental Survey of the Moon, 1. New York, McGraw-Hill . 
+[1965] 
+Basilevsky, A. , 1976. On the evolution rate of small lunar craters. In: Lunar and Plan- 
+etary Science Conference Proceedings, 7, pp. 1005–1020 . 
+Basilevsky, A. , Kreslavsky, M. , Karachevtseva, I. , Gusakova, E. , 2014. Morphometry 
+of small impact craters in the lunokhod-1 and lunokhod-2 study areas. Planet. 
+Space Sci. 92, 77–87 . 
+Bazilevskiy, A. , Popovich, V. , 1979. Evolution of small craters on lunar relief slopes. 
+Int. Geol. Rev. 21 (3), 277–280 . 
+Bell, S.W. , Thomson, B.J. , Dyar, M.D. , Neish, C.D. , Cahill, J.T. , Bussey, D. , 2012. Dating 
+small fresh lunar craters with mini-rf radar observations of ejecta blankets. J. 
+Geophys. Res. 117 (E12) . 
+van der Bogert, C. , Gaddis, L. , Hiesinger, H. , Ivanov, M. , Jolliff, B. , Mahanti, P. , Pasck- 
+ert, J. , 2016. Revisiting the csfds of the Taurus Littrow dark mantle deposit: im- 
+plications for age determinations of pyroclastic deposits. In: Lunar and Planetary 
+Science Conference, 47, p. 1616 . 
+van der Bogert, C. , Hiesinger, H. , Banks, M. , Watters, T. , Robinson, M. , 2012. Deriva- 
+tion of absolute model ages for lunar lobate scarps. In: Lunar and Planetary 
+Science Conference, 43, p. 1847 . 
+Bray, V.J. , Collins, G.S. , Morgan, J.V. , Schenk, P.M. , 2008. The effect of target proper- 
+ties on crater morphology: comparison of central peak craters on the Moon and 
+ganymede. Meteorit. Planet. Sci. 43 (12), 1979–1992 . 
+Craddock, R.A. , Howard, A.D. , 20 0 0. Simulated degradation of lunar impact craters 
+and a new method for age dating farside mare deposits. J. Geophys. Res. 105 
+(E8), 20387–20401 . (1991–2012) 
+Daubar, I.J. , Atwood-Stone, C. , Byrne, S. , McEwen, A. , Russell, P. , 2014. The morphol- 
+ogy of small fresh craters on mars and the Moon. J. Geophys. Res. 119 (12), 
+2620–2639 . 
+De Hon, R.A. , 1982. Selenographic distribution of apparent crater depth. In: Lunar 
+and Planetary Science Conference Proceedings, 12, pp. 639–650 . 
+Elachi, C. , Kobrick, M. , Roth, L. , Tiernan, M. , Brown, W. , 1976. Local lunar topography 
+from the Apollo 17 alse radar imagery and altimetry. Earth MoonPlanets 15 (1), 
+119–131 . 
+Fassett, C.I. , Thomson, B.J. , 2014. Crater degradation on the lunar maria: topo- 
+graphic diffusion and the rate of erosion on the Moon. J. Geophys. Res. 119 (10), 
+2255–2271 . 
+Florensky, C. , Basilevsky, A. , Grebennik, N. , 1976. The relationship between lunar 
+crater morphology and crater size. Earth Moon Planets 16 (1), 59–70 . 
+Florensky, K. , Bazilevsky, A. , Grebennik, N. , 1971. Morphological maturity of small 
+lunar craters as a function of their age and dimensions. Cosmic Res. 9, 418 . 
+Gaddis, L. , van der Bogert, C. , Cheng, Y. , Huertas, A. , Skinner, J. , Hawke, B. , 
+Giguere, T. , 2011. Small crater densities near Apollo 17: clues to properties 
+of lunar pyroclastic deposits. In: Lunar and Planetary Science Conference, 42, 
+p. 2584 . 
+Hartmann, W.K. , 1999. Martian cratering vi. crater count isochrons and evidence for 
+recent volcanism from mars global surveyor. Meteorit. Planet. Sci. 34, 167–177 . 
+Haruyama, J. , Ohtake, M. , Matsunaga, T. , Group, L.W. , et al. , 2006. Global high-reso- 
+lution stereo mapping of the Moon with the selene terrain camera. Adv. Geosci. 
+Planet. Sci. 3, 101–108 . 
+Head, J.W. , 1976. The signiﬁcance of substrate characteristics in determining mor- 
+phology and morphometry of lunar craters. In: Lunar and Planetary Science 
+Conference Proceedings, 7, pp. 2913–2929 . 
+Henriksen, M. , Manheim, M. , Burns, K. , Seymour, P. , Speyerer, E. , Deran, A . , Boyd, A . , 
+Howington-Kraus, E. , Rosiek, M. , Archinal, B. , et al. , 2017. Extracting accurate and 
+precise topography from lroc narrow angle camera stereo observations. Icarus 
+283, 122–137 . 
+Hodges, C.A. , 1972. Geologic Map of Part of the Descartes Region of the Moon: 
+Apollo 16 Pre-mission Map. US Geological Survey . 
+Holsapple, K. , 1993. The size of complex craters. In: Lunar and Planetary Science 
+Conference, 24 . 
+Kalynn, J. , Johnson, C.L. , Osinski, G.R. , Barnouin, O. , 2013. Topographic characteriza- 
+tion of lunar complex craters. Geophys. Res. Lett. 40 (1), 38–42 . 
+Kneissl, T. , van Gasselt, S. , Neukum, G. , 2011. Map-projection-independent crater 
+size-frequency determination in gis environments–new software tool for arcgis. 
+Planet. Space Sci. 59 (11), 1243–1254 . 
+Le Feuvre, M. , Wieczorek, M.A. , 2011. Nonuniform cratering of the Moon and a re- 
+vised crater chronology of the inner solar system. Icarus 214 (1), 1–20 . 
+Lucchitta, B. , Sanchez, A. , 1975. Crater studies in the Apollo 17 region. In: Lunar and 
+Planetary Science Conference Proceedings, 6, pp. 2427–2441 . 
+Lucchitta, B.K. , 1972. Geologic Map of the Taurus–Littrow Region of the Moon: 
+Apollo 17 pre-mission map. USGS Map I-80 0, 1:50,0 0 0. US Geological Survey, 
+Washington, D.C . 
+Mahanti, P. , Robinson, M. , Stelling, R. , 2014. How deep and steep are small lunar 
+craters?—new insights from lroc nac dems. In: Lunar and Planetary Science Con- 
+ference, 45, p. 1584 . 
+Mahanti, P. , Robinson, M. , Stelling, R. , 2015. How old are small lunar craters? a 
+depth-to-diameter ratio based analyis. In: Lunar and Planetary Science Confer- 
+ence, 46, p. 1615 . 
+Mahanti, P. , Robinson, M. , Stelling, R. , Lawrence, S. , Stopar, J. , 2013. A probabilistic 
+model to explore depth-diameter dependencies for lunar craters. In: Lunar and 
+Planetary Science Conference, 44, p. 1215 . 
+Mahanti, P. , Robinson, M.S. , Stelling, R. , 2012. Depth-to-diameter ratio and slopes in 
+small lunar highland craters. In: AGU Fall Meeting Abstracts, 1, p. 2041 . 
+Mahanti, P. , Robinson, M.S. , Stelling, R. , 2014. Frequency distribution modeling of 
+depth-diameter ratios of small ( d < 200 m) lunar craters. 2014 GSA Annual 
+Meeting in Vancouver, British Columbia . 
+Marchi, S. , Mottola, S. , Cremonese, G. , Massironi, M. , Martellato, E. , 2009. A new 
+chronology for the Moon and Mercury. Astron. J. 137 (6), 4936 . 
+Marcus, A.H. , 1970. Comparison of equilibrium size distributions for lunar craters. J. 
+Geophys. Res. 75 (26), 4 977–4 984 . 
+Mitzenmacher, M. , 2004. A brief history of generative models for power law and 
+lognormal distributions. Internet Math. 1 (2), 226–251 . 
+Moon, T.K. , 1996. The expectation-maximization algorithm. Signal Process.Mag. IEEE 
+13 (6), 47–60 . 
+Moore, H. , 1964. Density of small craters on the lunar surface. United States Geo- 
+logical Survery Astrogeological Studies Annual Progress Report, Part D 34–51 . 
+Moore, H. , Boyce, J. , Hahn, D. , 1980. Small impact craters in the lunar re- 
+golith–their morphologies, relative ages, and rates of formation. MoonPlanets 
+23 (2), 231–252 . 
+Neukum, G. , Ivanov, B.A. , Hartmann, W.K. , 2001. Cratering records in the inner solar 
+system in relation to the lunar reference system. Space Sci. Rev. 96 (1–4), 55–86 . 
+Pike, R. , 1967. Schroeters rule and the modiﬁcation of lunar crater impact morphol- 
+ogy. J. Geophys. Res. 72 (8), 2099–2106 . 
+Pike, R. , 1972. Geometric similitude of lunar and terrestrial craters. In: 24th Inter- 
+national Geological Congress, 15, p. 41 . 
+Pike, R. , 1974. Depth/diameter relations of fresh lunar craters: revision from space- 
+craft data. Geophys. Res. Lett. 1 (7), 291–294 . 
+Pike, R. , 1976a. Crater dimensions from Apollo data and supplemental sources. Earth 
+Moon Planets 15 (3), 463–477 . 
+Pike, R. , 1976b. Simple to complex impact craters: the transition on the moon. In: 
+Lunar and Planetary Science Conference, 7 . 
+Pike, R. , 1977a. Apparent depth/apparent diameter relation for lunar craters. In: Lu- 
+nar and Planetary Science Conference Proceedings, 8, pp. 3427–3436 . 
+Pike, R. , 1977b. Size-dependence in the shape of fresh impact craters on the Moon. 
+In: Impact and Explosion Cratering: Planetary and Terrestrial Implications, 1, 
+pp. 489–509 . 
+Pike, R. , 1978. Apollo 15–17 Orbital Investigations–Geometric Interpretation of Lunar 
+Craters. US Geological Survey . Professional Paper 
+Pike, R. , 1981. Target-dependence of crater depth on the Moon. In: Lunar and Plan- 
+etary Science Conference, 12, pp. 845–847 . 
+Pohn, H. , Oﬃeld, T. , 1970. Lunar Crater Morphology and Relative-age Determination 
+of Lunar Geologic Units Part 1. Classiﬁcation. US Geological Survey, pp. 153–162 . 
+Prof. Paper 
+Quaide, W.L. , Oberbeck, V.R. , 1968. Thickness determinations of the lunar surface 
+layer from lunar impact craters. J. Geophys. Res. 73 (16), 5247–5270 . 
+Robbins, S.J. , H.B. , 2007. Determining depth, diameter, and volume of craters. In: 
+10th Mars Crater Consortium, 10, p. 1006 . 
+Robinson, M. , Brylow, S. , Tschimmel, M. , Humm, D. , Lawrence, S. , Thomas, P. , 
+Denevi, B. , Bowman-Cisneros, E. , Zerr, J. , Ravine, M. , et al. , 2010. Lunar Recon- 
+naissance Orbiter Camera (LROC) instrument overview. Space Sci. Rev. 150 (1), 
+81–124 . 
+Robinson, M. , Thomas, P. , Veverka, J. , Murchie, S. , Wilcox, B. , 2002. The geology of 
+433 eros. Meteorit. Planet Sci. 37 (12), 1651–1684 . 
+Robinson, M.S. , Boyd, A.K. , Denevi, B.W. , Lawrence, S.J. , McEwen, A.S. , Moser, D.E. , 
+Povilaitis, R.Z. , Stelling, R.W. , Suggs, R.M. , Thompson, S.D. , et al. , 2015. New 
+crater on the Moon and a swarm of secondaries. Icarus 252, 229–235 . 
+Ross, H.P. , 1968. A simpliﬁed mathematical model for lunar crater erosion. J. Geo- 
+phys. Res. 73 (4), 1343–1354 . 
+Schultz, P. , Gault, D. , 1975. Seismically induced modiﬁcation of lunar sur- 
+face features. In: Lunar and Planetary Science Conference Proceedings, 6, 
+pp. 2845–2862 . 
+Schultz, P. , Gault, D. , Greeley, R. ,1 9 7 7 . Interpreting statistics of small lunar craters. 
+In: Lunar and Planetary Science Conference Proceedings, 8, pp. 3539–3564 . 
+Scott, D.H. , Lucchitta, B.K. , Carr, M.H. , 1972. Geologic maps of the Taurus–Littrow 
+region of the Moon Apollo 17 pre-mission maps. Technical Report . 
+Settle, M. , Head, J.W. , 1979. The role of rim slumping in the modiﬁcation of lunar 
+impact craters. J. Geophys. Res. 84 (B6), 3081–3096 . (1978–2012) 
+Shoemaker, E.M. , 1965. Preliminary analysis of the ﬁne structure of the lunar surface 
+in mare cognitum. In: The Nature of the Lunar Surface, 1, p. 23 . 
+Smith, D.E. , Zuber, M.T. , Jackson, G.B. , Cavanaugh, J.F. , Neumann, G.A. , Riris, H. , 
+Sun, X. , Zellar, R.S. , Coltharp, C. , Connelly, J. , et al. , 2010. The lunar orbiter laser 
+altimeter investigation on the lunar reconnaissance orbiter mission. Space Sci. 
+Rev. 150 (1–4), 209–241 . 
+Smith, E.I. , Hartnell, J.A. , 1978. Crater size-shape proﬁles for the Moon and Mercury: 
+terrain effects and interplanetary comparisons. Moon Planets 19 (4), 479–511 . 
+Soderblom, L.A. , 1970. A model for small-impact erosion applied to the lunar sur- 
+face. J. Geophys. Res. 75 (14), 2655–2661 . 
+Stopar, J. , Robinson, M. , Speyerer, E. , Burns, K. , Gengl, H. , Team, L. , 2012. Regolith 
+characterization using LROC NAC digital elevation models of small lunar craters. 
+In: Lunar and Planetary Science Conference, 43, p. 2729 . 
+Trask, N. , 1971. Geologic Comparison of Mare Materials in the Lunar Equatorial Belt, 
+Including Apollo 11 and Apollo 12 Landing Sites. US Geol. Survey . of Prof. Paper 
+Trask, N.J. , 1967. Distribution of lunar craters according to morphology from ranger 
+viii and ix photographs. Icarus 6 (1), 270–276 . 
+P. Mahanti et al. / Icarus 299 (2018) 475–501 501 
+Trask, N.J. , Rowan, L.C. , 1967. Lunar orbiter photographs: some fundamental obser- 
+vations. Science 158 (3808), 1529–1535 . 
+Ulrich, G.E. , Hodges, C.A. , Muehlberger, W.R. , 1981. Geology of the Apollo 16 area, 
+Central Lunar Highlands: Prepared on Behalf of the National Aeronautics and 
+Space Administration, 1048. US Government Printing Oﬃce . 
+Watters, W.A. , Geiger, L.M. , Fendrock, M. , Gibson, R. , 2015. Morphometry of small 
+recent impact craters on mars: size and terrain dependence, short-term modi- 
+ﬁcation. J. Geophys. Res. 120 (2), 226–254 . 
+Wilhelms, D.E. , John, F. , Trask, N.J. , 1987. The geologic history of the Moon. Technical 
+Report . 
+Wolfe, E. , Lucchitta, B. , Reed, V. , Ulrich, G. , Sanchez, A. , 1975. Geology of the Tau- 
+rus–Littrow valley ﬂoor. In: Lunar and Planetary Science Conference Proceed- 
+ings, 6, pp. 2463–2482 . 
+Xiao, Z. , Werner, S.C. ,2 0 1 5 . Size-frequency distribution of crater populations in equi- 
+librium on the Moon. J. Geophys. Res. 120 (12), 2277–2292 . 
+Zhang, B. , Miller, S. , Walker, S. , DeVenencia, K. , 2007. Next generation automatic ter- 
+rain extraction using microsoft ultracam imagery. In: Proceedings of the ASPS 
+2007 Annual Conference . 
+Zuber, M.T. , Smith, D.E. , Watkins, M.M. , Asmar, S.W. , Konopliv, A.S. , Lemoine, F.G. , 
+Melosh, H.J. , Neumann, G.A. , Phillips, R.J. , Solomon, S.C. , et al. , 2013. Gravity ﬁeld 
+of the Moon from the gravity recovery and interior laboratory (GRAIL) mission. 
+Science 339 (6120), 668–671 . 

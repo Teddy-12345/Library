@@ -1,0 +1,129 @@
+{
+  "坑目录": {
+    "archive_bytes": 137500989,
+    "uncompressed_bytes": 623761728,
+    "crc_verified": true,
+    "records": 1296796,
+    "fields": [
+      {
+        "name": "CRATER_ID",
+        "type": "C",
+        "width": 12,
+        "decimals": 0
+      },
+      {
+        "name": "LAT_EL_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "LON_EL_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "DIAM_C_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_C_SD_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_MA_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_MI_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_EC_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_ELP_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_ANG_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "LAT_E_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "LON_E_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_MA_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_MI_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_AN_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_EC_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "D_E_EL_SDI",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "ARC_IMG",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      },
+      {
+        "name": "PTS_RIM_IM",
+        "type": "N",
+        "width": 24,
+        "decimals": 15
+      }
+    ]
+  },
+  "地质分区": {
+    "archive_bytes": 224413040,
+    "uncompressed_bytes": 309964224,
+    "crc_verified": true
+  }
+}

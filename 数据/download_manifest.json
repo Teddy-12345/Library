@@ -1,0 +1,47 @@
+[
+  {
+    "file": "坑目录/Robbins_2018_shapefile.zip",
+    "url": "https://asc-astropedia.s3.us-west-2.amazonaws.com/Moon/Research/Craters/Ancillary/Catalog_Moon_Release_20180815_shapefile180.zip",
+    "bytes": 137500989,
+    "sha256": "74a3be6946647c3da35fc35ff431ac59cf8e892684098fb21750441bdfbdab09",
+    "status": "ok"
+  },
+  {
+    "file": "地质分区/Unified_Geologic_Map_GIS_v2.zip",
+    "url": "https://asc-astropedia.s3.us-west-2.amazonaws.com/Moon/Geology/Unified_Geologic_Map_of_the_Moon_GIS_v2.zip",
+    "bytes": 224413040,
+    "sha256": "f3ec29803c1ad3b8c41a7fff3e9339bd66f9fbb8f63e30f13c52561b8d5559a1",
+    "status": "ok"
+  },
+  {
+    "file": "论文/Robbins_2018_catalog_methods.pdf",
+    "url": "https://www.hou.usra.edu/meetings/lpsc2018/eposter/2443.pdf",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "论文/Robbins_2017_catalog.pdf",
+    "url": "https://www.hou.usra.edu/meetings/lpsc2017/pdf/1631.pdf",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "论文/Unified_geologic_map_2020.pdf",
+    "url": "https://www.hou.usra.edu/meetings/lpsc2020/pdf/2760.pdf",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "论文/Apollo_soil_reference.pdf",
+    "url": "https://www.nasa.gov/sites/default/files/atoms/files/taylor_apollo_vs_simulant.pdf",
+    "bytes": 8444081,
+    "sha256": "4082472ad112c7f450695b04844df66b895106c158b6dae7ba178a088dfff878",
+    "status": "ok"
+  },
+  {
+    "file": "论文/Apollo17_site_map.pdf",
+    "url": "https://astrogeology.usgs.gov/ckan/dataset/2f509e69-cd20-4638-ab63-618135c776b3/resource/fca2a030-bb4f-48ad-9f61-f0d122a4812b/download/apollo17_15000_rgb_reduced.pdf",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

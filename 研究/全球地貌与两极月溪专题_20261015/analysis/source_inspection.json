@@ -1,0 +1,377 @@
+{
+  "radius_m": 1737400.0,
+  "source_manifest": {
+    "radius_m": 1737400.0,
+    "height_scale_m": 0.5,
+    "height_offset_m": -10000.0,
+    "credit": "NASA's Scientific Visualization Studio / LRO LOLA / LROC",
+    "source_page": "https://svs.gsfc.nasa.gov/4720/",
+    "height": {
+      "width": 23040,
+      "height": 11520,
+      "tile_size": 128,
+      "columns": 180,
+      "rows": 90,
+      "bytes_per_pixel": 2,
+      "source_file": "ldem_64_uint.tif",
+      "source_dimensions": [
+        23040,
+        11520
+      ],
+      "source_sha256": "0f40bce8b42864deddb6943a38474879e691d5b20647aa5e54c2612b23106499",
+      "pack_bytes": 530841600
+    },
+    "color": {
+      "width": 27360,
+      "height": 13680,
+      "tile_size": 256,
+      "columns": 107,
+      "rows": 54,
+      "bytes_per_pixel": 3,
+      "source_file": "lroc_color_poles.tif",
+      "source_dimensions": [
+        27360,
+        13680
+      ],
+      "source_sha256": "15a6b44b26dc963123ea6e14c4e1e193daa00162d8b40ac36bf3cc0e0740d287",
+      "pack_bytes": 1136001024
+    }
+  },
+  "nominal_north_south_pixel_m": 473.80235037733564,
+  "pixel_east_west_at_hadley_m": 425.70562502859804,
+  "source_half_pixel_polar_cap_m": 236.90117518866782,
+  "polar_source_rows": [
+    {
+      "row": 0,
+      "pixel_center_lat_deg": 89.9921875,
+      "min_m": -96.0,
+      "max_m": 66.0,
+      "mean_m": -12.800933159722222,
+      "std_m": 36.378869192089866,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 1,
+      "pixel_center_lat_deg": 89.9765625,
+      "min_m": -89.5,
+      "max_m": 63.5,
+      "mean_m": -14.521354166666667,
+      "std_m": 37.97638240259931,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 31,
+      "pixel_center_lat_deg": 89.5078125,
+      "min_m": -1500.0,
+      "max_m": 164.0,
+      "mean_m": -862.1896918402778,
+      "std_m": 430.9987812564243,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 63,
+      "pixel_center_lat_deg": 89.0078125,
+      "min_m": -1866.0,
+      "max_m": 39.5,
+      "mean_m": -1046.4733072916667,
+      "std_m": 402.71483222381426,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 127,
+      "pixel_center_lat_deg": 88.0078125,
+      "min_m": -3223.5,
+      "max_m": 1088.5,
+      "mean_m": -886.3379991319445,
+      "std_m": 680.4348014424052,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 11392,
+      "pixel_center_lat_deg": -88.0078125,
+      "min_m": -4101.0,
+      "max_m": 1184.5,
+      "mean_m": -1193.0455729166667,
+      "std_m": 1292.048216657865,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 11456,
+      "pixel_center_lat_deg": -89.0078125,
+      "min_m": -1805.5,
+      "max_m": 1533.0,
+      "mean_m": -393.7559027777778,
+      "std_m": 797.2877064779822,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 11488,
+      "pixel_center_lat_deg": -89.5078125,
+      "min_m": -2141.0,
+      "max_m": 1878.5,
+      "mean_m": -197.49722222222223,
+      "std_m": 1030.285577000171,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 11518,
+      "pixel_center_lat_deg": -89.9765625,
+      "min_m": 435.5,
+      "max_m": 1399.0,
+      "mean_m": 1164.0137586805556,
+      "std_m": 131.69648069270698,
+      "encoded_zero_count": 0
+    },
+    {
+      "row": 11519,
+      "pixel_center_lat_deg": -89.9921875,
+      "min_m": 382.5,
+      "max_m": 1404.5,
+      "mean_m": 1196.0204210069444,
+      "std_m": 118.57849734332623,
+      "encoded_zero_count": 0
+    }
+  ],
+  "pole_consistency": [
+    {
+      "lat_deg": -90,
+      "unadjusted_lon_range_m": 812.25,
+      "packed_polar_adjusted_lon_range_m": 0.0
+    },
+    {
+      "lat_deg": -89.999,
+      "unadjusted_lon_range_m": 812.25,
+      "packed_polar_adjusted_lon_range_m": 36.516888576332576
+    },
+    {
+      "lat_deg": -89.99,
+      "unadjusted_lon_range_m": 804.1300000000338,
+      "packed_polar_adjusted_lon_range_m": 804.1300000000338
+    },
+    {
+      "lat_deg": -89.9,
+      "unadjusted_lon_range_m": 1898.7749999998618,
+      "packed_polar_adjusted_lon_range_m": 1898.7749999998618
+    },
+    {
+      "lat_deg": 89.9,
+      "unadjusted_lon_range_m": 246.274999999971,
+      "packed_polar_adjusted_lon_range_m": 246.274999999971
+    },
+    {
+      "lat_deg": 89.99,
+      "unadjusted_lon_range_m": 145.58999999999787,
+      "packed_polar_adjusted_lon_range_m": 145.58999999999787
+    },
+    {
+      "lat_deg": 89.999,
+      "unadjusted_lon_range_m": 146.5,
+      "packed_polar_adjusted_lon_range_m": 6.586302464059964
+    },
+    {
+      "lat_deg": 90,
+      "unadjusted_lon_range_m": 146.5,
+      "packed_polar_adjusted_lon_range_m": 0.0
+    }
+  ],
+  "hadley_profiles_summary": [
+    {
+      "lat_deg": 25.85,
+      "lon_range_deg": [
+        3.0,
+        4.2
+      ],
+      "min_m": -2105.249999999999,
+      "max_m": -214.39999999991232,
+      "lon_at_min_deg": 3.1484375
+    },
+    {
+      "lat_deg": 26.04,
+      "lon_range_deg": [
+        3.0,
+        4.2
+      ],
+      "min_m": -2097.83,
+      "max_m": -933.0010000000427,
+      "lon_at_min_deg": 3.5703125
+    },
+    {
+      "lat_deg": 26.13,
+      "lon_range_deg": [
+        3.0,
+        4.2
+      ],
+      "min_m": -2031.6399999999767,
+      "max_m": -955.7300000000332,
+      "lon_at_min_deg": 3.5390625
+    }
+  ],
+  "geology_inventory": {
+    "GeoUnits": {
+      "records": 12247,
+      "fields": [
+        "FIRST_Unit",
+        "FIRST_Un_1",
+        "FIRST_Un_2",
+        "Shape_Leng",
+        "Shape_Area",
+        "AREA_GEO"
+      ],
+      "field_values": {
+        "FIRST_Unit": {
+          "Ec": 431,
+          "Ic2": 459,
+          "Ib": 88,
+          "Im2": 359,
+          "Iohs": 592,
+          "Nbl": 137,
+          "Nbsc": 313,
+          "Nc": 2037,
+          "Ip": 1979,
+          "Ntp": 110,
+          "Isc": 77,
+          "pNc": 1277,
+          "Icf": 33,
+          "Nt": 690,
+          "pNt": 157,
+          "Im1": 149,
+          "Cc": 221,
+          "Ic1": 508,
+          "Ig": 23,
+          "INp": 119,
+          "Np": 26,
+          "pNbm": 116,
+          "Imd": 10,
+          "INt": 119,
+          "pNb": 131,
+          "Ic": 368,
+          "Nb": 22,
+          "Ioho": 61,
+          "Esc": 14,
+          "Nbm": 334,
+          "Iork": 15,
+          "Iorm": 52,
+          "Iom": 9,
+          "Iohi": 10,
+          "Icc": 305,
+          "Csc": 3,
+          "It": 405,
+          "Em": 184,
+          "Id": 80,
+          "Itd": 13,
+          "Iic": 18,
+          "Iia": 77,
+          "Iif": 69,
+          "EIp": 6,
+          "Ecc": 3,
+          "Ccc": 1,
+          "Iiap": 14,
+          "Nnj": 13,
+          "Ibm": 10
+        },
+        "FIRST_Un_1": {
+          "Eratosthenian": 632,
+          "Imbrian": 5783,
+          "Nectarian": 3682,
+          "Pre-Nectarian": 1681,
+          "Copernican": 225,
+          "Imbrian-Nectarian": 238,
+          "Eratosthenian-Imbrian": 6
+        },
+        "FIRST_Un_2": {
+          "Crater Unit": 3966,
+          "Upper Crater Unit": 459,
+          "Basin Undivided Unit": 241,
+          "Upper Mare Unit": 359,
+          "Orientale Hevelius Formation, Secondary Crater Facies Unit": 592,
+          "Basin Lineated Unit": 137,
+          "Basin Secondary Crater Unit": 313,
+          "Plains Unit": 2124,
+          "Plains and Mantling, Terra Unit": 110,
+          "Secondary Crater Unit": 94,
+          "Crater Fracture Floor Unit": 33,
+          "Terra Unit": 1371,
+          "Lower Mare Unit": 149,
+          "Lower Crater Unit": 508,
+          "Grooved Terrain Unit": 23,
+          "Basin Massif Unit": 460,
+          "Mare Dome Unit": 10,
+          "Crater Undivided Unit": 368,
+          "Orientale Hevelius Formation, Inner Facies Unit": 71,
+          "Orientale Montes Rook Formation, Knobby Facies Unit": 15,
+          "Orientale Montes Rook Formation, Massif Facies Unit": 52,
+          "Orientale Maunder Formation Unit": 9,
+          "Crater Cluster Unit": 309,
+          "Mare Unit": 184,
+          "Dark Mantling Unit": 80,
+          "Terra Dome Unit": 13,
+          "Imbrium Crater Unit": 18,
+          "Imbrium Alpes Formation Unit": 77,
+          "Imbrium Fra Mauro Formation Unit": 69,
+          "Plateau Unit": 6,
+          "Imbrium Apenninus Formation Unit": 14,
+          "Nectaris Janssen Formation Unit": 13
+        }
+      },
+      "hadley_records": [],
+      "sha256_dbf": "fd6c74b9545ff62a3d8382ec271825b0a4d5508263372cbe3f4d34d6ab0463c4"
+    },
+    "Linear_Features": {
+      "records": 3800,
+      "fields": [
+        "TYPE",
+        "COMMENT",
+        "Sph_Len",
+        "Preservati",
+        "Shape_Leng"
+      ],
+      "field_values": {
+        "TYPE": {
+          "lineament": 453,
+          "crest of crater rim": 829,
+          "crest of buried crater": 728,
+          "ridge crest (type 1), certain": 818,
+          "graben trace, certain": 790,
+          "basin ring": 42,
+          "channel (volcanic)": 133,
+          "graben trace, approx.": 1,
+          "ridge crest (type 1), approx.": 5,
+          "generic linear 1": 1
+        }
+      },
+      "hadley_records": [],
+      "sha256_dbf": "cdc6972646d3d50b7bdb84b77278b1fb4f290219956a909da6a682e049e18327"
+    },
+    "GeoContacts": {
+      "records": 32625,
+      "fields": [
+        "FID_GeoCon",
+        "FID_Contac",
+        "ContactTyp",
+        "Shape_Leng"
+      ],
+      "field_values": {},
+      "hadley_records": [],
+      "sha256_dbf": "d54ad3a3f9c51fc092c07d9189f161b38447875999430d84f8ac3d9b6b139461"
+    },
+    "Labels_Global": {
+      "records": 12247,
+      "fields": [
+        "Dissolve",
+        "FIRST_Unit",
+        "FIRST_Un_1",
+        "FIRST_Un_2",
+        "ORIG_FID"
+      ],
+      "field_values": {},
+      "hadley_records": [],
+      "sha256_dbf": "d762e4e4eacca4c2081c946ed3602309e76d3596fc5ee660609499076b966a4e"
+    }
+  },
+  "limitations": [
+    "linear source-only profiles; not complete runtime enhanced terrain",
+    "unregistered profiles cannot identify a trough as Hadley rille",
+    "no new high-resolution DEM/ground truth acquired",
+    "no game run or source/configuration changes"
+  ]
+}

@@ -1,0 +1,133 @@
+
+
+    A Rain of Rock | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+A Rain of Rock
+
+A rain of rock carved these craters west of Vavilov crater. The ground here, which is elevated relative to the surrounding terrain, intersected with rock and other ejected debris excavated during the formation of Vavilov crater. The result was a tight cluster of irregular and V-shaped secondary craters about 2 to 2.5 km in diameter. NAC anaglyph M182123981_M182109685 [NASA/GSFC/Arizona State University]. 
+
+Vavilov crater is a large crater roughly 100 km in diameter and is relatively young and well-preserved. The crater is located in the farside highlands near the equator (view in Quickmap). Vavilov crater is remarkable because of a distinct low-albedo ring around the crater that is thought to result from a high abundance of impact melt in its ejecta. Vavilov is one of several large craters that exhibit a similar low-albedo ring or partial rings just outside the crater rim (including Tycho, Ohm, Jackson, and King craters).
+
+Normalized reflectance WAC image reveals the low-albedo ring around Vavilov crater. Vavilov crater is a large crater roughly 100 km in diameter [NASA/GSFC/Arizona State University].
+
+Rocks and debris flung outward during Vavilov's formation impacted the ground at relatively low angles and velocities. The secondary craters shown in the 3-D anaglyph image above were formed when ejecta intersected an elevated bit of terrain. This raised massif is part of the degraded rim of an ancient, highly eroded crater that is itself about 75 km in diameter (see image below). The featured secondary craters are about 2 to 2.5 km in diameter, or about 2 to 2.5% of the primary (Vavilov) crater's diameter, and are located about 100 km from the rim of Vavilov (or 1 crater diameter).  They are very typical of the sizes and morphologies of secondary craters found at these distances.
+
+Regional image of the area west of Vavilov crater (WAC mosaic). Red box denotes the location of the secondary craters in the opening anaglyph image; the orange ellipse outlines a 75-km diameter ancient crater that pre-dates the formation of Vavilov crater [NASA/GSFC/Arizona State University].
+
+WAC GLD100 color-shaded topographic relief of the area west of Vavilov crater. Dark blue ellipse outlines the topographic low and raised rim associated with an ancient degraded crater that is roughly 75-km in diameter (yellow and brown indicate lower elevations; red and white indicate higher elevations) [NASA/GSFC/Arizona State University].
+
+Explore this area in Quickmap, or read more about Vavilov crater and its ejecta in this earlier post: Old and New
+
+Zoom in and out on the entire NAC anaglyph featuring Vavilov's secondary craters:
+
+Related Featured Images:
+
+Cluster of Farside Secondary Craters
+
+Secondary Scatter
+
+Stream of Secondary Craters
+
+NAC Anaglyph: Secondary crater in Mare Australe
+
+Secondaries near Mare Moscoviense
+
+Published by J. Stopar on 28 May 2020
+
+                Copernican Crater
+
+                Ejecta
+
+                Highland
+
+                Topography
+
+                Impact Melt
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

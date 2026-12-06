@@ -1,0 +1,113 @@
+
+
+    The Ins and Outs of Secondary Craters | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+The Ins and Outs of Secondary Craters
+
+Secondary craters and v-shaped ejecta. The largest crater at center is about 90 meters in diameter. LROC NAC image M1143115078RE, located at 4.549° S, 255.721° E [NASA/GSFC/Arizona State University].
+
+Secondary craters form when material from a primary crater (formed when a meteoroid or comet hits the Moon) is ejected and then impacts the Moon. Such craters can often be identified by their distinctive features, including v-shaped ejecta that points back to the primary crater, or asymmetrical shapes, with the rim farther away from the primary crater less well-formed than the closer rim.  Can you tell which direction the primary crater is for the above secondary craters?
+
+The secondaries in the opening image originated from this small (2.2 km diameter) bright primary crater that formed on Orientale basin ejecta [NASA/GSFC/Arizona State University].
+
+The directional indicators of these secondary craters (and their general size and freshness) allow us to trace them back to a small, bright primary crater. In fact, there is an entire field of beautiful, fresh ejecta, rays, and secondaries around this small primary.  This ejecta is a record of the processes that occur during an impact event. Secondary craters can be used to estimate the size and velocity of ejected fragments. 
+
+In the case of the largest secondary crater in the opening image, it was formed by a fragment of ejecta that was approximately 30 m across, resulting in the 90 m diameter crater. The distance of the secondary craters from the primary crater enables an estimate of the ejection velocity. The secondary craters in the opening image formed as debris impacted at about 160 m/s, which is about 360 miles per hour or around 2.3 times faster than the fastest recorded tennis serve. 
+
+Fresh primary crater (lower left) and examples of secondary craters and surface scouring produced by ejecta from this primary crater.  From LROC NAC images M1143115078RE and M1143115078LE [NASA/GSFC/Arizona State University].
+
+A 2020 paper from LROC team members (Singer et al., 2020) investigated the distinct secondary fields of six primary craters across a wide range of sizes. This work provided new information about how surface material fragmentation and ejection occur during impact events and refined estimates of the largest size secondary crater at a given distance from a primary crater, which has implications for understanding the ages of surfaces on the Moon (secondary craters must be excluded when comparing the density of craters on a surface to estimate its age). An additional and fun implication of this study was new insight into the size of fragments that can be ejected at escape velocity and later end up as lunar meteorites found on the Earth. 
+
+Check out the full paper from the LROC team: Singer, K. N., Jolliff, B. L., & McKinnon, W. B. (2020). Lunar secondary craters and estimated ejecta block sizes reveal a scale‐dependent fragmentation trend. J. Geophys. Res., Planets, 125(8), e2019JE006313. doi:10.1029/2019JE006313
+
+Published by Brett Denevi on  5 May 2022
+
+                Copernican Crater
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

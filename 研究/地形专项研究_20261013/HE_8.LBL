@@ -1,0 +1,102 @@
+PDS_VERSION_ID            = "PDS3"
+
+/*** GENERAL DATA DESCRIPTION PARAMETERS ***/
+PRODUCT_VERSION_ID        = "V1.0"
+DATA_SET_ID               = "LRO-L-LOLA-4-GDR-V1.0"
+PRODUCT_ID                = "HE_8"
+INSTRUMENT_HOST_NAME      = "LUNAR RECONNAISSANCE ORBITER"
+INSTRUMENT_NAME           = "LUNAR ORBITER LASER ALTIMETER"
+INSTRUMENT_ID             = "LOLA"
+MISSION_PHASE_NAME        = {"COMMISSIONING","NOMINAL MISSION"}
+TARGET_NAME               = MOON
+START_TIME                = 2009-09-17T11:35:54.242
+STOP_TIME                 = 2010-09-14T16:22:33.236
+PRODUCT_CREATION_TIME     = 2011-06-15T00:00:00
+PRODUCER_ID               = LRO_LOLA_TEAM
+PRODUCER_FULL_NAME        = "ODED AHARONSON"
+PRODUCER_INSTITUTION_NAME = "CALIFORNIA INSTITUTE OF TECHNOLOGY"
+DESCRIPTION               = "This data product is a map of the Hurst
+   exponent of the Moon based on altimetry data acquired by the LOLA
+   instrument.  The value of the Hurst exponent has been calculated
+   in 1-degree windows spaced 0.25 degrees apart along track, from RMS
+   slopes over the baseline range from 57 m to 2.7 km.  The Hurst exponent
+   represents the slope of the best-fit line to a plot of log(v(dx)) vs.
+   log(dx), where v(dx) is the RMS deviation and dx is the baseline (the
+   deviogram).  Slopes at the 1-degree (30 km) baseline have been removed
+   to eliminate bias on the order of the window size.  Many deviograms
+   experience a breakover point marking a transition from one Hurst exponent
+   to another.  For each data point, the linear fit to the deviogram
+   spans the baseline range from 57 m to the breakover point, if it exists.
+   Although the baseline range used in this method varies over the surface,
+   it avoids including fits to nonlinear sections of each deviogram and thus
+   presents a more accurate estimate of the Hurst exponent at the smallest
+   available scales.
+
+   Hurst exponent values were then interpolated at a resolution of
+   8 pix/deg by 8 pix/deg and projected using a simple cylindrical
+   projection with the Generic Mapping Tool's programs 'surface' and
+   'grdimage'.  The LOLA Laser 1 and 2 data through mission phase
+   LRO_NO_13 are the source for this data set.  The map is in the form
+   of a binary table with one row for each 0.125 degrees of latitude.
+   This label describes an IMG file in the form of a binary resampling
+   with pixel registration."
+
+
+OBJECT                    = UNCOMPRESSED_FILE
+FILE_NAME                 = "HE_8.IMG"
+RECORD_TYPE               = FIXED_LENGTH
+FILE_RECORDS              = 1440
+RECORD_BYTES              = 2880
+^IMAGE                    = "HE_8.IMG"
+
+  OBJECT                  = IMAGE
+    NAME                  = COUNTS
+    DESCRIPTION           = "Each sample represents the Hurst exponent over
+    the baseline range from 57 m to 2.7 km.  A scaling was applied to
+    make better use of the 16-bit integer range: a Hurst exponent of 0
+    corresponds to a numerical value of -20,000, and a Hurst exponent of 1
+    corresponds to a numerical value of 20000."
+
+    LINES                 = 1440
+    LINE_SAMPLES          = 2880
+    DERIVED_MINIMUM       = -18669
+    DERIVED_MAXIMUM       = 20000
+    SAMPLE_TYPE           = LSB_INTEGER
+    SAMPLE_BITS           = 16
+    SCALING_FACTOR        = 0.000025
+    OFFSET                = 0.5
+
+  END_OBJECT              = IMAGE
+END_OBJECT                = UNCOMPRESSED_FILE
+
+OBJECT                    = IMAGE_MAP_PROJECTION
+ ^DATA_SET_MAP_PROJECTION     = "DSMAP.CAT"
+ MAP_PROJECTION_TYPE          = "SIMPLE CYLINDRICAL"
+ MAP_RESOLUTION               = 8 <pix/deg>
+ A_AXIS_RADIUS                = 1737.4 <km>
+ B_AXIS_RADIUS                = 1737.4 <km>
+ C_AXIS_RADIUS                = 1737.4 <km>
+ FIRST_STANDARD_PARALLEL      = 'N/A'
+ SECOND_STANDARD_PARALLEL     = 'N/A'
+ POSITIVE_LONGITUDE_DIRECTION = "EAST"
+ CENTER_LATITUDE              = 0. <deg>
+ CENTER_LONGITUDE             = 180. <deg>
+ REFERENCE_LATITUDE           = 'N/A'
+ REFERENCE_LONGITUDE          = 'N/A'
+ LINE_FIRST_PIXEL             = 1
+ LINE_LAST_PIXEL              = 1440
+ SAMPLE_FIRST_PIXEL           = 1
+ SAMPLE_LAST_PIXEL            = 2880
+ MAP_PROJECTION_ROTATION      = 0.0
+ MAP_SCALE                    = 3.790418803018685 <km/pix>
+ MAXIMUM_LATITUDE             = 90 <deg>
+ MINIMUM_LATITUDE             = -90 <deg>
+ WESTERNMOST_LONGITUDE        = 0 <deg>
+ EASTERNMOST_LONGITUDE        = 360 <deg>
+ LINE_PROJECTION_OFFSET       = 719.5 <pix>
+ SAMPLE_PROJECTION_OFFSET     = 1439.5 <pix>
+ COORDINATE_SYSTEM_TYPE       = "BODY-FIXED ROTATING"
+ COORDINATE_SYSTEM_NAME       = "MEAN EARTH/POLAR AXIS OF DE421"
+END_OBJECT                = IMAGE_MAP_PROJECTION
+
+END

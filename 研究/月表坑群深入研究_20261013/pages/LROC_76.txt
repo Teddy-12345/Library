@@ -1,0 +1,109 @@
+
+
+    Illumination comparison of a mare crater | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+Illumination comparison of a mare crater
+
+Same crater from two LROC NAC frames under very different lighting. On the left the Sun was midway to the horizon and on the right the Sun was high, approaching noon. Under lower Sun, surface roughness is quite evident; under higher sun (right) variations in brightness (reflectance) dominate the scene [NASA/GSFC/Arizona State University].
+
+These two images, subareas of M104670019L (incidence angle 50.2°) and M107035386L (incidence angle 24.6°) illustrate the effects of illumination angle on recognition of different aspects of the lunar surface.  Note that incidence angle is measured from the surface normal, so at noon the incidence angle is 0° and at sunset 90°. Each scene is about 550 meters wide and 1.1 km tall.
+
+On the left, the morphology of this small mare crater (200 m diameter) is clear, whereas in the image on the right differences in brightness (reflectance or albedo) are highlighted defining ejecta patterns. Explorers might prefer the lower-Sun image for landing or planning traverses, while the higher-Sun image guides the eye to ejecta. One of the strengths of the LRO mission is that it passes over the same region numerous times, and each time the Sun angle is different allowing LROC to build up an image set over a wide range of angles.
+
+This crater also illustrates the influence of pre-existing regolith (soil) structure on crater morphology. When the regolith is relatively thin, over more-or-less intact bedrock, small craters often do not have a simple bowl shape. This crater is filled with rubble and there are numerous blocks up to 10 m in diameter scattered around the rim and the interior, indicating that bedrock was excavated during the impact. In cases where impacts occur in a thick regolith, the crater does not excavate blocky rocks but rather fine-grained soil, resulting a nicely defined bowl shape.
+
+Browse the lower-Sun NAC image!
+
+Browse the higher-Sun NAC image!
+
+Published by Jeff Plescia on 20 October 2009
+
+                Mare
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

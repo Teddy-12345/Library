@@ -1,0 +1,153 @@
+An Experimental Test of the Small-Crater Morphology Technique for Estimating Regolith Thickness.  
+J.L.B. Anderson1, G.D. Bart2, C.J. Cline II3, and M.J. Cintala3.  1Geoscience, Winona State University, Winona, 
+MN. 2Physics, University of Idaho, Moscow, ID, USA. 3NASA Johnson Space Center, Astromaterials 
+Research and Exploration Science. (Contact:  JLAnderson@winona.edu) 
+ 
+Introduction: Early impact cratering 
+experiments [1,2] demonstrated that crater 
+morphology changes when the target is 
+comprised of a layer of fragmental material above 
+a stronger substrate. This situation is expected on 
+the lunar maria where a regolith layer is present 
+above more coherent lava flows. Experimentally 
+varying the thickness of the loose sand layer, they 
+reproduced the observed morphologies of small 
+impact craters on the lunar mare. Normal bowl-
+shaped craters resulted when the sand layer was 
+thick, concentric craters when the sand layer was 
+thin, and flat-floored or central-mound craters in 
+the transition between these two end-member 
+morphologies. 
+Using their experimental data, Oberbeck & 
+Quaide estimated regolith thicknesses at various 
+sites on the Moon and determined an equation 
+relating the morphology of a small crater to the 
+thickness of the surface layer [1,2]. Bart and 
+others [3,4] solved that equation for regolith 
+thickness (t) as a function of the crater rim-crest 
+diameter (Dr) and the diameter of the “inner 
+feature” (DF), be it a flat-floored, central-mound, 
+or concentric crater:  
+𝑡 =  ଵ
+ଶ ቀ𝑘 −  ஽ ಷ
+஽ೝ
+ቁ [𝐷௥ tan𝛼] [1] 
+where k is an experimental constant and  is the 
+angle of repose of the sand or regolith. This 
+allowed the direct estimation of the regolith layer 
+for a given small crater morphology observed on 
+the Moon. Bart [4] found that measuring the inner 
+feature diameter (DF) at the bottom of the normal 
+crater wall slope, where the morphology changes 
+to a flat-floored, central-mound, or concentric 
+crater, best predicted the regolith thickness that 
+had been published in a series of numerical 
+models [5]. 
+ Here, we test this relationship against our 
+new series of impact experiments done into 
+strength-layered targets [6,7,8] and discuss the 
+accuracy of using the small-crater morphology 
+technique for estimating regolith thicknesses in 
+the laboratory and on planetary surfaces.  
+1A 
+1B 
+Control Crater – Sand only 
+Flat-floored crater (t = 2.94 cm) 
+Concentric crater (t = 1.04 cm) 
+Figure 1. Three of the 18 
+experimental craters that 
+we created in this study.  
+ 
+A) Hillshade images of three 
+of our craters, derived from 
+3D crater scans.  
+ 
+B) Topographic profiles 
+across those three craters 
+(black) compared to the pre-
+impact surface (solid grey) 
+and interface between the 
+sand layer and coherent 
+substrate (dashed grey).  
+ 
+Control crater profile shown 
+for reference (red line). 
+      Experiments: We performed our experimental 
+impacts in near-vacuum (< 1 torr) with 4.76-mm 
+aluminum projectiles impacting the target at 1.5 
+km/s and at normal incidence to the target 
+surface. A well-sorted quartz sand (0.4-0.8 mm 
+grain size) served as the fragmental layer ( = 
+34.2o) over a stronger substrate made of 
+chemically bonded sand (grain size < 0.5 mm, 
+compressive strength 2.2 MPa, and tensile 
+strength 0.4 MPa). The thickness t of the sand 
+layer was varied from 0 to 5.85 cm (0 to 12.3 
+projectile diameters) over the course of 18 
+experiments. Resulting crater morphologies were 
+compared to a control experiment that used a 12-
+cm deep target of the unbonded 0.4-0.8 mm sand. 
+We used a Next-Engine 3D scanner to record 
+the pre-impact target and the post-impact crater 
+formed during each experiment. As each target 
+was constructed, a scan was also taken after the 
+bonded substrate was placed into the target 
+container, defining the depth to the bottom of the 
+sand layer. CloudCompare software [9] was used 
+to manipulate and measure data from the three-
+dimensional scans resulting in topographic 
+profiles and maps at submillimeter resolution.  
+Estimating the Sand-Layer Thickness: The 
+targets’ true sand layer thickness is known; we 
+now estimate the thicknesses using techniques 
+previously used on the Moon for estimating 
+regolith depth. We used two methods to make the 
+same crater diameter and inner-floor diameter 
+measurements: first by using the shaded images 
+of the craters and then by using the topographic 
+profiles of the craters  
+Co-author Bart was given the hillshade images 
+of the 18 experimental craters (Figure 1A) without 
+knowing the true sand-layer thicknesses in the 
+experiments. Just as she had previously done for 
+craters on the Moon [3,4], she fit circles to the rim 
+of each crater and to what her trained eye chose 
+as the inner feature diameter and measured those 
+diameters. She then used Eqn. 1 to calculate the 
+sand thickness for each crater which showed an 
+interior feature. 
+For comparison, we also measured crater 
+diameter and inner feature diameter from the 
+topographic profiles across these experimental 
+craters (Figure 1B). Again, we used in Eqn. 1 to 
+estimate the thickness of the sand layer for each 
+experiment and compared to the known 
+thicknesses. 
+Results: In Fig 2 we compare the estimated 
+sand-layer thicknesses with the true sand layer 
+thicknesses for each experimental crater. Over 
+most of the range, estimates are within a half 
+centimeter of the known thicknesses. Results for 
+the experiments with thicker sand layers tend to 
+be over-estimated by up to one centimeter. 
+Implications for the use of this small-crater 
+technique to estimate regolith thicknesses at 
+planetary scales will be examined in the 
+presentation.  
+References: [1] Oberbeck V.R. & Quaide W.L. 
+(1967) JGR 72, 4697-4704. [2] Quaide W.L. & Oberbeck 
+V.R. (1968) JGR 73, 5247-5270. [3] Bart G.D. et al. 
+(2011) Icarus 215, 485-490. [4] Bart G.D. (2014) Icarus 
+235, 130-135. [5] Senft L.E. & Stewart S.T. (2007) JGR-
+Planets 112, 11002. [6] Anderson J.L.B et al. (2020a) 
+LPSC abs. 2791. [7] Anderson J.L.B et al. (2020b) LPSC 
+abs. 2820. [8] Anderson J.L.B et al. (2021) LPSC abs. 
+1023. [9] D. Girardeau-Montaut (2022) CloudCompare 
+software, v2.12.4, https://www.danielgm.net/cc. 
+ 
+ 
+  
+Figure 2. Estimated sand thicknesses of these 
+experiments using the photogeology and 
+topographic profile techniques described above.
+2 

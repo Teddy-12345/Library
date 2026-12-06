@@ -1,0 +1,38 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Vulkan 1.4.351 - Forward+ - Using Device #0: NVIDIA - NVIDIA GeForce RTX 3070 Ti Laptop GPU
+
+CLIPMAP_RENDERER Terrain3D 1.0.2 MSAA=2
+SPAWN lon=-11.533000 lat=-43.410000 elevation=-3099.539
+SOURCE_READY layer=far step=1024.0 seconds=1.91778950000025 accepted=1
+SOURCE_READY layer=near step=32.0 seconds=3.60745140000017 accepted=2
+SOURCE_READY layer=far step=512.0 seconds=0.36030120000032 accepted=3
+GROUND_READY chunks=9 cache_bytes=163840
+GLOBAL_VISIT lon=3.595 lat=26.04
+SOURCE_READY layer=far step=1024.0 seconds=1.7313494 accepted=4
+SOURCE_READY layer=near step=32.0 seconds=3.07852819999971 accepted=5
+SOURCE_READY layer=far step=512.0 seconds=0.29812249999941 accepted=6
+SOURCE_READY layer=near step=16.0 seconds=2.27665770000021 accepted=7
+SOURCE_READY layer=mid step=256.0 seconds=8.34555519999958 accepted=8
+GLOBAL_VISIT lon=3.575 lat=26.04
+SOURCE_READY layer=mid step=64.0 seconds=2.42286280000008 accepted=9
+GLOBAL_VISIT lon=3.57500000000001 lat=26.04
+GROUND_READY chunks=39 cache_bytes=229376
+GLOBAL_VISIT lon=0.0 lat=89.99
+SOURCE_READY layer=near step=32.0 seconds=0.79170189999968 accepted=10
+SOURCE_READY layer=mid step=256.0 seconds=0.83810439999979 accepted=11
+SOURCE_READY layer=near step=16.0 seconds=0.48252400000001 accepted=12
+SOURCE_READY layer=mid step=64.0 seconds=0.41823310000018 accepted=13
+SOURCE_READY layer=far step=1024.0 seconds=6.04897840000012 accepted=14
+SOURCE_READY layer=far step=512.0 seconds=0.63674749999973 accepted=15
+GLOBAL_VISIT lon=0.0 lat=89.99
+GROUND_READY chunks=77 cache_bytes=229376
+GLOBAL_VISIT lon=0.0 lat=-89.99
+SOURCE_READY layer=near step=32.0 seconds=0.70872239999971 accepted=16
+SOURCE_READY layer=mid step=256.0 seconds=0.76974410000003 accepted=17
+SOURCE_READY layer=near step=16.0 seconds=0.58011740000074 accepted=18
+SOURCE_READY layer=mid step=64.0 seconds=0.33469200000036 accepted=19
+SOURCE_READY layer=far step=1024.0 seconds=5.91086509999968 accepted=20
+SOURCE_READY layer=far step=512.0 seconds=0.61796640000011 accepted=21
+GLOBAL_VISIT lon=0.0 lat=-89.99
+GROUND_READY chunks=121 cache_bytes=229376
+OBSERVED_RUNTIME_OK

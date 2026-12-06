@@ -1,0 +1,24 @@
+{
+  "north": {
+    "pole_m": 9.499999999999998,
+    "longitude_spread_m": 0.0,
+    "near_pole_max_error_m": 0.03790418804328688
+  },
+  "south": {
+    "pole_m": 1291.5,
+    "longitude_spread_m": 0.0,
+    "near_pole_max_error_m": 0.055776502666049055
+  },
+  "outside_source_unchanged": true,
+  "hadley_section": {
+    "minimum_lon": 3.5686,
+    "min_m": -2154.1306305765465,
+    "max_m": -1895.7993013868356,
+    "measured_relief_m": 258.3313291897109,
+    "old_relief_m": 193.17812000001504
+  },
+  "runtime_query_valid_and_protected": true,
+  "hadley_streamed_maps_finite": true,
+  "north_streamed_maps_finite": true,
+  "south_streamed_maps_finite": true
+}

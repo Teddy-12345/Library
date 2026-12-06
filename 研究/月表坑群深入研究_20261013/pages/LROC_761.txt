@@ -1,0 +1,123 @@
+
+
+    The Slow Creep of Time | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+The Slow Creep of Time
+
+Portion of the northwest wall of Steno Q intersects with a slump block terrace. The steep wall (upper left) appears smooth but lineated (some of this linear pattern is traced in cyan). The relatively flat-lying terrace (bottom right) preserves more craters (outlined in yellow). Dotted lines indicate craters partially destroyed by the gradual creep of materials downslope. Image width is 1.5 km [NASA/GSFC/Arizona State University].
+
+Looking at many of the LROC featured images, you might wonder why the floors and terraces of large craters often seem to have more superposed craters than the walls. The image of Steno Q, a complex 32-km diameter crater located east of Mare Moscoviense (157.746°E, 29.064°N) shown below, is an example. The number of superposed craters of a given size per unit area is related to the age of the surface. Generally, older surfaces have more craters. Because the number of superposed craters (crater size frequency distribution) is related to the age of the surface, you might surmise that the walls of Steno Q are younger than the flat-lying portions of the floor and terraces. Over time, resurfacing events, such as gradual in-filling of the crater (like at Jansen U crater) or floods of mare lava (like at Flamsteed P), can change the observed density of superposed craters. Why then do the flat-lying portions of the floor and terraces of many craters like Steno Q seem to be older than the walls?
+
+NW portion of Steno Q crater. White box is 1.5 km wide and shows location of featured image [NASA/GSFC/Arizona State University].
+
+Large portions of the walls of Steno Q are steep, with slopes of 15° to more than 30°, while the floor and terraces are relatively flat. Areas with higher crater density such as the impact melt pond on the crater floor and the terrace shown in the opening image, correlate with the flatter areas. The opening image shows a part of the wall of Steno Q where it intersects a portion of a flat-lying terrace. Here, material covers parts of several small craters near the base of the wall. This portion of the crater wall exhibits slopes greater than 30° from horizontal, making it one of the steeper parts of the crater and enhancing the downward movement of material. The wall material creeping downslope, possibly driven by seismic events or shaking caused by other nearby impacts, has few visible blocks or fractures, and thus probably consists of unconsolidated fine-grained fragments and grains. The downward creep of the unconsolidated materials gradually buries craters near the base of the wall.
+
+The creep process also distorts and destroys craters superposed on the walls (see opening image above). Thus, sloping surfaces of unconsolidated materials do not preserve craters as well as flat and more coherent surfaces. Therefore, when interpreting crater densities, scientists consider both topography of the surface and its consolidation. Surfaces experiencing creep are often characterized by a linear or hatched pattern, as is the wall of Steno Q. This pattern is sometimes referred to as elephant skin texture. 
+
+Even though the walls and floor were formed at the same time, the walls now have a lower superposed crater density caused by creep and resurfacing. Eventually, perhaps in billions of years, Steno Q will be worn down to a shallow depression and disappear altogether.
+
+Using the full-resolution NAC mosaic, you can compare the crater populations found in Steno Q for yourself!
+
+Explore more related images:
+
+Near the Summit of Malapert Mountain
+
+Post impact modification of Klute W
+
+Downhill creep or flow
+
+Slumping rim of Darwin C
+
+Melt Boundary
+
+Pile Up
+
+Published by J. Stopar on 10 December 2013
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+

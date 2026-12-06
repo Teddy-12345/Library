@@ -1,0 +1,121 @@
+
+
+    Oblique Image of Concentric Crater | Lunar Reconnaissance Orbiter Camera
+
+      LROCLunar Reconnaissance Orbiter Camera
+
+          About
+
+            LROC & LRO
+            Objectives
+            Specifications
+            LROC Team
+            LROC Patch
+            Where is LRO?
+            Publications
+
+          Images
+
+            Featured Images
+            Featured Sites
+            Lunar Atlases
+            Lunar Videos
+            Curated Downloads
+            Gigapan
+
+          Data
+
+              Data Portal 
+
+              PDS Archive 
+
+              Target Request 
+
+            Mapping Tools
+
+              Lunaserv LGE 
+
+              Lunar QuickMap 
+
+            Other Tools
+            Color Palette Generator
+
+          News
+
+            Recent News
+            Announcements
+            Events
+            PDS Releases
+            Updates
+
+          Educators
+
+            Lunar History
+            Lunar Science
+            Activities
+
+          Events
+
+            Public exhibits
+            Public events
+
+Oblique Image of Concentric Crater
+
+Oblique view of an unnamed concentric crater located in Apollo Basin. The crater has a diameter of 11.5 km, north is to the left. LROC NAC images M1097537923L & R [NASA/GSFC/Arizona State University].
+
+The May 22, 2013 Featured Image post showed a portion of an unnamed concentric crater located in the Apollo Basin. Today’s Featured Image is a spectacular oblique (57° from vertical) view of that same crater. 
+
+Lunar geologists find craters useful in investigations because they tell so much about the geological history of the Moon. Craters reveal structural properties below their surface and the relative ages of the surfaces where they formed. How can looking at a hole in the ground be so insightful? Combining imaging with numerical modeling and laboratory experiments, we can test how different structural properties beneath craters affect their shape and size, and even derive information about the direction of the impactor that formed the crater. Crater counting lets us estimate how long a surface has been exposed; more craters indicate an older surface. While insightful, these techniques do not conclusively describe the formation mechanism for all observed crater shapes. That is the case for concentric craters such as the one in today’s post, an unnamed 11.5 km concentric crater located in the Apollo Basin, centered at 30.757°S, 205.923°E. Concentric craters have an inner rim whose formation mechanism is not yet entirely understood, but the concentric mounds may indicate that there is a discontinuity, such as layers with different strengths, in the subsurface excavated by the impact.  
+
+WAC mosaic context image of Apollo Basin; image is ~470 km wide [NASA/GSFC/Arizona State University]. 
+
+Craters are beautiful landscapes depicting the violent impact history of the Moon, but are also a reminder of how human ingenuity can unravel the formation mechanisms of geological features on other worlds. As is the case for concentric craters, some of nature’s mysteries require on-site human and robotic investigations to fully understand them. 
+
+Check out the full resolution NAC below.
+
+Related posts: 
+
+Concentricity in Apollo Basin 
+
+Concentric crater 
+
+Apollo Basin: Mare in a Sea of Highlands
+
+Published by Raquel Nuno on 13 August 2013
+
+                Oblique
+
+                Apollo
+
+                Basins
+
+              Previous
+
+              Next
+
+        LROC
+
+          Lunar Reconnaissance Orbiter Camera
+
+          Science Operations Center
+
+          Phoenix, Arizona
+
+        Moon friends
+        NASA Moon
+        Lunar Reconnaissance Orbiter
+        ShadowCam
+        Intuitive Machines
+        ASU School of Earth and Space Exploration
+        Space Exploration Resources
+        Apollo Image Archive
+        March to the Moon Image Archive
+
+        Connect with us
+         LRO Events
+        LROC Lunar Exhibits
+        LROC Affiliated Events
+        Contact Us
+
+©2026 NASA/GSFC/LROC. School of Earth and Space Exploration, Arizona State University. All rights reserved. Terms of Use & Citation Policy.
+
